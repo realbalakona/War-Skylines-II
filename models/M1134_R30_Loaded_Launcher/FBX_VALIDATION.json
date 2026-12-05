@@ -1,0 +1,4617 @@
+{
+  "0": {
+    "source": {
+      "triangles": 6998,
+      "vertices": 5849,
+      "degenerate_triangles": 0,
+      "groups": {
+        "Fittings": 164,
+        "Underbody": 39,
+        "R23 cable guide": 50,
+        "Driver": 64,
+        "Hull": 400,
+        "R20 Mount": 216,
+        "R22 Exterior": 349,
+        "R20 Cupola": 388,
+        "Added fittings": 63,
+        "Launcher": 160,
+        "R23 towing": 168,
+        "R20 Lens": 80,
+        "R20 Lights": 529,
+        "R23 rear": 113,
+        "R20 Gun": 235,
+        "R24 guide": 66,
+        "R25 guide": 24,
+        "R23 racks": 64,
+        "Side equipment": 48,
+        "R21 Cupola seat": 1,
+        "Wheels": 2192,
+        "R27 smoke": 492,
+        "R27 racks": 784,
+        "R27 tool carrier": 87,
+        "R27 launcher": 48,
+        "R27 rear lights": 12,
+        "R27 roof": 16,
+        "R28 tool board": 2,
+        "R30 loaded rounds": 144
+      },
+      "bounds_min_m": [
+        -1.6200000047683716,
+        -3.619999885559082,
+        0.0
+      ],
+      "bounds_max_m": [
+        1.6200000047683716,
+        3.6110000610351562,
+        3.374000072479248
+      ],
+      "dimensions_m": [
+        3.240000009536743,
+        7.230999946594238,
+        3.374000072479248
+      ],
+      "materials": 3
+    },
+    "origins": {
+      "Antenna foot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Antenna foot.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Antenna whip": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Antenna whip.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Axle beam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Axle beam.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Axle beam.002": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Axle beam.003": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Cable guide broad flared mounting base": [
+        0.0,
+        -0.4088210463523865,
+        0.7415232062339783
+      ],
+      "Cable guide diagonal cast rib": [
+        0.0,
+        -0.4088210463523865,
+        0.7415232062339783
+      ],
+      "Cable guide diagonal cast rib.001": [
+        0.0,
+        -0.4088210463523865,
+        0.7415232062339783
+      ],
+      "Closed driver armored hatch": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Continuous angular welded hull": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Cupola curved rim gun flange": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Cupola hinge spring envelope": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Cupola visible inner shadow backing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Deck lifting grab0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Deck lifting grab0.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Deck lifting grab1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Deck lifting grab1.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Deck lifting grab2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Deck lifting grab2.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Documented open hatch lid": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver angled vision housing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver angled vision housing.002": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver hatch hinge block": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver hatch hinge block.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver hatch raised grab handle": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver viewer compact body": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver viewer protective hoop": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver viewer recessed face": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver vision glass": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver vision glass.002": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ETS closed protective sensor door": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ETS cradle cheek": [
+        0.0,
+        -1.25,
+        2.180000066757202
+      ],
+      "ETS cradle cheek.001": [
+        0.0,
+        -1.25,
+        2.180000066757202
+      ],
+      "ETS door hinge": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ETS door hinge.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ETS elevation bearing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ETS load spreading saddle": [
+        0.0,
+        -1.25,
+        2.180000066757202
+      ],
+      "ETS pitched twin enclosure": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ETS round rotating column": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Early ETS offset sight housing": [
+        0.0,
+        -1.25,
+        2.8399999141693115
+      ],
+      "Engine deck vent": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Exhaust lower dark outlet": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed cupola lower bearing seat": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed vision housing 0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed vision housing 1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed vision housing 2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed vision housing 3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed vision housing 4": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed vision housing 5": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed vision housing 6": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed vision housing 7": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Flat hull belly": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Forged front towing shackle": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Forged front towing shackle.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Front shoulder grab0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Front shoulder grab0.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Front shoulder grab1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Front shoulder grab1.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Front shoulder grab2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Front shoulder grab2.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Gunner hatch grab handle": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Gunner hatch rear hinge": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Gunner hatch rear hinge.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Hatch fixed hinge ear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Hatch fixed hinge ear.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Hatch hinge pin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Hatch hinge pin.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Hatch inner operating handle": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Hatch visible inner retaining strap": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Interior vision cover 0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Interior vision cover 1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Interior vision cover 2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Interior vision cover 3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Interior vision cover 4": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Interior vision cover 5": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Interior vision cover 7": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L D profile amber optic": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L D shaped indicator frame": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L blackout lower apertures": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L blackout recessed upper slit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L continuous formed lamp guard": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L guard welded foot 0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L guard welded foot 1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L indicator folded back carrier": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L pressed yoke side": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L pressed yoke side.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L retained R19 reflector lens": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L rounded blackout upper housing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L rounded headlamp bowl": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L side marker mounting housing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L visible headlamp side pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L yoke joined foot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loader hatch handle": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loader hinge cast support": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loader hinge cast support.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loader hinge exposed end": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loader hinge exposed end.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B barrel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B carrying handle": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B contoured fixed stock": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B exterior trigger guard": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B flash suppressor": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B front sight support": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B lower gas assembly": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B rounded heat shield": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B separate top feed cover": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B shaped lower receiver": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B shaped pistol grip": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B visible side handle": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mirror bracket": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mirror bracket.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mirror bracket.002": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mirror bracket.003": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mirror housing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mirror housing.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mount pivot recessed cap": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mount pivot recessed cap.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mount transverse pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Pintle lock handle": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Port exhaust downturned armored deflector": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R D profile amber optic": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R D shaped indicator frame": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R blackout lower apertures": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R blackout recessed upper slit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R continuous formed lamp guard": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R guard welded foot 0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R guard welded foot 1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R indicator folded back carrier": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R pressed yoke side": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R pressed yoke side.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R retained R19 reflector lens": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R rounded blackout upper housing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R rounded headlamp bowl": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R side marker mounting housing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R visible headlamp side pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R yoke joined foot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R24 cast guide side bank -1": [
+        0.0,
+        -0.4088210463523865,
+        0.7415232062339783
+      ],
+      "R24 cast guide side bank 1": [
+        0.0,
+        -0.4088210463523865,
+        0.7415232062339783
+      ],
+      "R24 compact rounded guide insert": [
+        0.0,
+        -0.4088210463523865,
+        0.7415232062339783
+      ],
+      "R24 guide rear recess": [
+        0.0,
+        -0.4088210463523865,
+        0.7415232062339783
+      ],
+      "R25 continuous winch rope eye": [
+        0.0,
+        -0.4088210463523865,
+        0.7415232062339783
+      ],
+      "Rack deep folded channel return": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.002": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.003": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.004": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.005": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.006": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.007": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack folded end support": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack folded end support.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack folded end support.002": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack folded end support.003": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack lower attachment bracket": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack lower attachment bracket.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack lower attachment bracket.002": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack lower attachment bracket.003": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack lower attachment bracket.004": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack lower attachment bracket.005": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Ramp hinge": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Ramp hinge.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Ramp horizontal locking rod": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Ramp pedestrian access": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Ramp principal latch shaft": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Ramp shaped latch operating lever": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear armored ramp": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear clear lens": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear clear lens.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear door hinge barrel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear door hinge barrel.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear door hinge shaped leaf": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear door hinge shaped leaf.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear folded stowage tray -1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear folded stowage tray 1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear loader major spring barrel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear mud flap": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear mud flap.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear ramp recessed gasket": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear ramp upper grab -1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear red lens": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear red lens.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear tail lamp housing": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear tail lamp housing.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear towing eye -1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear towing eye 1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Receiver supported cradle": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Receiver supported cradle.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed external vision prism 0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed external vision prism 1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed external vision prism 2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed external vision prism 3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed external vision prism 4": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed external vision prism 5": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed external vision prism 6": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed external vision prism 7": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed fixed hatch hinge seat": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Restored gunner roof hatch": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Restored rear loader hexagonal hatch": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotating substantial cupola upper rim": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rounded lower mount cheek": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rounded lower mount cheek.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Shackle transverse pin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Shackle transverse pin.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Short stepped pintle": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Sight protective top lip": [
+        0.0,
+        -1.25,
+        2.8399999141693115
+      ],
+      "Towing lug cast attachment web": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Towing lug cast attachment web.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper glacis access plate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.002": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.003": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.004": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.005": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.006": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.007": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Visible suspension strut": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Visible suspension strut.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Visible suspension strut.002": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Visible suspension strut.003": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Visible suspension strut.004": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Visible suspension strut.005": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Visible suspension strut.006": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Visible suspension strut.007": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel clearance side plate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel clearance side plate.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel opening folded lip": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel opening folded lip.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel opening folded lip.002": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel opening folded lip.003": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel opening folded lip.004": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel opening folded lip.005": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel opening folded lip.006": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel opening folded lip.007": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel_L1_Rim": [
+        -1.2000000476837158,
+        2.049999952316284,
+        0.550000011920929
+      ],
+      "Wheel_L1_Tire": [
+        -1.2000000476837158,
+        2.049999952316284,
+        0.550000011920929
+      ],
+      "Wheel_L2_Rim": [
+        -1.2000000476837158,
+        0.6549999713897705,
+        0.550000011920929
+      ],
+      "Wheel_L2_Tire": [
+        -1.2000000476837158,
+        0.6549999713897705,
+        0.550000011920929
+      ],
+      "Wheel_L3_Rim": [
+        -1.2000000476837158,
+        -0.8700000047683716,
+        0.550000011920929
+      ],
+      "Wheel_L3_Tire": [
+        -1.2000000476837158,
+        -0.8700000047683716,
+        0.550000011920929
+      ],
+      "Wheel_L4_Rim": [
+        -1.2000000476837158,
+        -2.265000104904175,
+        0.550000011920929
+      ],
+      "Wheel_L4_Tire": [
+        -1.2000000476837158,
+        -2.265000104904175,
+        0.550000011920929
+      ],
+      "Wheel_R1_Rim": [
+        1.2000000476837158,
+        2.049999952316284,
+        0.550000011920929
+      ],
+      "Wheel_R1_Tire": [
+        1.2000000476837158,
+        2.049999952316284,
+        0.550000011920929
+      ],
+      "Wheel_R2_Rim": [
+        1.2000000476837158,
+        0.6549999713897705,
+        0.550000011920929
+      ],
+      "Wheel_R2_Tire": [
+        1.2000000476837158,
+        0.6549999713897705,
+        0.550000011920929
+      ],
+      "Wheel_R3_Rim": [
+        1.2000000476837158,
+        -0.8700000047683716,
+        0.550000011920929
+      ],
+      "Wheel_R3_Tire": [
+        1.2000000476837158,
+        -0.8700000047683716,
+        0.550000011920929
+      ],
+      "Wheel_R4_Rim": [
+        1.2000000476837158,
+        -2.265000104904175,
+        0.550000011920929
+      ],
+      "Wheel_R4_Tire": [
+        1.2000000476837158,
+        -2.265000104904175,
+        0.550000011920929
+      ],
+      "Winch drum exterior silhouette": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Winch shoulder protective hood": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 smoke bank 0 tube 0": [
+        1.0709540809727969e-08,
+        1.5133046815662965e-08,
+        1.408537464442361e-08
+      ],
+      "R27 smoke bank 0 tube 1": [
+        -8.996014599915725e-09,
+        -1.2711758756722702e-08,
+        -1.183171427499019e-08
+      ],
+      "R27 smoke bank 0 tube 2": [
+        8.996014599915725e-09,
+        1.2711758756722702e-08,
+        1.183171427499019e-08
+      ],
+      "R27 smoke bank 0 tube 3": [
+        -2.2704226054770515e-08,
+        -3.208205967553113e-08,
+        -2.98609954541007e-08
+      ],
+      "R27 smoke folded support 0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 smoke bank 1 tube 0": [
+        1.6761111609753243e-08,
+        8.380555804876622e-09,
+        2.196283510613739e-08
+      ],
+      "R27 smoke bank 1 tube 1": [
+        -2.703405055370922e-09,
+        -1.351702527685461e-09,
+        -3.5423928235189805e-09
+      ],
+      "R27 smoke bank 1 tube 2": [
+        2.703405055370922e-09,
+        1.351702527685461e-09,
+        3.5423928235189805e-09
+      ],
+      "R27 smoke bank 1 tube 3": [
+        -6.488171777618845e-09,
+        -3.2440858888094226e-09,
+        -8.501742421174185e-09
+      ],
+      "R27 smoke folded support 1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 smoke bank 2 tube 0": [
+        0.006626004818826914,
+        0.005140656605362892,
+        0.0064545306377112865
+      ],
+      "R27 smoke bank 2 tube 1": [
+        -0.008381801657378674,
+        -0.006502857431769371,
+        -0.008164889179170132
+      ],
+      "R27 smoke bank 2 tube 2": [
+        0.008381801657378674,
+        0.006502857431769371,
+        0.008164889179170132
+      ],
+      "R27 smoke bank 2 tube 3": [
+        -0.006626028101891279,
+        -0.00514067430049181,
+        -0.006454553455114365
+      ],
+      "R27 smoke folded support 2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 smoke bank 3 tube 0": [
+        -1.5279015386227002e-08,
+        -0.6199999451637268,
+        -0.065000019967556
+      ],
+      "R27 smoke bank 3 tube 1": [
+        -2.5131837944059043e-08,
+        -0.6199999451637268,
+        -0.0650000274181366
+      ],
+      "R27 smoke bank 3 tube 2": [
+        1.0444400011522248e-08,
+        -0.6200000047683716,
+        -0.06499998271465302
+      ],
+      "R27 smoke bank 3 tube 3": [
+        1.5279015386227002e-08,
+        -0.6200000643730164,
+        -0.06499997526407242
+      ],
+      "R27 smoke folded support 3": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack -1 row 0 continuous perforated web": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack -1 row 1 continuous perforated web": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack -1 retaining rod": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack 1 row 0 continuous perforated web": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack 1 row 1 continuous perforated web": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack 1 retaining rod": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 bent rack strap -1 -2.72": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack foot washer -1 -2.72": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 bent rack strap -1 -1.75": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack foot washer -1 -1.75": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 bent rack strap -1 -0.9": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack foot washer -1 -0.9": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 bent rack strap 1 -2.72": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack foot washer 1 -2.72": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 bent rack strap 1 -1.75": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack foot washer 1 -1.75": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 port pioneer tool carrier": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 tool carrier circular retainer": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 tool carrier retaining lead": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 upper column annular flange": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 upper rear lamp carrier -1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 upper rear lamp carrier 1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 documented wire cutter 0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 documented wire cutter 1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 tool carrier seated tab": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 tool carrier seated tab.001": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R28 tether seated end clip": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "TOW loaded round 1 front exterior": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "TOW loaded round 1 rear exterior": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "TOW loaded round 2 front exterior": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "TOW loaded round 2 rear exterior": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "reimport": {
+      "triangles": 6998,
+      "vertices": 5849,
+      "degenerate_triangles": 0,
+      "groups": {
+        "Fittings": 164,
+        "Underbody": 39,
+        "R23 cable guide": 50,
+        "Driver": 64,
+        "Hull": 400,
+        "R20 Mount": 216,
+        "R22 Exterior": 349,
+        "R20 Cupola": 388,
+        "Added fittings": 63,
+        "Launcher": 160,
+        "R23 towing": 168,
+        "R20 Lens": 80,
+        "R20 Lights": 529,
+        "R23 rear": 113,
+        "R20 Gun": 235,
+        "R24 guide": 66,
+        "R25 guide": 24,
+        "R27 racks": 784,
+        "R27 roof": 16,
+        "R27 tool carrier": 87,
+        "R27 smoke": 492,
+        "R27 launcher": 48,
+        "R27 rear lights": 12,
+        "R28 tool board": 2,
+        "R23 racks": 64,
+        "Side equipment": 48,
+        "R21 Cupola seat": 1,
+        "R30 loaded rounds": 144,
+        "Wheels": 2192
+      },
+      "bounds_min_m": [
+        -1.6200000047683716,
+        -3.619999647140503,
+        0.0
+      ],
+      "bounds_max_m": [
+        1.6200000047683716,
+        3.6110002994537354,
+        3.374000072479248
+      ],
+      "dimensions_m": [
+        3.240000009536743,
+        7.230999946594238,
+        3.374000072479248
+      ],
+      "materials": 3
+    },
+    "max_origin_error_m": 0.0,
+    "invalid_tangents": [],
+    "duplicate_faces": [],
+    "image_paths_verified": [
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_Fittings_BaseColor.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_Fittings_Normal.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_Fittings_Roughness.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_Fittings_Metallic.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_Fittings_BaseColor.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_Body_BaseColor.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_Body_Normal.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_Body_Roughness.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_Body_Metallic.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_Body_BaseColor.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_Wheels_BaseColor.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_Wheels_Normal.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_Wheels_Roughness.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_Wheels_Metallic.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_Wheels_BaseColor.png"
+    ],
+    "loaded_end_rays": [
+      {
+        "side": "Front",
+        "x": 0.06,
+        "offset": [
+          0,
+          0
+        ],
+        "nearest": [
+          0.3489995002746582,
+          "TOW loaded round 1 front exterior",
+          [
+            0.05999999865889549,
+            -0.3489995002746582,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": 0.06,
+        "offset": [
+          0.08,
+          0
+        ],
+        "nearest": [
+          0.3489995300769806,
+          "TOW loaded round 1 front exterior",
+          [
+            0.14000000059604645,
+            -0.3489995300769806,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": 0.06,
+        "offset": [
+          -0.08,
+          0
+        ],
+        "nearest": [
+          0.3489995002746582,
+          "TOW loaded round 1 front exterior",
+          [
+            -0.019999999552965164,
+            -0.3489995002746582,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": 0.06,
+        "offset": [
+          0,
+          0.08
+        ],
+        "nearest": [
+          0.3489994704723358,
+          "TOW loaded round 1 front exterior",
+          [
+            0.05999999865889549,
+            -0.3489994704723358,
+            3.0950000286102295
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": 0.06,
+        "offset": [
+          0,
+          -0.08
+        ],
+        "nearest": [
+          0.348999559879303,
+          "TOW loaded round 1 front exterior",
+          [
+            0.05999999865889549,
+            -0.348999559879303,
+            2.93500018119812
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": 0.06,
+        "offset": [
+          0,
+          0
+        ],
+        "nearest": [
+          0.33950042724609375,
+          "TOW loaded round 1 rear exterior",
+          [
+            0.05999999865889549,
+            -2.1604995727539062,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": 0.06,
+        "offset": [
+          0.08,
+          0
+        ],
+        "nearest": [
+          0.33950042724609375,
+          "TOW loaded round 1 rear exterior",
+          [
+            0.14000000059604645,
+            -2.1604995727539062,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": 0.06,
+        "offset": [
+          -0.08,
+          0
+        ],
+        "nearest": [
+          0.33950042724609375,
+          "TOW loaded round 1 rear exterior",
+          [
+            -0.019999999552965164,
+            -2.1604995727539062,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": 0.06,
+        "offset": [
+          0,
+          0.08
+        ],
+        "nearest": [
+          0.33950045704841614,
+          "TOW loaded round 1 rear exterior",
+          [
+            0.05999999865889549,
+            -2.1604995727539062,
+            3.0950000286102295
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": 0.06,
+        "offset": [
+          0,
+          -0.08
+        ],
+        "nearest": [
+          0.33950045704841614,
+          "TOW loaded round 1 rear exterior",
+          [
+            0.05999999865889549,
+            -2.1604995727539062,
+            2.93500018119812
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": -0.4,
+        "offset": [
+          0,
+          0
+        ],
+        "nearest": [
+          0.3489995002746582,
+          "TOW loaded round 2 front exterior",
+          [
+            -0.4000000059604645,
+            -0.3489995002746582,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": -0.4,
+        "offset": [
+          0.08,
+          0
+        ],
+        "nearest": [
+          0.3489995300769806,
+          "TOW loaded round 2 front exterior",
+          [
+            -0.3199999928474426,
+            -0.3489995300769806,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": -0.4,
+        "offset": [
+          -0.08,
+          0
+        ],
+        "nearest": [
+          0.3489995002746582,
+          "TOW loaded round 2 front exterior",
+          [
+            -0.48000001907348633,
+            -0.3489995002746582,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": -0.4,
+        "offset": [
+          0,
+          0.08
+        ],
+        "nearest": [
+          0.3489994704723358,
+          "TOW loaded round 2 front exterior",
+          [
+            -0.4000000059604645,
+            -0.3489994704723358,
+            3.0950000286102295
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": -0.4,
+        "offset": [
+          0,
+          -0.08
+        ],
+        "nearest": [
+          0.3489995002746582,
+          "TOW loaded round 2 front exterior",
+          [
+            -0.4000000059604645,
+            -0.3489995002746582,
+            2.93500018119812
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": -0.4,
+        "offset": [
+          0,
+          0
+        ],
+        "nearest": [
+          0.33950039744377136,
+          "TOW loaded round 2 rear exterior",
+          [
+            -0.4000000059604645,
+            -2.1604995727539062,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": -0.4,
+        "offset": [
+          0.08,
+          0
+        ],
+        "nearest": [
+          0.33950039744377136,
+          "TOW loaded round 2 rear exterior",
+          [
+            -0.3199999928474426,
+            -2.1604995727539062,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": -0.4,
+        "offset": [
+          -0.08,
+          0
+        ],
+        "nearest": [
+          0.33950042724609375,
+          "TOW loaded round 2 rear exterior",
+          [
+            -0.48000001907348633,
+            -2.1604995727539062,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": -0.4,
+        "offset": [
+          0,
+          0.08
+        ],
+        "nearest": [
+          0.33950042724609375,
+          "TOW loaded round 2 rear exterior",
+          [
+            -0.4000000059604645,
+            -2.1604995727539062,
+            3.0950000286102295
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": -0.4,
+        "offset": [
+          0,
+          -0.08
+        ],
+        "nearest": [
+          0.33950042724609375,
+          "TOW loaded round 2 rear exterior",
+          [
+            -0.4000000059604645,
+            -2.1604995727539062,
+            2.93500018119812
+          ]
+        ]
+      }
+    ],
+    "independent_factory_reimport": true
+  },
+  "1": {
+    "source": {
+      "triangles": 4162,
+      "vertices": 3549,
+      "degenerate_triangles": 0,
+      "groups": {
+        "R22 Exterior": 203,
+        "Wheels": 1168,
+        "Hull": 309,
+        "Underbody": 39,
+        "R23 towing": 50,
+        "Launcher": 274,
+        "R20 Mount": 70,
+        "R20 Cupola": 191,
+        "R21 Cupola seat": 1,
+        "Fittings": 128,
+        "R23 rear": 99,
+        "Side equipment": 48,
+        "R23 racks": 64,
+        "R27 rear lights": 12,
+        "R27 tool carrier": 30,
+        "R27 smoke": 292,
+        "R27 racks": 590,
+        "R27 roof": 16,
+        "R25 guide": 12,
+        "R24 guide": 36,
+        "R20 Lights": 226,
+        "R20 Lens": 48,
+        "R20 Gun": 71,
+        "Added fittings": 63,
+        "Driver": 52,
+        "R23 cable guide": 14,
+        "R27 launcher": 32,
+        "R30 loaded rounds": 24
+      },
+      "bounds_min_m": [
+        -1.6200000047683716,
+        -3.619999885559082,
+        0.0
+      ],
+      "bounds_max_m": [
+        1.6158462762832642,
+        3.598146438598633,
+        3.374000072479248
+      ],
+      "dimensions_m": [
+        3.2358462810516357,
+        7.218146324157715,
+        3.374000072479248
+      ],
+      "materials": 1
+    },
+    "origins": {
+      "Winch shoulder protective hood_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel_R4_Tire_LOD1": [
+        1.2000000476837158,
+        -2.265000104904175,
+        0.550000011920929
+      ],
+      "Wheel_R4_Rim_LOD1": [
+        1.2000000476837158,
+        -2.265000104904175,
+        0.550000011920929
+      ],
+      "Wheel_R3_Tire_LOD1": [
+        1.2000000476837158,
+        -0.8700000047683716,
+        0.550000011920929
+      ],
+      "Wheel_R3_Rim_LOD1": [
+        1.2000000476837158,
+        -0.8700000047683716,
+        0.550000011920929
+      ],
+      "Wheel_R2_Tire_LOD1": [
+        1.2000000476837158,
+        0.6549999713897705,
+        0.550000011920929
+      ],
+      "Wheel_R2_Rim_LOD1": [
+        1.2000000476837158,
+        0.6549999713897705,
+        0.550000011920929
+      ],
+      "Wheel_R1_Tire_LOD1": [
+        1.2000000476837158,
+        2.049999952316284,
+        0.550000011920929
+      ],
+      "Wheel_R1_Rim_LOD1": [
+        1.2000000476837158,
+        2.049999952316284,
+        0.550000011920929
+      ],
+      "Wheel_L4_Tire_LOD1": [
+        -1.2000000476837158,
+        -2.265000104904175,
+        0.550000011920929
+      ],
+      "Wheel_L4_Rim_LOD1": [
+        -1.2000000476837158,
+        -2.265000104904175,
+        0.550000011920929
+      ],
+      "Wheel_L3_Tire_LOD1": [
+        -1.2000000476837158,
+        -0.8700000047683716,
+        0.550000011920929
+      ],
+      "Wheel_L3_Rim_LOD1": [
+        -1.2000000476837158,
+        -0.8700000047683716,
+        0.550000011920929
+      ],
+      "Wheel_L2_Tire_LOD1": [
+        -1.2000000476837158,
+        0.6549999713897705,
+        0.550000011920929
+      ],
+      "Wheel_L2_Rim_LOD1": [
+        -1.2000000476837158,
+        0.6549999713897705,
+        0.550000011920929
+      ],
+      "Wheel_L1_Tire_LOD1": [
+        -1.2000000476837158,
+        2.049999952316284,
+        0.550000011920929
+      ],
+      "Wheel_L1_Rim_LOD1": [
+        -1.2000000476837158,
+        2.049999952316284,
+        0.550000011920929
+      ],
+      "Wheel opening folded lip_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel opening folded lip.007_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel opening folded lip.006_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel opening folded lip.005_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel opening folded lip.004_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel opening folded lip.003_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel opening folded lip.002_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel opening folded lip.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel clearance side plate_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel clearance side plate.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Visible suspension strut.007_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Visible suspension strut.006_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Visible suspension strut.005_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Visible suspension strut.004_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Visible suspension strut.002_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.007_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.006_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.005_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.004_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.003_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.002_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper glacis access plate_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Towing lug cast attachment web_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Towing lug cast attachment web.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "TOW tube mouth_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "TOW tube mouth.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "TOW dark inner sleeve_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "TOW dark inner sleeve.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Sight protective top lip_LOD1": [
+        0.0,
+        -1.25,
+        2.8399999141693115
+      ],
+      "Short stepped pintle_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotating substantial cupola upper rim_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Restored rear loader hexagonal hatch_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Restored gunner roof hatch_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed fixed hatch hinge seat_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed external vision prism 7_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed external vision prism 6_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed external vision prism 5_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed external vision prism 3_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed external vision prism 2_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed external vision prism 0_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Receiver supported cradle_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Receiver supported cradle.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear tube collar_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear tube collar.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear towing eye 1_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear towing eye -1_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear tail lamp housing_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear tail lamp housing.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear red lens_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear red lens.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear ramp upper grab -1_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear ramp recessed gasket_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear mud flap_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear mud flap.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear loader major spring barrel_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear folded stowage tray 1_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear folded stowage tray -1_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear door hinge shaped leaf_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear door hinge shaped leaf.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear door hinge barrel_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear door hinge barrel.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear clear lens_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear clear lens.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear armored ramp_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Ramp shaped latch operating lever_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Ramp principal latch shaft_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Ramp pedestrian access_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Ramp horizontal locking rod_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Ramp hinge_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Ramp hinge.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack lower attachment bracket_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack lower attachment bracket.005_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack lower attachment bracket.004_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack lower attachment bracket.003_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack lower attachment bracket.002_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack lower attachment bracket.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack folded end support_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack folded end support.003_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack folded end support.002_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack folded end support.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.007_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.006_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.005_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.004_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.003_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.002_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 upper rear lamp carrier 1_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 upper rear lamp carrier -1_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 tool carrier seated tab_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 tool carrier seated tab.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 tool carrier circular retainer_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 smoke folded support 3_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 smoke folded support 2_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 smoke folded support 1_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 smoke folded support 0_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 smoke bank 3 tube 3_LOD1": [
+        1.5279015386227002e-08,
+        -0.6200000643730164,
+        -0.06499997526407242
+      ],
+      "R27 smoke bank 3 tube 2_LOD1": [
+        1.0444400011522248e-08,
+        -0.6200000047683716,
+        -0.06499998271465302
+      ],
+      "R27 smoke bank 3 tube 1_LOD1": [
+        -2.5131837944059043e-08,
+        -0.6199999451637268,
+        -0.0650000274181366
+      ],
+      "R27 smoke bank 3 tube 0_LOD1": [
+        -1.5279015386227002e-08,
+        -0.6199999451637268,
+        -0.065000019967556
+      ],
+      "R27 smoke bank 2 tube 3_LOD1": [
+        -0.006626028101891279,
+        -0.00514067430049181,
+        -0.006454553455114365
+      ],
+      "R27 smoke bank 2 tube 2_LOD1": [
+        0.008381801657378674,
+        0.006502857431769371,
+        0.008164889179170132
+      ],
+      "R27 smoke bank 2 tube 1_LOD1": [
+        -0.008381801657378674,
+        -0.006502857431769371,
+        -0.008164889179170132
+      ],
+      "R27 smoke bank 2 tube 0_LOD1": [
+        0.006626004818826914,
+        0.005140656605362892,
+        0.0064545306377112865
+      ],
+      "R27 smoke bank 1 tube 3_LOD1": [
+        -6.488171777618845e-09,
+        -3.2440858888094226e-09,
+        -8.501742421174185e-09
+      ],
+      "R27 smoke bank 1 tube 2_LOD1": [
+        2.703405055370922e-09,
+        1.351702527685461e-09,
+        3.5423928235189805e-09
+      ],
+      "R27 smoke bank 1 tube 1_LOD1": [
+        -2.703405055370922e-09,
+        -1.351702527685461e-09,
+        -3.5423928235189805e-09
+      ],
+      "R27 smoke bank 1 tube 0_LOD1": [
+        1.6761111609753243e-08,
+        8.380555804876622e-09,
+        2.196283510613739e-08
+      ],
+      "R27 smoke bank 0 tube 3_LOD1": [
+        -2.2704226054770515e-08,
+        -3.208205967553113e-08,
+        -2.98609954541007e-08
+      ],
+      "R27 smoke bank 0 tube 2_LOD1": [
+        8.996014599915725e-09,
+        1.2711758756722702e-08,
+        1.183171427499019e-08
+      ],
+      "R27 smoke bank 0 tube 1_LOD1": [
+        -8.996014599915725e-09,
+        -1.2711758756722702e-08,
+        -1.183171427499019e-08
+      ],
+      "R27 smoke bank 0 tube 0_LOD1": [
+        1.0709540809727969e-08,
+        1.5133046815662965e-08,
+        1.408537464442361e-08
+      ],
+      "R27 rack 1 row 1 continuous perforated web_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack 1 row 0 continuous perforated web_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack 1 retaining rod_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack -1 row 1 continuous perforated web_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack -1 row 0 continuous perforated web_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack -1 retaining rod_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 port pioneer tool carrier_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 documented wire cutter 1_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 documented wire cutter 0_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 bent rack strap 1 -2.72_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 bent rack strap 1 -1.75_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 bent rack strap -1 -2.72_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 bent rack strap -1 -1.75_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 bent rack strap -1 -0.9_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R25 continuous winch rope eye_LOD1": [
+        0.0,
+        -0.4088210463523865,
+        0.7415232062339783
+      ],
+      "R24 guide rear recess_LOD1": [
+        0.0,
+        -0.4088210463523865,
+        0.7415232062339783
+      ],
+      "R24 compact rounded guide insert_LOD1": [
+        0.0,
+        -0.4088210463523865,
+        0.7415232062339783
+      ],
+      "R24 cast guide side bank 1_LOD1": [
+        0.0,
+        -0.4088210463523865,
+        0.7415232062339783
+      ],
+      "R24 cast guide side bank -1_LOD1": [
+        0.0,
+        -0.4088210463523865,
+        0.7415232062339783
+      ],
+      "R side marker mounting housing_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R rounded headlamp bowl_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R rounded blackout upper housing_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R retained R19 reflector lens_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R indicator folded back carrier_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R D shaped indicator frame_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R D profile amber optic_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R continuous formed lamp guard_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R blackout recessed upper slit_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R blackout lower apertures_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Port exhaust downturned armored deflector_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mount transverse pivot_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mirror housing_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mirror housing.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mirror bracket_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mirror bracket.003_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mirror bracket.002_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mirror bracket.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B shaped pistol grip_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B shaped lower receiver_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B separate top feed cover_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B rounded heat shield_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B contoured fixed stock_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B barrel_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loader hinge exposed end_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loader hinge exposed end.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loader hinge cast support_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loader hinge cast support.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loader hatch handle_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L side marker mounting housing_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L rounded headlamp bowl_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L rounded blackout upper housing_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L retained R19 reflector lens_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L indicator folded back carrier_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L D shaped indicator frame_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L D profile amber optic_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L continuous formed lamp guard_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L blackout recessed upper slit_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L blackout lower apertures_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Hatch visible inner retaining strap_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Hatch fixed hinge ear_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Hatch fixed hinge ear.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Gunner hatch rear hinge_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Gunner hatch rear hinge.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Front shoulder grab2_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Front shoulder grab2.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Front shoulder grab1_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Front shoulder grab1.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Front shoulder grab0_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Front shoulder grab0.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Forged front towing shackle_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Forged front towing shackle.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Flat hull belly_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed vision housing 7_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed vision housing 6_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed vision housing 3_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed vision housing 2_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed vision housing 1_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed vision housing 0_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed cupola lower bearing seat_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ETS round rotating column_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ETS pitched twin enclosure_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ETS load spreading saddle_LOD1": [
+        0.0,
+        -1.25,
+        2.180000066757202
+      ],
+      "ETS door hinge_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ETS door hinge.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ETS cradle cheek_LOD1": [
+        0.0,
+        -1.25,
+        2.180000066757202
+      ],
+      "ETS cradle cheek.001_LOD1": [
+        0.0,
+        -1.25,
+        2.180000066757202
+      ],
+      "ETS closed protective sensor door_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Engine deck vent_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Early ETS offset sight housing_LOD1": [
+        0.0,
+        -1.25,
+        2.8399999141693115
+      ],
+      "Driver viewer recessed face_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver viewer protective hoop_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver viewer compact body_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver hatch hinge block_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver hatch hinge block.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver angled vision housing_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver angled vision housing.002_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Documented open hatch lid_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Deck lifting grab2_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Deck lifting grab2.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Deck lifting grab1_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Deck lifting grab1.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Deck lifting grab0_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Deck lifting grab0.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Cupola visible inner shadow backing_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Cupola curved rim gun flange_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Continuous angular welded hull_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Closed driver armored hatch_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Cable guide broad flared mounting base_LOD1": [
+        0.0,
+        -0.4088210463523865,
+        0.7415232062339783
+      ],
+      "Axle beam_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Axle beam.003_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Axle beam.002_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Axle beam.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Antenna whip_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Antenna whip.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Antenna foot_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Antenna foot.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver vision glass_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver vision glass.002_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ETS elevation bearing_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Exhaust lower dark outlet_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed vision housing 4_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed vision housing 5_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Interior vision cover 1_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Interior vision cover 5_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed external vision prism 1_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Recessed external vision prism 4_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Visible suspension strut_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Visible suspension strut.001_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Visible suspension strut.003_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Winch drum exterior silhouette_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 upper column annular flange_LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loaded TOW 1 Front LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loaded TOW 1 Rear LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loaded TOW 2 Front LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loaded TOW 2 Rear LOD1": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "reimport": {
+      "triangles": 4162,
+      "vertices": 3549,
+      "degenerate_triangles": 0,
+      "groups": {
+        "Fittings": 128,
+        "Underbody": 39,
+        "R23 cable guide": 14,
+        "Driver": 52,
+        "Hull": 309,
+        "R20 Mount": 70,
+        "R20 Cupola": 191,
+        "Added fittings": 63,
+        "R22 Exterior": 203,
+        "Launcher": 274,
+        "R23 towing": 50,
+        "R20 Lens": 48,
+        "R20 Lights": 226,
+        "R30 loaded rounds": 24,
+        "R23 rear": 99,
+        "R20 Gun": 71,
+        "R24 guide": 36,
+        "R25 guide": 12,
+        "R27 racks": 590,
+        "R27 roof": 16,
+        "R27 tool carrier": 30,
+        "R27 smoke": 292,
+        "R27 launcher": 32,
+        "R27 rear lights": 12,
+        "R23 racks": 64,
+        "Side equipment": 48,
+        "R21 Cupola seat": 1,
+        "Wheels": 1168
+      },
+      "bounds_min_m": [
+        -1.6200000047683716,
+        -3.619999647140503,
+        0.0
+      ],
+      "bounds_max_m": [
+        1.6158462762832642,
+        3.598146677017212,
+        3.374000072479248
+      ],
+      "dimensions_m": [
+        3.2358462810516357,
+        7.218146324157715,
+        3.374000072479248
+      ],
+      "materials": 1
+    },
+    "max_origin_error_m": 0.0,
+    "invalid_tangents": [],
+    "duplicate_faces": [],
+    "image_paths_verified": [
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_LOD1_BaseColor.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_LOD1_Normal.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_LOD1_Roughness.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_LOD1_Metallic.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_LOD1_BaseColor.png"
+    ],
+    "loaded_end_rays": [
+      {
+        "side": "Front",
+        "x": 0.06,
+        "offset": [
+          0,
+          0
+        ],
+        "nearest": [
+          0.34599947929382324,
+          "Loaded TOW 1 Front LOD1",
+          [
+            0.05999999865889549,
+            -0.34599947929382324,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": 0.06,
+        "offset": [
+          0.08,
+          0
+        ],
+        "nearest": [
+          0.34599950909614563,
+          "Loaded TOW 1 Front LOD1",
+          [
+            0.14000000059604645,
+            -0.34599950909614563,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": 0.06,
+        "offset": [
+          -0.08,
+          0
+        ],
+        "nearest": [
+          0.34599950909614563,
+          "Loaded TOW 1 Front LOD1",
+          [
+            -0.019999999552965164,
+            -0.34599950909614563,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": 0.06,
+        "offset": [
+          0,
+          0.08
+        ],
+        "nearest": [
+          0.34599947929382324,
+          "Loaded TOW 1 Front LOD1",
+          [
+            0.05999999865889549,
+            -0.34599947929382324,
+            3.0950000286102295
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": 0.06,
+        "offset": [
+          0,
+          -0.08
+        ],
+        "nearest": [
+          0.34599950909614563,
+          "Loaded TOW 1 Front LOD1",
+          [
+            0.05999999865889549,
+            -0.34599950909614563,
+            2.93500018119812
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": 0.06,
+        "offset": [
+          0,
+          0
+        ],
+        "nearest": [
+          0.31600049138069153,
+          "Loaded TOW 1 Rear LOD1",
+          [
+            0.05999999865889549,
+            -2.183999538421631,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": 0.06,
+        "offset": [
+          0.08,
+          0
+        ],
+        "nearest": [
+          0.31600049138069153,
+          "Loaded TOW 1 Rear LOD1",
+          [
+            0.14000000059604645,
+            -2.183999538421631,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": 0.06,
+        "offset": [
+          -0.08,
+          0
+        ],
+        "nearest": [
+          0.31600049138069153,
+          "Loaded TOW 1 Rear LOD1",
+          [
+            -0.019999999552965164,
+            -2.183999538421631,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": 0.06,
+        "offset": [
+          0,
+          0.08
+        ],
+        "nearest": [
+          0.31600049138069153,
+          "Loaded TOW 1 Rear LOD1",
+          [
+            0.05999999865889549,
+            -2.183999538421631,
+            3.0950000286102295
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": 0.06,
+        "offset": [
+          0,
+          -0.08
+        ],
+        "nearest": [
+          0.31600049138069153,
+          "Loaded TOW 1 Rear LOD1",
+          [
+            0.05999999865889549,
+            -2.183999538421631,
+            2.93500018119812
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": -0.4,
+        "offset": [
+          0,
+          0
+        ],
+        "nearest": [
+          0.34599950909614563,
+          "Loaded TOW 2 Front LOD1",
+          [
+            -0.4000000059604645,
+            -0.34599950909614563,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": -0.4,
+        "offset": [
+          0.08,
+          0
+        ],
+        "nearest": [
+          0.34599947929382324,
+          "Loaded TOW 2 Front LOD1",
+          [
+            -0.3199999928474426,
+            -0.34599947929382324,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": -0.4,
+        "offset": [
+          -0.08,
+          0
+        ],
+        "nearest": [
+          0.34599947929382324,
+          "Loaded TOW 2 Front LOD1",
+          [
+            -0.48000001907348633,
+            -0.34599947929382324,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": -0.4,
+        "offset": [
+          0,
+          0.08
+        ],
+        "nearest": [
+          0.34599947929382324,
+          "Loaded TOW 2 Front LOD1",
+          [
+            -0.4000000059604645,
+            -0.34599947929382324,
+            3.0950000286102295
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": -0.4,
+        "offset": [
+          0,
+          -0.08
+        ],
+        "nearest": [
+          0.34599947929382324,
+          "Loaded TOW 2 Front LOD1",
+          [
+            -0.4000000059604645,
+            -0.34599947929382324,
+            2.93500018119812
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": -0.4,
+        "offset": [
+          0,
+          0
+        ],
+        "nearest": [
+          0.31600043177604675,
+          "Loaded TOW 2 Rear LOD1",
+          [
+            -0.4000000059604645,
+            -2.183999538421631,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": -0.4,
+        "offset": [
+          0.08,
+          0
+        ],
+        "nearest": [
+          0.31600049138069153,
+          "Loaded TOW 2 Rear LOD1",
+          [
+            -0.3199999928474426,
+            -2.183999538421631,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": -0.4,
+        "offset": [
+          -0.08,
+          0
+        ],
+        "nearest": [
+          0.31600043177604675,
+          "Loaded TOW 2 Rear LOD1",
+          [
+            -0.48000001907348633,
+            -2.183999538421631,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": -0.4,
+        "offset": [
+          0,
+          0.08
+        ],
+        "nearest": [
+          0.31600043177604675,
+          "Loaded TOW 2 Rear LOD1",
+          [
+            -0.4000000059604645,
+            -2.183999538421631,
+            3.0950000286102295
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": -0.4,
+        "offset": [
+          0,
+          -0.08
+        ],
+        "nearest": [
+          0.31600043177604675,
+          "Loaded TOW 2 Rear LOD1",
+          [
+            -0.4000000059604645,
+            -2.183999538421631,
+            2.93500018119812
+          ]
+        ]
+      }
+    ],
+    "independent_factory_reimport": true
+  },
+  "2": {
+    "source": {
+      "triangles": 1089,
+      "vertices": 844,
+      "degenerate_triangles": 0,
+      "groups": {
+        "Wheels": 432,
+        "Hull": 222,
+        "R20 Mount": 14,
+        "R20 Cupola": 32,
+        "R22 Exterior": 30,
+        "Fittings": 22,
+        "R23 racks": 64,
+        "R27 smoke": 42,
+        "R27 racks": 13,
+        "R20 Lights": 72,
+        "R20 Lens": 44,
+        "R20 Gun": 24,
+        "Launcher": 36,
+        "Driver": 10,
+        "R28 detail": 16,
+        "R30 loaded rounds": 16
+      },
+      "bounds_min_m": [
+        -1.6146000623703003,
+        -3.5865750312805176,
+        0.0
+      ],
+      "bounds_max_m": [
+        1.6158462762832642,
+        3.430000066757202,
+        3.359999895095825
+      ],
+      "dimensions_m": [
+        3.2304463386535645,
+        7.01657509803772,
+        3.359999895095825
+      ],
+      "materials": 1
+    },
+    "origins": {
+      "Wheel_R4_Tire_LOD2": [
+        1.2000000476837158,
+        -2.265000104904175,
+        0.550000011920929
+      ],
+      "Wheel_R3_Tire_LOD2": [
+        1.2000000476837158,
+        -0.8700000047683716,
+        0.550000011920929
+      ],
+      "Wheel_R2_Tire_LOD2": [
+        1.2000000476837158,
+        0.6549999713897705,
+        0.550000011920929
+      ],
+      "Wheel_R1_Tire_LOD2": [
+        1.2000000476837158,
+        2.049999952316284,
+        0.550000011920929
+      ],
+      "Wheel_L4_Tire_LOD2": [
+        -1.2000000476837158,
+        -2.265000104904175,
+        0.550000011920929
+      ],
+      "Wheel_L3_Tire_LOD2": [
+        -1.2000000476837158,
+        -0.8700000047683716,
+        0.550000011920929
+      ],
+      "Wheel_L2_Tire_LOD2": [
+        -1.2000000476837158,
+        0.6549999713897705,
+        0.550000011920929
+      ],
+      "Wheel_L1_Tire_LOD2": [
+        -1.2000000476837158,
+        2.049999952316284,
+        0.550000011920929
+      ],
+      "Wheel clearance side plate_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Wheel clearance side plate.001_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.007_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.006_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.005_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.004_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.003_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.002_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Upper shoulder armor.001_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Short stepped pintle_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rotating substantial cupola upper rim_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Restored rear loader hexagonal hatch_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear tail lamp housing_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear tail lamp housing.001_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear mud flap_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear mud flap.001_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear folded stowage tray 1_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear folded stowage tray -1_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rear armored ramp_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Ramp pedestrian access_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.007_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.006_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.005_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.004_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.003_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.002_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Rack deep folded channel return.001_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 smoke folded support 3_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 smoke folded support 2_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 smoke folded support 1_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 smoke folded support 0_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack 1 row 1 continuous perforated web_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack 1 row 0 continuous perforated web_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack -1 row 1 continuous perforated web_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 rack -1 row 0 continuous perforated web_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 bent rack strap 1 -2.72_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 bent rack strap 1 -1.75_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 bent rack strap -1 -2.72_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 bent rack strap -1 -1.75_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R27 bent rack strap -1 -0.9_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R rounded headlamp bowl_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R retained R19 reflector lens_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R D profile amber optic_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "R continuous formed lamp guard_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mirror housing_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Mirror housing.001_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B shaped lower receiver_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B contoured fixed stock_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "M240B barrel_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L rounded headlamp bowl_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L retained R19 reflector lens_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L D profile amber optic_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "L continuous formed lamp guard_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ETS round rotating column_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ETS pitched twin enclosure_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Early ETS offset sight housing_LOD2": [
+        0.0,
+        -1.25,
+        2.8399999141693115
+      ],
+      "Driver angled vision housing_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Driver angled vision housing.002_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Documented open hatch lid_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Continuous angular welded hull_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Closed driver armored hatch_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Fixed cupola lower bearing seat_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Winch drum exterior silhouette_LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loaded TOW 1 Front LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loaded TOW 1 Rear LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loaded TOW 2 Front LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Loaded TOW 2 Rear LOD2": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "reimport": {
+      "triangles": 1089,
+      "vertices": 844,
+      "degenerate_triangles": 0,
+      "groups": {
+        "Driver": 10,
+        "Hull": 222,
+        "R20 Cupola": 32,
+        "Launcher": 36,
+        "R28 detail": 16,
+        "R20 Lens": 44,
+        "R20 Lights": 72,
+        "R30 loaded rounds": 16,
+        "R20 Gun": 24,
+        "Fittings": 22,
+        "R27 racks": 13,
+        "R27 smoke": 42,
+        "R23 racks": 64,
+        "R22 Exterior": 30,
+        "R20 Mount": 14,
+        "Wheels": 432
+      },
+      "bounds_min_m": [
+        -1.6146000623703003,
+        -3.5865747928619385,
+        0.0
+      ],
+      "bounds_max_m": [
+        1.6158462762832642,
+        3.4300003051757812,
+        3.359999656677246
+      ],
+      "dimensions_m": [
+        3.2304463386535645,
+        7.01657509803772,
+        3.359999656677246
+      ],
+      "materials": 1
+    },
+    "max_origin_error_m": 0.0,
+    "invalid_tangents": [],
+    "duplicate_faces": [],
+    "image_paths_verified": [
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_LOD2_BaseColor.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_LOD2_Normal.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_LOD2_Roughness.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_LOD2_Metallic.png",
+      "%USERPROFILE%\\Downloads\\War_Skylines_II_FACTORY_ECONOMY\\Asset_Work\\M1134\\M1134_R30_Loaded_Launcher\\CS2_Import\\M1134_R30_LOD2_BaseColor.png"
+    ],
+    "loaded_end_rays": [
+      {
+        "side": "Front",
+        "x": 0.06,
+        "offset": [
+          0,
+          0
+        ],
+        "nearest": [
+          0.34599947929382324,
+          "Loaded TOW 1 Front LOD2",
+          [
+            0.05999999865889549,
+            -0.34599947929382324,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": 0.06,
+        "offset": [
+          0.08,
+          0
+        ],
+        "nearest": [
+          0.345999538898468,
+          "Loaded TOW 1 Front LOD2",
+          [
+            0.14000000059604645,
+            -0.345999538898468,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": 0.06,
+        "offset": [
+          -0.08,
+          0
+        ],
+        "nearest": [
+          0.34599947929382324,
+          "Loaded TOW 1 Front LOD2",
+          [
+            -0.019999999552965164,
+            -0.34599947929382324,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": 0.06,
+        "offset": [
+          0,
+          0.08
+        ],
+        "nearest": [
+          0.34599947929382324,
+          "Loaded TOW 1 Front LOD2",
+          [
+            0.05999999865889549,
+            -0.34599947929382324,
+            3.0950000286102295
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": 0.06,
+        "offset": [
+          0,
+          -0.08
+        ],
+        "nearest": [
+          0.34599947929382324,
+          "Loaded TOW 1 Front LOD2",
+          [
+            0.05999999865889549,
+            -0.34599947929382324,
+            2.93500018119812
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": 0.06,
+        "offset": [
+          0,
+          0
+        ],
+        "nearest": [
+          0.31600046157836914,
+          "Loaded TOW 1 Rear LOD2",
+          [
+            0.05999999865889549,
+            -2.183999538421631,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": 0.06,
+        "offset": [
+          0.08,
+          0
+        ],
+        "nearest": [
+          0.31600049138069153,
+          "Loaded TOW 1 Rear LOD2",
+          [
+            0.14000000059604645,
+            -2.183999538421631,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": 0.06,
+        "offset": [
+          -0.08,
+          0
+        ],
+        "nearest": [
+          0.31600049138069153,
+          "Loaded TOW 1 Rear LOD2",
+          [
+            -0.019999999552965164,
+            -2.183999538421631,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": 0.06,
+        "offset": [
+          0,
+          0.08
+        ],
+        "nearest": [
+          0.31600049138069153,
+          "Loaded TOW 1 Rear LOD2",
+          [
+            0.05999999865889549,
+            -2.183999538421631,
+            3.0950000286102295
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": 0.06,
+        "offset": [
+          0,
+          -0.08
+        ],
+        "nearest": [
+          0.31600049138069153,
+          "Loaded TOW 1 Rear LOD2",
+          [
+            0.05999999865889549,
+            -2.183999538421631,
+            2.93500018119812
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": -0.4,
+        "offset": [
+          0,
+          0
+        ],
+        "nearest": [
+          0.34599950909614563,
+          "Loaded TOW 2 Front LOD2",
+          [
+            -0.4000000059604645,
+            -0.34599950909614563,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": -0.4,
+        "offset": [
+          0.08,
+          0
+        ],
+        "nearest": [
+          0.34599950909614563,
+          "Loaded TOW 2 Front LOD2",
+          [
+            -0.3199999928474426,
+            -0.34599950909614563,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": -0.4,
+        "offset": [
+          -0.08,
+          0
+        ],
+        "nearest": [
+          0.34599950909614563,
+          "Loaded TOW 2 Front LOD2",
+          [
+            -0.48000001907348633,
+            -0.34599950909614563,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": -0.4,
+        "offset": [
+          0,
+          0.08
+        ],
+        "nearest": [
+          0.34599947929382324,
+          "Loaded TOW 2 Front LOD2",
+          [
+            -0.4000000059604645,
+            -0.34599947929382324,
+            3.0950000286102295
+          ]
+        ]
+      },
+      {
+        "side": "Front",
+        "x": -0.4,
+        "offset": [
+          0,
+          -0.08
+        ],
+        "nearest": [
+          0.34599947929382324,
+          "Loaded TOW 2 Front LOD2",
+          [
+            -0.4000000059604645,
+            -0.34599947929382324,
+            2.93500018119812
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": -0.4,
+        "offset": [
+          0,
+          0
+        ],
+        "nearest": [
+          0.31600046157836914,
+          "Loaded TOW 2 Rear LOD2",
+          [
+            -0.4000000059604645,
+            -2.183999538421631,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": -0.4,
+        "offset": [
+          0.08,
+          0
+        ],
+        "nearest": [
+          0.31600043177604675,
+          "Loaded TOW 2 Rear LOD2",
+          [
+            -0.3199999928474426,
+            -2.183999538421631,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": -0.4,
+        "offset": [
+          -0.08,
+          0
+        ],
+        "nearest": [
+          0.31600046157836914,
+          "Loaded TOW 2 Rear LOD2",
+          [
+            -0.48000001907348633,
+            -2.183999538421631,
+            3.015000104904175
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": -0.4,
+        "offset": [
+          0,
+          0.08
+        ],
+        "nearest": [
+          0.31600043177604675,
+          "Loaded TOW 2 Rear LOD2",
+          [
+            -0.4000000059604645,
+            -2.183999538421631,
+            3.0950000286102295
+          ]
+        ]
+      },
+      {
+        "side": "Rear",
+        "x": -0.4,
+        "offset": [
+          0,
+          -0.08
+        ],
+        "nearest": [
+          0.31600043177604675,
+          "Loaded TOW 2 Rear LOD2",
+          [
+            -0.4000000059604645,
+            -2.183999538421631,
+            2.93500018119812
+          ]
+        ]
+      }
+    ],
+    "independent_factory_reimport": true
+  }
+}

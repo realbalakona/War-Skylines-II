@@ -1,0 +1,302 @@
+{
+  "M1A2Abrams_APS_LOD0": {
+    "triangles": 2996,
+    "bounds": [
+      [
+        -1.8930506706237793,
+        -4.004277229309082,
+        3.440339014559868e-06
+      ],
+      [
+        1.8930511474609375,
+        5.864799499511719,
+        3.5602662563323975
+      ]
+    ],
+    "objects": 182,
+    "empty": [],
+    "missingUVorMaterial": [],
+    "degenerate": 0,
+    "duplicateWithinMesh": 0,
+    "images": [
+      [
+        "M1A2Abrams_BaseColor.png",
+        true
+      ],
+      [
+        "M1A2Abrams_BaseColor.png.001",
+        true
+      ],
+      [
+        "M1A2Abrams_Emissive.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Metallic.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Normal.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Roughness.png",
+        true
+      ]
+    ],
+    "distinctMaterials": [
+      "M1A2Abrams_Mtl"
+    ],
+    "maxSlotsPerObject": 1
+  },
+  "M1A2Abrams_APS_LOD1": {
+    "triangles": 1845,
+    "bounds": [
+      [
+        -1.8930506706237793,
+        -3.9650001525878906,
+        3.440339014559868e-06
+      ],
+      [
+        1.8930511474609375,
+        5.864799499511719,
+        3.5602328777313232
+      ]
+    ],
+    "objects": 100,
+    "empty": [],
+    "missingUVorMaterial": [],
+    "degenerate": 0,
+    "duplicateWithinMesh": 0,
+    "images": [
+      [
+        "M1A2Abrams_BaseColor.png",
+        true
+      ],
+      [
+        "M1A2Abrams_BaseColor.png.001",
+        true
+      ],
+      [
+        "M1A2Abrams_Emissive.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Metallic.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Normal.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Roughness.png",
+        true
+      ]
+    ],
+    "distinctMaterials": [
+      "M1A2Abrams_Mtl"
+    ],
+    "maxSlotsPerObject": 1
+  },
+  "M1A2Abrams_APS_LOD2": {
+    "triangles": 593,
+    "bounds": [
+      [
+        -1.828799843788147,
+        -3.9650001525878906,
+        3.4345600852248026e-06
+      ],
+      [
+        1.828800082206726,
+        5.86343240737915,
+        2.9678945541381836
+      ]
+    ],
+    "objects": 38,
+    "empty": [],
+    "missingUVorMaterial": [],
+    "degenerate": 0,
+    "duplicateWithinMesh": 0,
+    "images": [
+      [
+        "M1A2Abrams_BaseColor.png",
+        true
+      ],
+      [
+        "M1A2Abrams_BaseColor.png.001",
+        true
+      ],
+      [
+        "M1A2Abrams_Emissive.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Metallic.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Normal.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Roughness.png",
+        true
+      ]
+    ],
+    "distinctMaterials": [
+      "M1A2Abrams_LOD2_Mtl"
+    ],
+    "maxSlotsPerObject": 1
+  },
+  "M1A2Abrams_NoAPS_LOD0": {
+    "triangles": 2804,
+    "bounds": [
+      [
+        -1.856799840927124,
+        -4.004277229309082,
+        3.440339014559868e-06
+      ],
+      [
+        1.8568000793457031,
+        5.864799499511719,
+        3.5602662563323975
+      ]
+    ],
+    "objects": 168,
+    "empty": [],
+    "missingUVorMaterial": [],
+    "degenerate": 0,
+    "duplicateWithinMesh": 0,
+    "images": [
+      [
+        "M1A2Abrams_BaseColor.png",
+        true
+      ],
+      [
+        "M1A2Abrams_BaseColor.png.001",
+        true
+      ],
+      [
+        "M1A2Abrams_Emissive.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Metallic.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Normal.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Roughness.png",
+        true
+      ]
+    ],
+    "distinctMaterials": [
+      "M1A2Abrams_Mtl"
+    ],
+    "maxSlotsPerObject": 1
+  },
+  "M1A2Abrams_NoAPS_LOD1": {
+    "triangles": 1773,
+    "bounds": [
+      [
+        -1.828799843788147,
+        -3.9650001525878906,
+        3.440339014559868e-06
+      ],
+      [
+        1.828800082206726,
+        5.864799499511719,
+        3.5602328777313232
+      ]
+    ],
+    "objects": 92,
+    "empty": [],
+    "missingUVorMaterial": [],
+    "degenerate": 0,
+    "duplicateWithinMesh": 0,
+    "images": [
+      [
+        "M1A2Abrams_BaseColor.png",
+        true
+      ],
+      [
+        "M1A2Abrams_BaseColor.png.001",
+        true
+      ],
+      [
+        "M1A2Abrams_Emissive.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Metallic.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Normal.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Roughness.png",
+        true
+      ]
+    ],
+    "distinctMaterials": [
+      "M1A2Abrams_Mtl"
+    ],
+    "maxSlotsPerObject": 1
+  },
+  "M1A2Abrams_NoAPS_LOD2": {
+    "triangles": 561,
+    "bounds": [
+      [
+        -1.828799843788147,
+        -3.9650001525878906,
+        3.4345600852248026e-06
+      ],
+      [
+        1.828800082206726,
+        5.86343240737915,
+        2.9678945541381836
+      ]
+    ],
+    "objects": 38,
+    "empty": [],
+    "missingUVorMaterial": [],
+    "degenerate": 0,
+    "duplicateWithinMesh": 0,
+    "images": [
+      [
+        "M1A2Abrams_BaseColor.png",
+        true
+      ],
+      [
+        "M1A2Abrams_BaseColor.png.001",
+        true
+      ],
+      [
+        "M1A2Abrams_Emissive.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Metallic.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Normal.png",
+        true
+      ],
+      [
+        "M1A2Abrams_Roughness.png",
+        true
+      ]
+    ],
+    "distinctMaterials": [
+      "M1A2Abrams_LOD2_Mtl"
+    ],
+    "maxSlotsPerObject": 1
+  }
+}

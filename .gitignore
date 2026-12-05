@@ -1,0 +1,26 @@
+# build output
+bin/
+obj/
+out/
+*.dll
+*.exe
+*.pdb
+*.mjs
+
+# test runs
+tests/Candidate/
+tests/logs/
+tests/regress/
+
+# tools and editors
+__pycache__/
+*.pyc
+*.blend1
+.vs/
+.vscode/
+
+# release-only and large assets
+*.zip
+*.cok
+*.blend
+*.fbx

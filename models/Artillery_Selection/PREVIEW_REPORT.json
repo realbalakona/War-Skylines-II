@@ -1,0 +1,11 @@
+{
+  "source": "Installed runtime LOD0 meshes and textures, read-only",
+  "renderer": "Local CPU orthographic textured preview; not CS2 shader validation",
+  "models": [
+    "2S19MstaS",
+    "2S43Malva",
+    "PzH2000"
+  ],
+  "sourceFilesUnchanged": true,
+  "paidCalls": 0
+}

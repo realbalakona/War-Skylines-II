@@ -1,0 +1,4 @@
+﻿  cut   L2 gun                               82 ->    34 (share 35)
+  cut   L2 hull                             340 ->   146 (share 146)
+  cut   L2 turret                           182 ->    77 (share 78)
+RESULT StationaryTOW: LOD0 1068->1068 (under budget, unchanged) | LOD1 793->793 (under budget, unchanged) | LOD2 604->257

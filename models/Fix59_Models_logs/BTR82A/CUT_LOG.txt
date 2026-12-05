@@ -1,0 +1,37 @@
+﻿  cut   L0 gun                              312 ->    80 (share 81)
+  cut   L0 hull                            4032 ->  1050 (share 1051)
+  cut   L0 recoil                           224 ->    58 (share 58)
+  cut   L0 turret                           736 ->   192 (share 192)
+  cut   L0 wheel_0              wheel       584 ->   152 (share 152)
+  cut   L0 wheel_1              wheel       584 ->   152 (share 152)
+  cut   L0 wheel_2              wheel       584 ->   152 (share 152)
+  cut   L0 wheel_3              wheel       584 ->   152 (share 152)
+  cut   L0 wheel_4              wheel       584 ->   152 (share 152)
+  cut   L0 wheel_5              wheel       584 ->   152 (share 152)
+  cut   L0 wheel_6              wheel       584 ->   152 (share 152)
+  cut   L0 wheel_7              wheel       584 ->   152 (share 152)
+  cut   L1 gun                              148 ->    34 (share 34)
+  cut   L1 hull                            1880 ->   426 (share 427)
+  cut   L1 recoil                            48 ->    12 (share 11)  STOPPED EARLY: no further valid collapse
+  cut   L1 turret                           476 ->   108 (share 108)
+  cut   L1 wheel_0              wheel       176 ->    42 (share 40)  STOPPED EARLY: no further valid collapse
+  cut   L1 wheel_1              wheel       176 ->    46 (share 40)  STOPPED EARLY: no further valid collapse
+  cut   L1 wheel_2              wheel       176 ->    44 (share 40)  STOPPED EARLY: no further valid collapse
+  cut   L1 wheel_3              wheel       176 ->    42 (share 40)  STOPPED EARLY: no further valid collapse
+  cut   L1 wheel_4              wheel       176 ->    42 (share 40)  STOPPED EARLY: no further valid collapse
+  cut   L1 wheel_5              wheel       176 ->    46 (share 40)  STOPPED EARLY: no further valid collapse
+  cut   L1 wheel_6              wheel       176 ->    44 (share 40)  STOPPED EARLY: no further valid collapse
+  cut   L1 wheel_7              wheel       176 ->    44 (share 40)  STOPPED EARLY: no further valid collapse
+  cut   L2 gun                               32 ->    24 (share 15)  STOPPED EARLY: no further valid collapse
+  cut   L2 hull                              40 ->    32 (share 18)  STOPPED EARLY: no further valid collapse
+  cut   L2 recoil                            40 ->    18 (share 18)
+  cut   L2 turret                            76 ->    34 (share 35)
+  cut   L2 wheel_0              wheel        48 ->    22 (share 22)
+  cut   L2 wheel_1              wheel        48 ->    22 (share 22)
+  cut   L2 wheel_2              wheel        48 ->    22 (share 22)
+  cut   L2 wheel_3              wheel        48 ->    22 (share 22)
+  cut   L2 wheel_4              wheel        48 ->    22 (share 22)
+  cut   L2 wheel_5              wheel        48 ->    22 (share 22)
+  cut   L2 wheel_6              wheel        48 ->    22 (share 22)
+  cut   L2 wheel_7              wheel        48 ->    22 (share 22)
+RESULT BTR82A: LOD0 9976->2596 | LOD1 3960->930 | LOD2 572->284

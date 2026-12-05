@@ -1,0 +1,1856 @@
+{
+  "poses": {
+    "APSreference0": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      }
+    },
+    "APSreference1": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_10": [
+            "track_right"
+          ],
+          "wheel_11": [
+            "track_right"
+          ],
+          "wheel_12": [
+            "track_right"
+          ],
+          "wheel_13": [
+            "track_right"
+          ],
+          "wheel_14": [
+            "track_right"
+          ],
+          "wheel_15": [
+            "track_right"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ],
+          "wheel_2": [
+            "track_left"
+          ],
+          "wheel_3": [
+            "track_left"
+          ],
+          "wheel_4": [
+            "track_left"
+          ],
+          "wheel_5": [
+            "track_left"
+          ],
+          "wheel_6": [
+            "track_left"
+          ],
+          "wheel_7": [
+            "track_left"
+          ],
+          "wheel_8": [
+            "track_left"
+          ],
+          "wheel_9": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_10": [
+            "track_right"
+          ],
+          "wheel_11": [
+            "track_right"
+          ],
+          "wheel_12": [
+            "track_right"
+          ],
+          "wheel_13": [
+            "track_right"
+          ],
+          "wheel_14": [
+            "track_right"
+          ],
+          "wheel_15": [
+            "track_right"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ],
+          "wheel_2": [
+            "track_left"
+          ],
+          "wheel_3": [
+            "track_left"
+          ],
+          "wheel_4": [
+            "track_left"
+          ],
+          "wheel_5": [
+            "track_left"
+          ],
+          "wheel_6": [
+            "track_left"
+          ],
+          "wheel_7": [
+            "track_left"
+          ],
+          "wheel_8": [
+            "track_left"
+          ],
+          "wheel_9": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_10": [
+            "track_right"
+          ],
+          "wheel_11": [
+            "track_right"
+          ],
+          "wheel_12": [
+            "track_right"
+          ],
+          "wheel_13": [
+            "track_right"
+          ],
+          "wheel_14": [
+            "track_right"
+          ],
+          "wheel_15": [
+            "track_right"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ],
+          "wheel_2": [
+            "track_left"
+          ],
+          "wheel_3": [
+            "track_left"
+          ],
+          "wheel_4": [
+            "track_left"
+          ],
+          "wheel_5": [
+            "track_left"
+          ],
+          "wheel_6": [
+            "track_left"
+          ],
+          "wheel_7": [
+            "track_left"
+          ],
+          "wheel_8": [
+            "track_left"
+          ],
+          "wheel_9": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_10": [
+            "track_right"
+          ],
+          "wheel_11": [
+            "track_right"
+          ],
+          "wheel_12": [
+            "track_right"
+          ],
+          "wheel_13": [
+            "track_right"
+          ],
+          "wheel_14": [
+            "track_right"
+          ],
+          "wheel_15": [
+            "track_right"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ],
+          "wheel_2": [
+            "track_left"
+          ],
+          "wheel_3": [
+            "track_left"
+          ],
+          "wheel_4": [
+            "track_left"
+          ],
+          "wheel_5": [
+            "track_left"
+          ],
+          "wheel_6": [
+            "track_left"
+          ],
+          "wheel_7": [
+            "track_left"
+          ],
+          "wheel_8": [
+            "track_left"
+          ],
+          "wheel_9": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_10": [
+            "track_right"
+          ],
+          "wheel_11": [
+            "track_right"
+          ],
+          "wheel_12": [
+            "track_right"
+          ],
+          "wheel_13": [
+            "track_right"
+          ],
+          "wheel_14": [
+            "track_right"
+          ],
+          "wheel_15": [
+            "track_right"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ],
+          "wheel_2": [
+            "track_left"
+          ],
+          "wheel_3": [
+            "track_left"
+          ],
+          "wheel_4": [
+            "track_left"
+          ],
+          "wheel_5": [
+            "track_left"
+          ],
+          "wheel_6": [
+            "track_left"
+          ],
+          "wheel_7": [
+            "track_left"
+          ],
+          "wheel_8": [
+            "track_left"
+          ],
+          "wheel_9": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      }
+    },
+    "APSreference2": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      }
+    },
+    "NoAPSreference0": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      }
+    },
+    "NoAPSreference1": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_10": [
+            "track_right"
+          ],
+          "wheel_11": [
+            "track_right"
+          ],
+          "wheel_12": [
+            "track_right"
+          ],
+          "wheel_13": [
+            "track_right"
+          ],
+          "wheel_14": [
+            "track_right"
+          ],
+          "wheel_15": [
+            "track_right"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ],
+          "wheel_2": [
+            "track_left"
+          ],
+          "wheel_3": [
+            "track_left"
+          ],
+          "wheel_4": [
+            "track_left"
+          ],
+          "wheel_5": [
+            "track_left"
+          ],
+          "wheel_6": [
+            "track_left"
+          ],
+          "wheel_7": [
+            "track_left"
+          ],
+          "wheel_8": [
+            "track_left"
+          ],
+          "wheel_9": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_10": [
+            "track_right"
+          ],
+          "wheel_11": [
+            "track_right"
+          ],
+          "wheel_12": [
+            "track_right"
+          ],
+          "wheel_13": [
+            "track_right"
+          ],
+          "wheel_14": [
+            "track_right"
+          ],
+          "wheel_15": [
+            "track_right"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ],
+          "wheel_2": [
+            "track_left"
+          ],
+          "wheel_3": [
+            "track_left"
+          ],
+          "wheel_4": [
+            "track_left"
+          ],
+          "wheel_5": [
+            "track_left"
+          ],
+          "wheel_6": [
+            "track_left"
+          ],
+          "wheel_7": [
+            "track_left"
+          ],
+          "wheel_8": [
+            "track_left"
+          ],
+          "wheel_9": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_10": [
+            "track_right"
+          ],
+          "wheel_11": [
+            "track_right"
+          ],
+          "wheel_12": [
+            "track_right"
+          ],
+          "wheel_13": [
+            "track_right"
+          ],
+          "wheel_14": [
+            "track_right"
+          ],
+          "wheel_15": [
+            "track_right"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ],
+          "wheel_2": [
+            "track_left"
+          ],
+          "wheel_3": [
+            "track_left"
+          ],
+          "wheel_4": [
+            "track_left"
+          ],
+          "wheel_5": [
+            "track_left"
+          ],
+          "wheel_6": [
+            "track_left"
+          ],
+          "wheel_7": [
+            "track_left"
+          ],
+          "wheel_8": [
+            "track_left"
+          ],
+          "wheel_9": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_10": [
+            "track_right"
+          ],
+          "wheel_11": [
+            "track_right"
+          ],
+          "wheel_12": [
+            "track_right"
+          ],
+          "wheel_13": [
+            "track_right"
+          ],
+          "wheel_14": [
+            "track_right"
+          ],
+          "wheel_15": [
+            "track_right"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ],
+          "wheel_2": [
+            "track_left"
+          ],
+          "wheel_3": [
+            "track_left"
+          ],
+          "wheel_4": [
+            "track_left"
+          ],
+          "wheel_5": [
+            "track_left"
+          ],
+          "wheel_6": [
+            "track_left"
+          ],
+          "wheel_7": [
+            "track_left"
+          ],
+          "wheel_8": [
+            "track_left"
+          ],
+          "wheel_9": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_10": [
+            "track_right"
+          ],
+          "wheel_11": [
+            "track_right"
+          ],
+          "wheel_12": [
+            "track_right"
+          ],
+          "wheel_13": [
+            "track_right"
+          ],
+          "wheel_14": [
+            "track_right"
+          ],
+          "wheel_15": [
+            "track_right"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ],
+          "wheel_2": [
+            "track_left"
+          ],
+          "wheel_3": [
+            "track_left"
+          ],
+          "wheel_4": [
+            "track_left"
+          ],
+          "wheel_5": [
+            "track_left"
+          ],
+          "wheel_6": [
+            "track_left"
+          ],
+          "wheel_7": [
+            "track_left"
+          ],
+          "wheel_8": [
+            "track_left"
+          ],
+          "wheel_9": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.29,
+        "maxWheelWidthM": 0.31
+      }
+    },
+    "NoAPSreference2": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      }
+    },
+    "APSprevious0": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      }
+    },
+    "APSprevious1": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.0,
+        "maxWheelWidthM": 0.015
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.0,
+        "maxWheelWidthM": 0.015
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.0,
+        "maxWheelWidthM": 0.015
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.0,
+        "maxWheelWidthM": 0.015
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.0,
+        "maxWheelWidthM": 0.015
+      }
+    },
+    "APSprevious2": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      }
+    },
+    "NoAPSprevious0": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      }
+    },
+    "NoAPSprevious1": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.0,
+        "maxWheelWidthM": 0.015
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.0,
+        "maxWheelWidthM": 0.015
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.0,
+        "maxWheelWidthM": 0.015
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.0,
+        "maxWheelWidthM": 0.015
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.0,
+        "maxWheelWidthM": 0.015
+      }
+    },
+    "NoAPSprevious2": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0,
+        "wheelCount": 0,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0,
+        "maxWheelWidthM": 0
+      }
+    },
+    "APSselected0": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      }
+    },
+    "APSselected1": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_10": [
+            "track_right"
+          ],
+          "wheel_11": [
+            "track_right"
+          ],
+          "wheel_12": [
+            "track_right"
+          ],
+          "wheel_13": [
+            "track_right"
+          ],
+          "wheel_14": [
+            "track_right"
+          ],
+          "wheel_15": [
+            "track_right"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ],
+          "wheel_2": [
+            "track_left"
+          ],
+          "wheel_3": [
+            "track_left"
+          ],
+          "wheel_4": [
+            "track_left"
+          ],
+          "wheel_5": [
+            "track_left"
+          ],
+          "wheel_6": [
+            "track_left"
+          ],
+          "wheel_7": [
+            "track_left"
+          ],
+          "wheel_8": [
+            "track_left"
+          ],
+          "wheel_9": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ],
+          "wheel_2": [
+            "track_left"
+          ],
+          "wheel_3": [
+            "track_left"
+          ],
+          "wheel_4": [
+            "track_left"
+          ],
+          "wheel_5": [
+            "track_left"
+          ],
+          "wheel_6": [
+            "track_left"
+          ],
+          "wheel_7": [
+            "track_left"
+          ],
+          "wheel_8": [
+            "track_left"
+          ]
+        },
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      }
+    },
+    "APSselected2": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_10": [
+            "trackshoe_right"
+          ],
+          "wheel_11": [
+            "trackshoe_right"
+          ],
+          "wheel_12": [
+            "trackshoe_right"
+          ],
+          "wheel_13": [
+            "trackshoe_right"
+          ],
+          "wheel_14": [
+            "trackshoe_right"
+          ],
+          "wheel_15": [
+            "trackshoe_right"
+          ],
+          "wheel_2": [
+            "trackshoe_left"
+          ],
+          "wheel_3": [
+            "trackshoe_left"
+          ],
+          "wheel_4": [
+            "trackshoe_left"
+          ],
+          "wheel_5": [
+            "trackshoe_left"
+          ],
+          "wheel_6": [
+            "trackshoe_left"
+          ],
+          "wheel_7": [
+            "trackshoe_left"
+          ],
+          "wheel_8": [
+            "trackshoe_left"
+          ],
+          "wheel_9": [
+            "trackshoe_right"
+          ]
+        },
+        "minWheelWidthM": 0.27,
+        "maxWheelWidthM": 0.27
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.27,
+        "maxWheelWidthM": 0.27
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.27,
+        "maxWheelWidthM": 0.27
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.27,
+        "maxWheelWidthM": 0.27
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_10": [
+            "trackshoe_right"
+          ],
+          "wheel_11": [
+            "trackshoe_right"
+          ],
+          "wheel_12": [
+            "trackshoe_right"
+          ],
+          "wheel_13": [
+            "trackshoe_right"
+          ],
+          "wheel_14": [
+            "trackshoe_right"
+          ],
+          "wheel_15": [
+            "trackshoe_right"
+          ],
+          "wheel_2": [
+            "trackshoe_left"
+          ],
+          "wheel_3": [
+            "trackshoe_left"
+          ],
+          "wheel_4": [
+            "trackshoe_left"
+          ],
+          "wheel_5": [
+            "trackshoe_left"
+          ],
+          "wheel_6": [
+            "trackshoe_left"
+          ],
+          "wheel_7": [
+            "trackshoe_left"
+          ],
+          "wheel_8": [
+            "trackshoe_left"
+          ],
+          "wheel_9": [
+            "trackshoe_right"
+          ]
+        },
+        "minWheelWidthM": 0.27,
+        "maxWheelWidthM": 0.27
+      }
+    },
+    "NoAPSselected0": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      }
+    },
+    "NoAPSselected1": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_10": [
+            "track_right"
+          ],
+          "wheel_11": [
+            "track_right"
+          ],
+          "wheel_12": [
+            "track_right"
+          ],
+          "wheel_13": [
+            "track_right"
+          ],
+          "wheel_14": [
+            "track_right"
+          ],
+          "wheel_15": [
+            "track_right"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ],
+          "wheel_2": [
+            "track_left"
+          ],
+          "wheel_3": [
+            "track_left"
+          ],
+          "wheel_4": [
+            "track_left"
+          ],
+          "wheel_5": [
+            "track_left"
+          ],
+          "wheel_6": [
+            "track_left"
+          ],
+          "wheel_7": [
+            "track_left"
+          ],
+          "wheel_8": [
+            "track_left"
+          ],
+          "wheel_9": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ],
+          "wheel_2": [
+            "track_left"
+          ],
+          "wheel_3": [
+            "track_left"
+          ],
+          "wheel_4": [
+            "track_left"
+          ],
+          "wheel_5": [
+            "track_left"
+          ],
+          "wheel_6": [
+            "track_left"
+          ],
+          "wheel_7": [
+            "track_left"
+          ],
+          "wheel_8": [
+            "track_left"
+          ]
+        },
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_0": [
+            "track_left"
+          ],
+          "wheel_1": [
+            "track_left"
+          ],
+          "wheel_16": [
+            "track_right"
+          ],
+          "wheel_17": [
+            "track_right"
+          ]
+        },
+        "minWheelWidthM": 0.262,
+        "maxWheelWidthM": 0.272
+      }
+    },
+    "NoAPSselected2": {
+      "rest": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_10": [
+            "trackshoe_right"
+          ],
+          "wheel_11": [
+            "trackshoe_right"
+          ],
+          "wheel_12": [
+            "trackshoe_right"
+          ],
+          "wheel_13": [
+            "trackshoe_right"
+          ],
+          "wheel_14": [
+            "trackshoe_right"
+          ],
+          "wheel_15": [
+            "trackshoe_right"
+          ],
+          "wheel_2": [
+            "trackshoe_left"
+          ],
+          "wheel_3": [
+            "trackshoe_left"
+          ],
+          "wheel_4": [
+            "trackshoe_left"
+          ],
+          "wheel_5": [
+            "trackshoe_left"
+          ],
+          "wheel_6": [
+            "trackshoe_left"
+          ],
+          "wheel_7": [
+            "trackshoe_left"
+          ],
+          "wheel_8": [
+            "trackshoe_left"
+          ],
+          "wheel_9": [
+            "trackshoe_right"
+          ]
+        },
+        "minWheelWidthM": 0.27,
+        "maxWheelWidthM": 0.27
+      },
+      "forward": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.27,
+        "maxWheelWidthM": 0.27
+      },
+      "reverse": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.27,
+        "maxWheelWidthM": 0.27
+      },
+      "turn": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {},
+        "minWheelWidthM": 0.27,
+        "maxWheelWidthM": 0.27
+      },
+      "wrap": {
+        "maxOutsideTrackOutlineMm": 0.0,
+        "wheelCount": 18,
+        "wheelTrackContacts": {
+          "wheel_10": [
+            "trackshoe_right"
+          ],
+          "wheel_11": [
+            "trackshoe_right"
+          ],
+          "wheel_12": [
+            "trackshoe_right"
+          ],
+          "wheel_13": [
+            "trackshoe_right"
+          ],
+          "wheel_14": [
+            "trackshoe_right"
+          ],
+          "wheel_15": [
+            "trackshoe_right"
+          ],
+          "wheel_2": [
+            "trackshoe_left"
+          ],
+          "wheel_3": [
+            "trackshoe_left"
+          ],
+          "wheel_4": [
+            "trackshoe_left"
+          ],
+          "wheel_5": [
+            "trackshoe_left"
+          ],
+          "wheel_6": [
+            "trackshoe_left"
+          ],
+          "wheel_7": [
+            "trackshoe_left"
+          ],
+          "wheel_8": [
+            "trackshoe_left"
+          ],
+          "wheel_9": [
+            "trackshoe_right"
+          ]
+        },
+        "minWheelWidthM": 0.27,
+        "maxWheelWidthM": 0.27
+      }
+    }
+  },
+  "mounts": {
+    "APS": [
+      {
+        "path": [
+          "M240_receiver",
+          "M240_elevation_axle",
+          "M240_cradle_ear",
+          "M240_mount_yoke",
+          "M240_pintle",
+          "Turret_Roof_plate"
+        ],
+        "surfaceSeparationMm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "greatestGapMm": 0.0
+      },
+      {
+        "path": [
+          "M2_receiver_lower",
+          "M2_cradle_elevation_ear",
+          "M2_cradle_crossmember",
+          "M2_station_pedestal",
+          "M2_station_swivel_base",
+          "Commander_Hatch"
+        ],
+        "surfaceSeparationMm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "greatestGapMm": 0.0
+      }
+    ],
+    "NoAPS": [
+      {
+        "path": [
+          "M240_receiver",
+          "M240_elevation_axle",
+          "M240_cradle_ear",
+          "M240_mount_yoke",
+          "M240_pintle",
+          "Turret_Roof_plate"
+        ],
+        "surfaceSeparationMm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "greatestGapMm": 0.0
+      },
+      {
+        "path": [
+          "M2_receiver_lower",
+          "M2_cradle_elevation_ear",
+          "M2_cradle_crossmember",
+          "M2_station_pedestal",
+          "M2_station_swivel_base",
+          "Commander_Hatch"
+        ],
+        "surfaceSeparationMm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "greatestGapMm": 0.0
+      }
+    ]
+  }
+}

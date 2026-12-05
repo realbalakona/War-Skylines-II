@@ -1,0 +1,1 @@
+using System;namespace GroundInvasion { public static class NavigationWorkBudget { [ThreadStatic] public static Func<int,bool> Guard; public static bool Spend(int operations){return Guard==null||Guard(operations);} } }

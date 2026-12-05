@@ -1,0 +1,168 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>WarSkylinesII</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net48</TargetFramework>
+    <FrameworkPathOverride>$(GameManagedPath)</FrameworkPathOverride><NoStdLib>true</NoStdLib><GameManagedPath Condition="'$(GameManagedPath)'==''">E:\SteamLibrary\steamapps\common\Cities Skylines II\Cities2_Data\Managed</GameManagedPath>
+    <Nullable>disable</Nullable><Deterministic>true</Deterministic><DebugType>none</DebugType><Optimize>true</Optimize><EnableDefaultEmbeddedResourceItems>false</EnableDefaultEmbeddedResourceItems>
+    <!-- Warnings the decompiled release code raises by design (hidden members, unused locals, obsolete game APIs). -->
+    <NoWarn>$(NoWarn);CS0108;CS0114;CS0162;CS0168;CS0169;CS0219;CS0414;CS0649;CS0618;CS8981</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>9.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.VFX.smoke_circle.png" LogicalName="WarSkylinesII.Assets.VFX.smoke_circle.png" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.VFX.droneimpact_1.png" LogicalName="WarSkylinesII.Assets.VFX.droneimpact_1.png" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.VFX.missileimpact_1.png" LogicalName="WarSkylinesII.Assets.VFX.missileimpact_1.png" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.VFX.missileimpact_2.png" LogicalName="WarSkylinesII.Assets.VFX.missileimpact_2.png" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.VFX.missileinterception_1.png" LogicalName="WarSkylinesII.Assets.VFX.missileinterception_1.png" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.VFX.missilelaunch_1.png" LogicalName="WarSkylinesII.Assets.VFX.missilelaunch_1.png" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.VFX.airburst_1.png" LogicalName="WarSkylinesII.Assets.VFX.airburst_1.png" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.VFX.waterimpact_1.png" LogicalName="WarSkylinesII.Assets.VFX.waterimpact_1.png" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.VFX.flaming_debris_streak_01.png" LogicalName="WarSkylinesII.Assets.VFX.flaming_debris_streak_01.png" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.VFX.flaming_debris_streak_02.png" LogicalName="WarSkylinesII.Assets.VFX.flaming_debris_streak_02.png" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.VFX.flaming_debris_streak_03.png" LogicalName="WarSkylinesII.Assets.VFX.flaming_debris_streak_03.png" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.VFX.flaming_debris_streak_04.png" LogicalName="WarSkylinesII.Assets.VFX.flaming_debris_streak_04.png" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.gepard_fire.wav" LogicalName="WarSkylinesII.Assets.Audio.gepard_fire.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.drone_impact.wav" LogicalName="WarSkylinesII.Assets.Audio.drone_impact.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.missile_impact.wav" LogicalName="WarSkylinesII.Assets.Audio.missile_impact.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.air_interception.wav" LogicalName="WarSkylinesII.Assets.Audio.air_interception.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.patriot_launch.wav" LogicalName="WarSkylinesII.Assets.Audio.patriot_launch.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.hawk_launch.wav" LogicalName="WarSkylinesII.Assets.Audio.hawk_launch.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.cram_firing.wav" LogicalName="WarSkylinesII.Assets.Audio.cram_firing.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.aa_selection.wav" LogicalName="WarSkylinesII.Assets.Audio.aa_selection.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.drone_engine.wav" LogicalName="WarSkylinesII.Assets.Audio.drone_engine.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.acquisition_success_stored.wav" LogicalName="WarSkylinesII.Assets.Audio.acquisition_success_stored.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.WS2_AA_K30_Biho_30mm_Burst_City.wav" LogicalName="WarSkylinesII.Assets.Audio.WS2_AA_K30_Biho_30mm_Burst_City.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.WS2_AA_K30_Biho_30mm_Burst_Close.wav" LogicalName="WarSkylinesII.Assets.Audio.WS2_AA_K30_Biho_30mm_Burst_Close.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.WS2_Drone_Impact_City.wav" LogicalName="WarSkylinesII.Assets.Audio.WS2_Drone_Impact_City.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.WS2_Drone_Impact_Close.wav" LogicalName="WarSkylinesII.Assets.Audio.WS2_Drone_Impact_Close.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.WS2_Jet_Cannon_Burst_APPROVED.wav" LogicalName="WarSkylinesII.Assets.Audio.WS2_Jet_Cannon_Burst_APPROVED.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.WS2_Jet_Missile_Launch_City.wav" LogicalName="WarSkylinesII.Assets.Audio.WS2_Jet_Missile_Launch_City.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.WS2_Jet_Missile_Launch_Close.wav" LogicalName="WarSkylinesII.Assets.Audio.WS2_Jet_Missile_Launch_Close.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.WS2_Large_Missile_Impact_City.wav" LogicalName="WarSkylinesII.Assets.Audio.WS2_Large_Missile_Impact_City.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.WS2_Large_Missile_Impact_Close.wav" LogicalName="WarSkylinesII.Assets.Audio.WS2_Large_Missile_Impact_Close.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.WS2_Midair_Interception_City.wav" LogicalName="WarSkylinesII.Assets.Audio.WS2_Midair_Interception_City.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.WS2_Midair_Interception_Close.wav" LogicalName="WarSkylinesII.Assets.Audio.WS2_Midair_Interception_Close.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.WS2_SAM_Patriot_Launch_City.wav" LogicalName="WarSkylinesII.Assets.Audio.WS2_SAM_Patriot_Launch_City.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.WS2_SAM_Patriot_Launch_Close.wav" LogicalName="WarSkylinesII.Assets.Audio.WS2_SAM_Patriot_Launch_Close.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.WS2_Water_Impact_City.wav" LogicalName="WarSkylinesII.Assets.Audio.WS2_Water_Impact_City.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.WS2_Water_Impact_Close.wav" LogicalName="WarSkylinesII.Assets.Audio.WS2_Water_Impact_Close.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_UI2_Back.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_UI2_Back.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_UI2_Cancel.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_UI2_Cancel.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_UI2_ClickPrimary.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_UI2_ClickPrimary.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_UI2_ClickSecondary.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_UI2_ClickSecondary.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_UI2_Confirm.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_UI2_Confirm.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_UI2_Error.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_UI2_Error.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_UI2_Hover.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_UI2_Hover.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_UI2_InsufficientResources.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_UI2_InsufficientResources.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_UI2_PanelClose.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_UI2_PanelClose.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_UI2_PanelOpen.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_UI2_PanelOpen.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_UI2_Pause.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_UI2_Pause.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_UI2_Purchase.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_UI2_Purchase.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_UI2_Save.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_UI2_Save.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_UI2_TabSwitch.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_UI2_TabSwitch.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_UI2_Unpause.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_UI2_Unpause.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_AirbaseSelect.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_AirbaseSelect.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_AlliedAircraftPing.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_AlliedAircraftPing.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_AlliedTrackSelect.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_AlliedTrackSelect.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_CitySelect.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_CitySelect.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_Close.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_Close.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_HostileAircraftPing.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_HostileAircraftPing.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_HostileTrackSelect.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_HostileTrackSelect.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_IncomingPackage.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_IncomingPackage.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_InfoCollapse.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_InfoCollapse.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_InfoExpand.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_InfoExpand.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_InterceptConfirmed.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_InterceptConfirmed.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_InterceptFailed.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_InterceptFailed.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_InterceptOrder.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_InterceptOrder.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_LayerOff.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_LayerOff.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_LayerOn.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_LayerOn.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_NewHostileContact.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_NewHostileContact.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_NoInterceptorAvailable.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_NoInterceptorAvailable.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_Open.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_Open.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_PackageLaunched.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_PackageLaunched.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_PackageResolved.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_PackageResolved.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_PatrolDiverted.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_PatrolDiverted.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_PositionPing.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_PositionPing.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_RegionalStrike.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_RegionalStrike.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_SearchFocus.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_SearchFocus.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_SearchResult.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_SearchResult.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_TargetDestroyed.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_TargetDestroyed.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_TrackAcquired.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_TrackAcquired.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.UI.WS2_WM_TrackLost.wav" LogicalName="WarSkylinesII.Assets.Audio.UI.WS2_WM_TrackLost.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.Sirens.CLM_air_raid_siren.wav" LogicalName="WarSkylinesII.Assets.Audio.Sirens.CLM_air_raid_siren.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.Sirens.cram_incoming_alarm.wav" LogicalName="WarSkylinesII.Assets.Audio.Sirens.cram_incoming_alarm.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.Sirens.France_EAS_siren.wav" LogicalName="WarSkylinesII.Assets.Audio.Sirens.France_EAS_siren.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.Sirens.Greece_EAS_siren.wav" LogicalName="WarSkylinesII.Assets.Audio.Sirens.Greece_EAS_siren.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.Sirens.NEBA55_air_raid_siren.wav" LogicalName="WarSkylinesII.Assets.Audio.Sirens.NEBA55_air_raid_siren.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.Sirens.Singapore_EAS_siren.wav" LogicalName="WarSkylinesII.Assets.Audio.Sirens.Singapore_EAS_siren.wav" />
+    <EmbeddedResource Include="Resources/WarSkylinesII.Assets.Audio.Sirens.USA_EAS_siren.wav" LogicalName="WarSkylinesII.Assets.Audio.Sirens.USA_EAS_siren.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="mscorlib"><HintPath>$(GameManagedPath)/mscorlib.dll</HintPath><Private>false</Private></Reference><Reference Include="System"><HintPath>$(GameManagedPath)/System.dll</HintPath><Private>false</Private></Reference><Reference Include="netstandard"><HintPath>$(GameManagedPath)/netstandard.dll</HintPath><Private>false</Private></Reference><Reference Include="Colossal.AssetPipeline"><HintPath>$(GameManagedPath)/Colossal.AssetPipeline.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System.Numerics">
+      <HintPath>$(GameManagedPath)/System.Numerics.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>$(GameManagedPath)/System.Core.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(GameManagedPath)/UnityEngine.CoreModule.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>$(GameManagedPath)/UnityEngine.ParticleSystemModule.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>$(GameManagedPath)/Newtonsoft.Json.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>$(GameManagedPath)/UnityEngine.PhysicsModule.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="Game">
+      <HintPath>$(GameManagedPath)/Game.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="Colossal.Core">
+      <HintPath>$(GameManagedPath)/Colossal.Core.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.Entities">
+      <HintPath>$(GameManagedPath)/Unity.Entities.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="Colossal.IO.AssetDatabase">
+      <HintPath>$(GameManagedPath)/Colossal.IO.AssetDatabase.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>$(GameManagedPath)/Unity.Mathematics.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>$(GameManagedPath)/UnityEngine.AudioModule.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="Colossal.UI.Binding">
+      <HintPath>$(GameManagedPath)/Colossal.UI.Binding.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.Collections">
+      <HintPath>$(GameManagedPath)/Unity.Collections.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>$(GameManagedPath)/Unity.InputSystem.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="Colossal.Mathematics">
+      <HintPath>$(GameManagedPath)/Colossal.Mathematics.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule">
+      <HintPath>$(GameManagedPath)/UnityEngine.ImageConversionModule.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule">
+      <HintPath>$(GameManagedPath)/UnityEngine.JSONSerializeModule.dll</HintPath><Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.Burst">
+      <HintPath>$(GameManagedPath)/Unity.Burst.dll</HintPath><Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

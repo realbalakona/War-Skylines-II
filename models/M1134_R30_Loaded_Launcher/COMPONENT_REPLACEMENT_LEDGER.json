@@ -1,0 +1,61 @@
+{
+  "removed_from_loaded_runtime": [
+    {
+      "name": "TOW tube mouth",
+      "triangles": 32,
+      "replacement": "two sealed loaded-round external end assemblies",
+      "mesh_retained": true
+    },
+    {
+      "name": "TOW tube mouth.001",
+      "triangles": 32,
+      "replacement": "two sealed loaded-round external end assemblies",
+      "mesh_retained": true
+    },
+    {
+      "name": "TOW dark inner sleeve",
+      "triangles": 20,
+      "replacement": "two sealed loaded-round external end assemblies",
+      "mesh_retained": true
+    },
+    {
+      "name": "TOW dark inner sleeve.001",
+      "triangles": 20,
+      "replacement": "two sealed loaded-round external end assemblies",
+      "mesh_retained": true
+    },
+    {
+      "name": "Rear tube collar",
+      "triangles": 20,
+      "replacement": "two sealed loaded-round external end assemblies",
+      "mesh_retained": true
+    },
+    {
+      "name": "Rear tube collar.001",
+      "triangles": 20,
+      "replacement": "two sealed loaded-round external end assemblies",
+      "mesh_retained": true
+    }
+  ],
+  "added": [
+    {
+      "name": "TOW loaded round 1 front exterior",
+      "triangles": 46
+    },
+    {
+      "name": "TOW loaded round 1 rear exterior",
+      "triangles": 26
+    },
+    {
+      "name": "TOW loaded round 2 front exterior",
+      "triangles": 46
+    },
+    {
+      "name": "TOW loaded round 2 rear exterior",
+      "triangles": 26
+    }
+  ],
+  "unchanged_runtime_triangles": 6998,
+  "whole_meshes_emptied": [],
+  "rule": "only empty bore/rim surfaces replaced by explicit loaded equivalents; no visibility culling"
+}

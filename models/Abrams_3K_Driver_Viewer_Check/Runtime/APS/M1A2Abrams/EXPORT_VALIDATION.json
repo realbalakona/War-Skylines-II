@@ -1,0 +1,98 @@
+{
+  "model": "M1A2Abrams",
+  "passed": true,
+  "sourceUnchanged": true,
+  "triangles": {
+    "0": 2996,
+    "1": 1845,
+    "2": 593
+  },
+  "wheelPivots": 18,
+  "meshCount": 75,
+  "lodAssignment": [
+    {
+      "lod": 2,
+      "triangles": 20,
+      "role": "hull",
+      "meanSurfaceDistance": 0.0
+    },
+    {
+      "lod": 2,
+      "triangles": 6,
+      "role": "hull",
+      "meanSurfaceDistance": 0.0
+    },
+    {
+      "lod": 2,
+      "triangles": 6,
+      "role": "hull",
+      "meanSurfaceDistance": 0.0
+    },
+    {
+      "lod": 2,
+      "triangles": 16,
+      "role": "turret",
+      "meanSurfaceDistance": 0.04292570504670342
+    },
+    {
+      "lod": 2,
+      "triangles": 22,
+      "role": "turret",
+      "meanSurfaceDistance": 0.018911102165778477
+    },
+    {
+      "lod": 2,
+      "triangles": 6,
+      "role": "hull",
+      "meanSurfaceDistance": 0.015298534650355577
+    },
+    {
+      "lod": 2,
+      "triangles": 8,
+      "role": "turret",
+      "meanSurfaceDistance": 0.122102418448776
+    },
+    {
+      "lod": 2,
+      "triangles": 8,
+      "role": "turret",
+      "meanSurfaceDistance": 0.020833436399698257
+    },
+    {
+      "lod": 2,
+      "triangles": 6,
+      "role": "hull",
+      "meanSurfaceDistance": 0.015243489993736148
+    },
+    {
+      "lod": 2,
+      "triangles": 8,
+      "role": "turret",
+      "meanSurfaceDistance": 0.12210243288427591
+    },
+    {
+      "lod": 2,
+      "triangles": 8,
+      "role": "turret",
+      "meanSurfaceDistance": 0.020833436399698257
+    },
+    {
+      "lod": 2,
+      "triangles": 22,
+      "role": "turret",
+      "meanSurfaceDistance": 0.00837576990791907
+    },
+    {
+      "lod": 2,
+      "triangles": 10,
+      "role": "turret",
+      "meanSurfaceDistance": 0.005793339991214452
+    }
+  ],
+  "neutralMuzzle": {
+    "x": 2.3283064365386963e-10,
+    "y": 2.0950000286102295,
+    "z": 5.864799976348877
+  },
+  "binarySha256": "5cad5626d81ba781b5136be719832fac9439eb99953eb715442cac491991ebed"
+}

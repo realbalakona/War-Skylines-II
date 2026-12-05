@@ -1,0 +1,1234 @@
+{
+  "Antenna foot": {
+    "triangles": 10,
+    "geometry_hash": "75e77259bd7dcc4b57db54fe0582d207da1ec7e6ad3ba9de8d5bbb33b7ad2663"
+  },
+  "Antenna foot.001": {
+    "triangles": 10,
+    "geometry_hash": "36a20fe80772856c93ce9fae5ca6b0879dec1dbd1f8a2d0be37b44bc975dbcaa"
+  },
+  "Antenna whip": {
+    "triangles": 8,
+    "geometry_hash": "3cea6f3a1266eb324c2cc08b2e0308b0b9eeaab3c7d8e4dd69d22db682300bd9"
+  },
+  "Antenna whip.001": {
+    "triangles": 8,
+    "geometry_hash": "2bd8818e8a5e843aee54016593a09829ef7660bbe2584995ff17cf32d99009bb"
+  },
+  "Axle beam": {
+    "triangles": 6,
+    "geometry_hash": "29217585506f72cd5278ba08e43ba9d944d79a15eb353c8c909e39993f2bd2b5"
+  },
+  "Axle beam.001": {
+    "triangles": 4,
+    "geometry_hash": "9841b26788e618eb94251070bb03030b5bc864e2f9e157f74c0a37f9e97e2818"
+  },
+  "Axle beam.002": {
+    "triangles": 4,
+    "geometry_hash": "d0332f04f5c1e13c2e23a574a49d73a61ae00d8fc34c61db4d4c1c8b8654cad7"
+  },
+  "Axle beam.003": {
+    "triangles": 6,
+    "geometry_hash": "483346d1edeb907bd1872be4b9a01227ce24bfedcd32910f90f0dadde1494ee0"
+  },
+  "Cable guide broad flared mounting base": {
+    "triangles": 28,
+    "geometry_hash": "fd131535bb1a518a60a1e36c3e30f8dea653c91606b3403b8bd54e00ba888e35"
+  },
+  "Cable guide diagonal cast rib": {
+    "triangles": 11,
+    "geometry_hash": "a969005bc72697e25695529720978be8e2ee38be231ad7cb0e4b0bee0851b149"
+  },
+  "Cable guide diagonal cast rib.001": {
+    "triangles": 11,
+    "geometry_hash": "4ad0f697aafad5a71bc60ad757b3fbd667ebe52028d7b2cfaab2ccc6ec9c5da4"
+  },
+  "Closed driver armored hatch": {
+    "triangles": 22,
+    "geometry_hash": "d325424e43d6489a8e7c3182560f218bde57e7d1ac27dfa0c035f9e79f93acda"
+  },
+  "Continuous angular welded hull": {
+    "triangles": 76,
+    "geometry_hash": "4e4e26a30232f9f294923799f509564dba11f8347513947b570cdd36c2c8aadd"
+  },
+  "Cupola curved rim gun flange": {
+    "triangles": 20,
+    "geometry_hash": "8d7f4cdbc01a988294e56a1da3fff724ce5a52a9c9357c1ba5d121fd114f096a"
+  },
+  "Cupola hinge spring envelope": {
+    "triangles": 6,
+    "geometry_hash": "4766541deb2256de13d30da9158493116c9fd60e4387fc6183c70bcc74edd68e"
+  },
+  "Cupola visible inner shadow backing": {
+    "triangles": 13,
+    "geometry_hash": "fd74fc04ee9b8b2805041c8adad54058fedf283c25c8265a7e117a7054d73400"
+  },
+  "Deck lifting grab0": {
+    "triangles": 6,
+    "geometry_hash": "6ff1021b691003092e53dbe236569ceb71e4fabff86770ab7ad781d627961e87"
+  },
+  "Deck lifting grab0.001": {
+    "triangles": 6,
+    "geometry_hash": "a4a826b79c1744ecbcd2910771829c56d58a0fff00e63b5787b6342b93de2e6e"
+  },
+  "Deck lifting grab1": {
+    "triangles": 6,
+    "geometry_hash": "674f19522fdf4cd1a27a197cd3b104cbda4b3a12e8e3c8c90ddfb1ca192940b5"
+  },
+  "Deck lifting grab1.001": {
+    "triangles": 4,
+    "geometry_hash": "3edb3113127e16c37d48ec67f26a0fc76133e699cc91bd8c8fdb2d24d95c0b40"
+  },
+  "Deck lifting grab2": {
+    "triangles": 6,
+    "geometry_hash": "eef8ef09fd0b75dab15f1130ed753c15e6528f80a22246006de7dc7f80a83ace"
+  },
+  "Deck lifting grab2.001": {
+    "triangles": 6,
+    "geometry_hash": "cb0c0b37f09e5610906d7ec675c9bbde32cea1afef9b2d06d23fb0c83f5c968d"
+  },
+  "Documented open hatch lid": {
+    "triangles": 39,
+    "geometry_hash": "eb85fb7af86e9650887c5851178ece6608f87f8e9752cd9dd3ed72e698bcd125"
+  },
+  "Driver angled vision housing": {
+    "triangles": 9,
+    "geometry_hash": "c18d36f3dd8e2f621fc1a9d49e4affbcb10825a85e30b44d7545fdd4decea00c"
+  },
+  "Driver angled vision housing.002": {
+    "triangles": 9,
+    "geometry_hash": "8dd82707a83953dc54b4ec65128bd2afc83188f59e59d49a61070cc42d8e715d"
+  },
+  "Driver hatch hinge block": {
+    "triangles": 10,
+    "geometry_hash": "c5bce3161a3cd4b33c942f72dbc1ecdb0d1382a7d8557e636b20076e38eaa623"
+  },
+  "Driver hatch hinge block.001": {
+    "triangles": 10,
+    "geometry_hash": "7c73b5329ed339fbad07d56f80b0ca81861aaa8121c41a1ccc4fa7422215544e"
+  },
+  "Driver hatch raised grab handle": {
+    "triangles": 24,
+    "geometry_hash": "ecd2e45a55c7133512bd60be782315ee16132cca0175d5e06b6a4a544b1ae6b3"
+  },
+  "Driver viewer compact body": {
+    "triangles": 10,
+    "geometry_hash": "9749e3d479430b329702e5820bbbf80db05d95e2846a98b8ce2b654cf5190551"
+  },
+  "Driver viewer protective hoop": {
+    "triangles": 24,
+    "geometry_hash": "31303f5a9c864eafd98b75df61c782a5aa18a6ab75942341e57948147b9dc26f"
+  },
+  "Driver viewer recessed face": {
+    "triangles": 8,
+    "geometry_hash": "83d5014d053b71bb8fe3b532ab5137374f123fc3521daf29cf432401f5ec29bc"
+  },
+  "Driver vision glass": {
+    "triangles": 2,
+    "geometry_hash": "dec60775e84f2007decebe75f86f237b4b8723ea457645dd228a850c15b4fe5a"
+  },
+  "Driver vision glass.002": {
+    "triangles": 2,
+    "geometry_hash": "9abba4a5f0eeaf54395ff72c048ec30767445182758c046b60b8efc2e3e61342"
+  },
+  "ETS closed protective sensor door": {
+    "triangles": 22,
+    "geometry_hash": "b325689aeac271cafeef840fdd131e9fc87146d75be8f64e7af74134fbdac715"
+  },
+  "ETS cradle cheek": {
+    "triangles": 2,
+    "geometry_hash": "4fccc072fb0c8641c6f19f72a9b279d6a921695314c2c25efa162b33742ed3ff"
+  },
+  "ETS cradle cheek.001": {
+    "triangles": 5,
+    "geometry_hash": "d7397d66dd0b44d9ec27a49b86f1c11ee50c954d7d2f5b5e1c2695607f0a44a1"
+  },
+  "ETS door hinge": {
+    "triangles": 8,
+    "geometry_hash": "38ddec9a3b339ef7f5aa4999ebcf032e5d5963d1c4a843d9f5c4d40c442f7996"
+  },
+  "ETS door hinge.001": {
+    "triangles": 8,
+    "geometry_hash": "6b06d40ab0a1997e9e19b2769e86d27bb7dbc54d93b6abd9f3e9f31691b91c59"
+  },
+  "ETS elevation bearing": {
+    "triangles": 1,
+    "geometry_hash": "ccdff9e38ab208b21db9f52535f377fe02a7f2c0906aa69349d2347dece9ef41"
+  },
+  "ETS load spreading saddle": {
+    "triangles": 9,
+    "geometry_hash": "a296e8f04d709c596e0b1458c38d5df965cf5cd53d1f82ed5ddbeec614d321bb"
+  },
+  "ETS pitched twin enclosure": {
+    "triangles": 84,
+    "geometry_hash": "110e79f12d7917990e9bafef885f1c23be30355d41f8d08dd04900c00e8c8727"
+  },
+  "ETS round rotating column": {
+    "triangles": 32,
+    "geometry_hash": "d57804d07b5ba4d4b7d1e4a480cfd3a5a37fffd11894bd155c7213253b4c9332"
+  },
+  "Early ETS offset sight housing": {
+    "triangles": 15,
+    "geometry_hash": "2386d916b74a9173fc90e83142d78588c6752507323fe9b1b3c7d236c21f3128"
+  },
+  "Engine deck vent": {
+    "triangles": 16,
+    "geometry_hash": "f98ab62daeeee77501f3dcf8561a10deb02d4321be97ade6cf2a4c4859af27cb"
+  },
+  "Exhaust lower dark outlet": {
+    "triangles": 2,
+    "geometry_hash": "2e83c2dea58b6e1073a31e6b6aa3e7aee87a6f622c42eff120797cef3e6427a3"
+  },
+  "Fixed cupola lower bearing seat": {
+    "triangles": 43,
+    "geometry_hash": "d2564e462566b184ed4a074e075400b88ed7063bd071729ff3a5c2854b051072"
+  },
+  "Fixed vision housing 0": {
+    "triangles": 14,
+    "geometry_hash": "4479367840409d52a7f8193448eca8c6ac1fbc34ffc7a2bd7dd3a809ef210a50"
+  },
+  "Fixed vision housing 1": {
+    "triangles": 14,
+    "geometry_hash": "9f603332557a3d755647555fdd9c66f97c76bf9606b70aea755de67390d53e75"
+  },
+  "Fixed vision housing 2": {
+    "triangles": 14,
+    "geometry_hash": "e0e43578959fefadd72715966fed364cd62f9484812169c2fbafe4e286999e44"
+  },
+  "Fixed vision housing 3": {
+    "triangles": 14,
+    "geometry_hash": "efc62c36c3210a55e3c25529669b7e6d62caf23d08aaa0af5f455a5b415d0bf9"
+  },
+  "Fixed vision housing 4": {
+    "triangles": 16,
+    "geometry_hash": "51d69eca9b641432f9846abf15ff1b6786c6b04bacb6f59ae0bb38b3854bc040"
+  },
+  "Fixed vision housing 5": {
+    "triangles": 16,
+    "geometry_hash": "c3f38270c31d91aadb916cd620293f6feea75e7a8e2ba1a3f46cb10f16a8e164"
+  },
+  "Fixed vision housing 6": {
+    "triangles": 14,
+    "geometry_hash": "29a6cc79ff80161b9fddd87a9ba2c242a60938aedf4a609f8de75fb41d7eb592"
+  },
+  "Fixed vision housing 7": {
+    "triangles": 14,
+    "geometry_hash": "6f6374d0199759f5bacfc920a4ce95a06f48cf6cc625e1b11bdb532ab73f19e5"
+  },
+  "Flat hull belly": {
+    "triangles": 8,
+    "geometry_hash": "8e577bb7956c5f437a13bdce6ee87a4a7e72b9abeff47b38559aebe675f08349"
+  },
+  "Forged front towing shackle": {
+    "triangles": 48,
+    "geometry_hash": "5dd3291942a05f8d657d3c9658cf5d1befc8d6d09dbd55b6b7fc2778023ad6a4"
+  },
+  "Forged front towing shackle.001": {
+    "triangles": 46,
+    "geometry_hash": "31d060fd6594cbf8285439ea0fc7d70f8ee7431145ab1446e874183eecdf3fa6"
+  },
+  "Front shoulder grab0": {
+    "triangles": 3,
+    "geometry_hash": "4ff187257edfa443bde188ce0bd1f601f58ca9bd7b3b2a648ee0805a3cb253d7"
+  },
+  "Front shoulder grab0.001": {
+    "triangles": 6,
+    "geometry_hash": "1e9d1fddc64367c8f6a14857afd270d770ffeceee52ec5d2b31ae598f366755a"
+  },
+  "Front shoulder grab1": {
+    "triangles": 4,
+    "geometry_hash": "53b8b69f49e792e0d7efeb547581acb99652ebb02e071aad1d7857c7da713a4a"
+  },
+  "Front shoulder grab1.001": {
+    "triangles": 6,
+    "geometry_hash": "b9a55284b31ee31bf352d00975dff0505b640327f9900923cf00b543e63f2fb9"
+  },
+  "Front shoulder grab2": {
+    "triangles": 4,
+    "geometry_hash": "7af2a4334b05c045d7bd8f3e67227fb5aca27b48ae454fac8c9ba7b0074abc21"
+  },
+  "Front shoulder grab2.001": {
+    "triangles": 6,
+    "geometry_hash": "9f4d34d62dbdc90511cdb147ba4ab758c047e0e426ea8820a762d03f079e1eb7"
+  },
+  "Gunner hatch grab handle": {
+    "triangles": 24,
+    "geometry_hash": "be789dceaa00ac38d825ae7bb4bd4778c04b677c0812767745a4e7d426332840"
+  },
+  "Gunner hatch rear hinge": {
+    "triangles": 10,
+    "geometry_hash": "0e0426d12457df2dcb945d766027c04cdfaf2eb02c5a99e41ef75fb039df564f"
+  },
+  "Gunner hatch rear hinge.001": {
+    "triangles": 10,
+    "geometry_hash": "5074a0146028f76f21ebb3a67ebc736c9115bfaebad89dec8c37b200a5290af8"
+  },
+  "Hatch fixed hinge ear": {
+    "triangles": 8,
+    "geometry_hash": "c4e2295339217529891248366bd80f72a5e5013c8adc359b360723efa510c133"
+  },
+  "Hatch fixed hinge ear.001": {
+    "triangles": 7,
+    "geometry_hash": "13c5c7bd7624a060c70cc66b0a5135a9a3a324d780016c349f229ad5530c9452"
+  },
+  "Hatch hinge pin": {
+    "triangles": 8,
+    "geometry_hash": "3c385f3000409f618fb7b743bb20e1f47e144c86920b19e49ac88f3f6b082347"
+  },
+  "Hatch hinge pin.001": {
+    "triangles": 7,
+    "geometry_hash": "71de56fbaa11f1b20e50fc6955a129e39a1753f4b59b290919f3d715ef835383"
+  },
+  "Hatch inner operating handle": {
+    "triangles": 23,
+    "geometry_hash": "e62811bec0c3ab6b10bfa3730434480ede8614dfb8cd5e016aa448ff8c77b1f5"
+  },
+  "Hatch visible inner retaining strap": {
+    "triangles": 4,
+    "geometry_hash": "ffcda9223e4c3071aee7a3857110fb70eaf6b3061f7b5d8b955f3815bfb37f62"
+  },
+  "Interior vision cover 0": {
+    "triangles": 2,
+    "geometry_hash": "ae1cdb8cb331b80499abab8546b9bf9fb465b7d5a685f5d830b738afd426fa73"
+  },
+  "Interior vision cover 1": {
+    "triangles": 2,
+    "geometry_hash": "7f530cb585b2966020cdbcc6e039cb4972c3aff6dac44f16cfc02f589f58c6b1"
+  },
+  "Interior vision cover 2": {
+    "triangles": 2,
+    "geometry_hash": "47b67060e8d0fb188b91d812637a986622826b5a4fb66cd1896d037e804fd063"
+  },
+  "Interior vision cover 3": {
+    "triangles": 2,
+    "geometry_hash": "924c0cfdfa98e827d6cb3070dad1ca11b3b80dc1fbf8f9b347719fcc63151be3"
+  },
+  "Interior vision cover 4": {
+    "triangles": 2,
+    "geometry_hash": "9d47c805b0888b4bbf0db4af2452e6494be1ea617741f58eb3643948455d9ee3"
+  },
+  "Interior vision cover 5": {
+    "triangles": 2,
+    "geometry_hash": "dcbb9e57ea2655f3b3245c739acfaf105f65b2265e889a84ff0598f6b1649076"
+  },
+  "Interior vision cover 7": {
+    "triangles": 2,
+    "geometry_hash": "35503dcf8917426d4307020d7cb1ee67e5845a4b401febe008d0f41bc2f56ca9"
+  },
+  "L D profile amber optic": {
+    "triangles": 10,
+    "geometry_hash": "c066a5d740a929a13b5cffacdb48b23b3d31d9f9bfc62460adfadc7636b546cb"
+  },
+  "L D shaped indicator frame": {
+    "triangles": 58,
+    "geometry_hash": "6c6b8e804bafafac1970a241badc2f9582cfb33fcdb047fbfdfd5e2c7f0efff6"
+  },
+  "L blackout lower apertures": {
+    "triangles": 2,
+    "geometry_hash": "5e177b73ccd511516369bf06873e0fd6c3cfe7941b9182ece47d9567829d2658"
+  },
+  "L blackout recessed upper slit": {
+    "triangles": 2,
+    "geometry_hash": "d465c2ae91e802e5b6433dc2342f0767014833d2db5766e966ccd888d9577b55"
+  },
+  "L continuous formed lamp guard": {
+    "triangles": 27,
+    "geometry_hash": "3005018f82e575b81bd74763f15d00971612b0953b8ce523475e4be71e4e8fff"
+  },
+  "L guard welded foot 0": {
+    "triangles": 10,
+    "geometry_hash": "e9f6403485d6e0c37d4eda3881021d40ff5e06b084494b09a141096eec316fa6"
+  },
+  "L guard welded foot 1": {
+    "triangles": 10,
+    "geometry_hash": "5796bc95e27edd489df90b7268389467847f36837b1dd84ae117d1fc0b6ba8cc"
+  },
+  "L indicator folded back carrier": {
+    "triangles": 14,
+    "geometry_hash": "4e5a4e533d1f129215b6a451cb375d118abcb8f9edf5df16ab4ef115100de23a"
+  },
+  "L pressed yoke side": {
+    "triangles": 6,
+    "geometry_hash": "dedb23870d75c0f7bb49db2d95ef9769b9e29d9976f232c77b3b2eed64c92207"
+  },
+  "L pressed yoke side.001": {
+    "triangles": 6,
+    "geometry_hash": "baaaef7ac500bee0e236f02bd6d3c97b63cac931c33a3ded6b67c1c65c1d06f7"
+  },
+  "L retained R19 reflector lens": {
+    "triangles": 30,
+    "geometry_hash": "9da46914477a53a5dbf3babed41bb8ce04daf80c117c68fb738228ce595f7f4f"
+  },
+  "L rounded blackout upper housing": {
+    "triangles": 19,
+    "geometry_hash": "4be74fa7923b2a17f35f1a95f9996ab2c1e1da4b58886f309520f2c93227d618"
+  },
+  "L rounded headlamp bowl": {
+    "triangles": 84,
+    "geometry_hash": "67f9a3ffe0c0f94a2de82fb3e8850f99b57d26ac5ffb84f2cefdab349465dd48"
+  },
+  "L side marker mounting housing": {
+    "triangles": 12,
+    "geometry_hash": "f8d13e9cd16079b063418a3d8e41bc82c8077b054b34dbc00f255f376fb49645"
+  },
+  "L visible headlamp side pivot": {
+    "triangles": 4,
+    "geometry_hash": "1face7133c377262f0f5b572ebc74a7cbf28d1c8f2b32a9aa4a0cbe57f234c66"
+  },
+  "L yoke joined foot": {
+    "triangles": 10,
+    "geometry_hash": "f0a007fe2542fa5a70ed51e71075468d94a61d063698c75b8d5bc37ae3320521"
+  },
+  "Loader hatch handle": {
+    "triangles": 24,
+    "geometry_hash": "05537b248b3a38dd7d9d01b32cb499f496749c3e3d09ea0f7446db473e92bece"
+  },
+  "Loader hinge cast support": {
+    "triangles": 8,
+    "geometry_hash": "19cb5d45a85a2a6ddae466f39a5e1355e55a12d5e3c6777714511da33e86310a"
+  },
+  "Loader hinge cast support.001": {
+    "triangles": 8,
+    "geometry_hash": "383fca7c11928236339a4f523b1befec735531f26356693ce9a5a6c3b458759f"
+  },
+  "Loader hinge exposed end": {
+    "triangles": 8,
+    "geometry_hash": "f7e3ea51b933bbb50937390ba525fad3da47277f8f54a9601984f3eeecf660e9"
+  },
+  "Loader hinge exposed end.001": {
+    "triangles": 7,
+    "geometry_hash": "79c7ebf4b4eda2616df590d82e250533740aebde40813c2beb3191a623207058"
+  },
+  "M240B barrel": {
+    "triangles": 10,
+    "geometry_hash": "66eaf7c5b1bb7869a9da2d8d3988250c7d8c9f84c18f4224abcdd2c0566bb21f"
+  },
+  "M240B carrying handle": {
+    "triangles": 24,
+    "geometry_hash": "3190d5776c263b317f2438faecfa99f52aaabb8eef9e367eed54a518f8133bb2"
+  },
+  "M240B contoured fixed stock": {
+    "triangles": 34,
+    "geometry_hash": "c7fe3025d6fe1b46c22a61f8a8a4c847e879ae709e06544ea6dcb09adb910a49"
+  },
+  "M240B exterior trigger guard": {
+    "triangles": 32,
+    "geometry_hash": "ba0ecdaad8e04ce7e1de2bbf99d3c1df405486c030f467d1f22cb67c9e45646e"
+  },
+  "M240B flash suppressor": {
+    "triangles": 13,
+    "geometry_hash": "b1197f9f87f5ab8de65b089bd375fe54cdfc4690755796a03f083cd90b87b5e7"
+  },
+  "M240B front sight support": {
+    "triangles": 10,
+    "geometry_hash": "3e20ef4be196579ac7c501c677d32a8b1aff4cd2a7b82833be6181cb09dcf892"
+  },
+  "M240B lower gas assembly": {
+    "triangles": 16,
+    "geometry_hash": "b6f9b68342e39ea386150822fa0d07149eccecb099b8adbbfb9303146419a64a"
+  },
+  "M240B rounded heat shield": {
+    "triangles": 14,
+    "geometry_hash": "70c9afe256e7f9893646356fed29eba3abe48ab1f0e89127a628bccf1d4bd373"
+  },
+  "M240B separate top feed cover": {
+    "triangles": 20,
+    "geometry_hash": "146406c6ebc29d3ba65f48b14ca15e395fa8fcd029958b6c5287fdaad6059a65"
+  },
+  "M240B shaped lower receiver": {
+    "triangles": 18,
+    "geometry_hash": "cf674346fdcaac32e968ff7be2616c99bfd3e38e9c0283c3ecb4ad9b5ff2fd04"
+  },
+  "M240B shaped pistol grip": {
+    "triangles": 22,
+    "geometry_hash": "06db4c7b155f3c3e97c54860524c08dabda2ff17627dfafe683a5ee35953a7b0"
+  },
+  "M240B visible side handle": {
+    "triangles": 22,
+    "geometry_hash": "2f37edaa992ee7cf7eb0ef7490f3250364ae2bf1d07fca6ab7bc650b9d8ca21a"
+  },
+  "Mirror bracket": {
+    "triangles": 6,
+    "geometry_hash": "c18b4454fcf376e2875b0fb93e414f71456e81443cc47f6dd380fc768d0450a7"
+  },
+  "Mirror bracket.001": {
+    "triangles": 6,
+    "geometry_hash": "8e2df4cee438d7d2f92e5d2c97318899fb9c9e7a13f618f0140b1e1439431bc5"
+  },
+  "Mirror bracket.002": {
+    "triangles": 6,
+    "geometry_hash": "c38c5a026bbe458b09bb91b4a7f55661d3cde86bab4dc5de478aa91a0ad26233"
+  },
+  "Mirror bracket.003": {
+    "triangles": 6,
+    "geometry_hash": "e5994165ec670a9d75b661fb982640b0fb8183349d68892ab6b93bd86b0b84e6"
+  },
+  "Mirror housing": {
+    "triangles": 28,
+    "geometry_hash": "d41838927e40dd9687d6dbe7a7e8f95418ed7a1c2511c62b63720c9126ed21d8"
+  },
+  "Mirror housing.001": {
+    "triangles": 28,
+    "geometry_hash": "b8142222f2295afbd2019ffc434628ea6f60dee90bc5b8c81433d4c20df182a6"
+  },
+  "Mount pivot recessed cap": {
+    "triangles": 16,
+    "geometry_hash": "2f6cfbac00c235c9ec0f240a07eb69d5d2bd8846e8aa87c9cd87a539780ee02f"
+  },
+  "Mount pivot recessed cap.001": {
+    "triangles": 16,
+    "geometry_hash": "ccd2c58c703bb81d1466d82782c57fc81a84a4942ab6ce119075ef8f9be7de1b"
+  },
+  "Mount transverse pivot": {
+    "triangles": 11,
+    "geometry_hash": "2da7bdedcacd2de5abfcd0fd4d974f835de63c62f9eb82ef1185c63489f2f6b9"
+  },
+  "Pintle lock handle": {
+    "triangles": 16,
+    "geometry_hash": "1ed8e397aa55dfd5125de24fd4a7ee5368587c79c5538db1c845f264524e3ef2"
+  },
+  "Port exhaust downturned armored deflector": {
+    "triangles": 10,
+    "geometry_hash": "ce7c0d2bb6468ebd670fd50e9121bb08796fb5b1a87be13f9fc7374c3a76042e"
+  },
+  "R D profile amber optic": {
+    "triangles": 10,
+    "geometry_hash": "048690f0aa09b1cb1a66d64b99bce6f0790872e3c715b12a369e4770eecb05dd"
+  },
+  "R D shaped indicator frame": {
+    "triangles": 58,
+    "geometry_hash": "e0956b7284955fe3394a8cf467861dc66b11b80431d106783281505ecf4da459"
+  },
+  "R blackout lower apertures": {
+    "triangles": 2,
+    "geometry_hash": "fe649bdaaae19d27cf119581d09b8dae5d77efb88e977e9428610150dfae178c"
+  },
+  "R blackout recessed upper slit": {
+    "triangles": 2,
+    "geometry_hash": "cf17962e1dca01342e3279f900cff283d5cd9ac55e0dd479eda7f92e51994d17"
+  },
+  "R continuous formed lamp guard": {
+    "triangles": 27,
+    "geometry_hash": "72bb497d37591ac2d143ce6f922736bfc9242f70c9774ff0db6af384669c1db6"
+  },
+  "R guard welded foot 0": {
+    "triangles": 8,
+    "geometry_hash": "c26c28457107e92cc61551d0355f55ae5ce72a4adb5353ae1dc695d1d1344b20"
+  },
+  "R guard welded foot 1": {
+    "triangles": 10,
+    "geometry_hash": "051f7ca4a21233a06ec274e4968968647cc6681e5aec9e5b67508cd43de6e075"
+  },
+  "R indicator folded back carrier": {
+    "triangles": 14,
+    "geometry_hash": "f80570dac7bb39112b913be45b81266a6381a715f559c9c164a1b44fa06e405e"
+  },
+  "R pressed yoke side": {
+    "triangles": 5,
+    "geometry_hash": "b660f8ac022cb50e23c020dc58bcd6507d55ec9260265421f46c08cb4d15c803"
+  },
+  "R pressed yoke side.001": {
+    "triangles": 6,
+    "geometry_hash": "3e69162c83d85645303449a4faaab82558c8c251d3b5ed95a3cc40541998cdc0"
+  },
+  "R retained R19 reflector lens": {
+    "triangles": 30,
+    "geometry_hash": "113476f000aa652f55077e5360b13bef3e5e13d544f88bc5a69cd5226c022538"
+  },
+  "R rounded blackout upper housing": {
+    "triangles": 19,
+    "geometry_hash": "b0bcecacbb4b7af9613e2622976b91e1d8616dc6eb7fafbd1f0a5d669cb7cb18"
+  },
+  "R rounded headlamp bowl": {
+    "triangles": 84,
+    "geometry_hash": "a2879cf406c21ff335b13f22ae91348ab417dedd11280f1ef1b33ab027d169c0"
+  },
+  "R side marker mounting housing": {
+    "triangles": 12,
+    "geometry_hash": "e0fb1fd64471828878e3e8d535596b1e841f9cf347e59ef745bb23f914a8058e"
+  },
+  "R visible headlamp side pivot": {
+    "triangles": 8,
+    "geometry_hash": "2e6246c117559e76c8fe322b71be8dd1e45c85845b4821a04d8a1748ecd4d3c6"
+  },
+  "R yoke joined foot": {
+    "triangles": 10,
+    "geometry_hash": "9cbba4bb79566051ec597c5d7881be816a5ee990653f977917bf09fecaa156a8"
+  },
+  "R24 cast guide side bank -1": {
+    "triangles": 14,
+    "geometry_hash": "376006e5bcb5efce016f21bf759e17d273f33e97c6a928293a2974534dcfa55d"
+  },
+  "R24 cast guide side bank 1": {
+    "triangles": 14,
+    "geometry_hash": "ed2d4bff606d73af2dfcd6bf2b867961c9451b812b5eba965fe232e4468b116a"
+  },
+  "R24 compact rounded guide insert": {
+    "triangles": 32,
+    "geometry_hash": "09393382b8a8866d176bdfd32caadb0d36c6e1dd1f013e8e4bee9e38d68657ba"
+  },
+  "R24 guide rear recess": {
+    "triangles": 6,
+    "geometry_hash": "1d9a7bd7161dc7fadd0c1a5eb161c969dc9021e8b948fdeb7d36c2f84e82bb2a"
+  },
+  "R25 continuous winch rope eye": {
+    "triangles": 24,
+    "geometry_hash": "e13dcc056e846313eeeaaec552c338197691ec9817f095c70322276c8dd8b6f9"
+  },
+  "Rack deep folded channel return": {
+    "triangles": 4,
+    "geometry_hash": "c418edf28a17bf81779ad13b0ad66561f0169f0e867a57df53ec975372ad24ba"
+  },
+  "Rack deep folded channel return.001": {
+    "triangles": 4,
+    "geometry_hash": "88e35c36afd3923a40856427d3e869d6af6d9f547fadb85e304ec0f812cabb6d"
+  },
+  "Rack deep folded channel return.002": {
+    "triangles": 4,
+    "geometry_hash": "5f56a1ff7897d778c3609ea656dc61de15d1df5261eb3b756b5e31bc32b6e83f"
+  },
+  "Rack deep folded channel return.003": {
+    "triangles": 4,
+    "geometry_hash": "943bf7f3725cee77cf7236b6d1401734530bfe741df0c1cc417c9f281f9acc47"
+  },
+  "Rack deep folded channel return.004": {
+    "triangles": 4,
+    "geometry_hash": "fa097fdf068d6fc8dbbe54e86b67a98763349ccd1a1bb6cd9e5dbd6cf1065a59"
+  },
+  "Rack deep folded channel return.005": {
+    "triangles": 4,
+    "geometry_hash": "34e5c528b88abd89908c3999540de75cd51a6470e47ef82e250e79c77cc96abb"
+  },
+  "Rack deep folded channel return.006": {
+    "triangles": 4,
+    "geometry_hash": "96a0c0f9c7fb6f453a3e0d48b28a9901e948ab6d9f20b348ddec953f10b5c82e"
+  },
+  "Rack deep folded channel return.007": {
+    "triangles": 4,
+    "geometry_hash": "6d12c2b86ab83c9a61dca1e8049517d30ecb63e4b43ff14232883f7d4702f1be"
+  },
+  "Rack folded end support": {
+    "triangles": 8,
+    "geometry_hash": "d16362d3638c83fd69080a2888beec69e082383fde726d945ee831213a140847"
+  },
+  "Rack folded end support.001": {
+    "triangles": 8,
+    "geometry_hash": "f825b805a984d61e9f998ca4eea4032ac5ab593cda6914c5d04bcf6b4d64546c"
+  },
+  "Rack folded end support.002": {
+    "triangles": 8,
+    "geometry_hash": "abbc96aad3e221ef110c8c945ff1ca319f342c9b5d12ed675efad0986abc2caa"
+  },
+  "Rack folded end support.003": {
+    "triangles": 8,
+    "geometry_hash": "8d2c2eef6a36adb7cf5ebb835ddcab4fa89b2fb3a90e1ebad33ea14ed927bfa0"
+  },
+  "Rack lower attachment bracket": {
+    "triangles": 8,
+    "geometry_hash": "22904771e77167c220b8e0ed6a1cf295ad6b24492733f92cdf2027e910d858a8"
+  },
+  "Rack lower attachment bracket.001": {
+    "triangles": 8,
+    "geometry_hash": "7385de4b488ba443bc7f4c1efa3a5117cb61f8a5f0a306771e8631726464f50e"
+  },
+  "Rack lower attachment bracket.002": {
+    "triangles": 8,
+    "geometry_hash": "0b1754be67c36fe177549979e95effd4953d4feb70919c9324054f0666ee6959"
+  },
+  "Rack lower attachment bracket.003": {
+    "triangles": 8,
+    "geometry_hash": "2393c6f29d8c51e25a8442ccfad89dc80afc186c80806c149d7052cb4665f333"
+  },
+  "Rack lower attachment bracket.004": {
+    "triangles": 8,
+    "geometry_hash": "663ebe14cc9692681ae700710d2facbfd39389316bc6a180c45f6088f4a1b9e7"
+  },
+  "Rack lower attachment bracket.005": {
+    "triangles": 8,
+    "geometry_hash": "4728b444b38b931777b714282ec70e4488e9f073a4d70eb39e54cb41fef4e83a"
+  },
+  "Ramp hinge": {
+    "triangles": 12,
+    "geometry_hash": "36f93477f939fbae058f3d110e8d3b344a7c3c1af14adf3c9b72ec52afcf82de"
+  },
+  "Ramp hinge.001": {
+    "triangles": 12,
+    "geometry_hash": "fc32dd335f6b6e03ea576c96b6f0ac30b34b88928fef6a96967e3929d78ff481"
+  },
+  "Ramp horizontal locking rod": {
+    "triangles": 8,
+    "geometry_hash": "7a0fc8abbbba0644c7dbd22339911734215deff7a74635df4ffb96e0426cf667"
+  },
+  "Ramp pedestrian access": {
+    "triangles": 16,
+    "geometry_hash": "090d7d087ae437f5e72852f20fabbafc4dae2678c8cdb209d02cb2a2f9918441"
+  },
+  "Ramp principal latch shaft": {
+    "triangles": 12,
+    "geometry_hash": "11ce8196f369cd7db0385731464b6529d8ce64f16b44fe95d63ea265c2d477b0"
+  },
+  "Ramp shaped latch operating lever": {
+    "triangles": 16,
+    "geometry_hash": "54fe99f6e01e8cf0cd19c2b7dbaf3e13b686509d525a983d204fe7efd2f530f6"
+  },
+  "Rear armored ramp": {
+    "triangles": 14,
+    "geometry_hash": "09451df88878de9a865a25958e2e52c59604261e845ebe8fca9b5ad4d43d0fb5"
+  },
+  "Rear clear lens": {
+    "triangles": 2,
+    "geometry_hash": "6310cfc3ae48bc5e90e1e18a084e76464f9e54b47a99cdde51d2bccf337cdf54"
+  },
+  "Rear clear lens.001": {
+    "triangles": 2,
+    "geometry_hash": "ce33c18edce1a2ed660aaaa70d0817d1782ecd455cb020341262cae7eaed4a73"
+  },
+  "Rear door hinge barrel": {
+    "triangles": 8,
+    "geometry_hash": "9e7ca48ac32d1f77eb96f10595e58d82eeac401bc5c3c7dc3eb040cc358e1f68"
+  },
+  "Rear door hinge barrel.001": {
+    "triangles": 8,
+    "geometry_hash": "a1a9fbe0231a35240c53dc4209066153ec9086853029fae056773e30ff2f8386"
+  },
+  "Rear door hinge shaped leaf": {
+    "triangles": 10,
+    "geometry_hash": "3d22d15ba66e996caa73e06bd6a1d3001e5db87da021a06195a55792d38d507f"
+  },
+  "Rear door hinge shaped leaf.001": {
+    "triangles": 10,
+    "geometry_hash": "4d3706768d89e4b41b67df46ae0352380f0acfef35f586e3e2ab570bf44463b9"
+  },
+  "Rear folded stowage tray -1": {
+    "triangles": 10,
+    "geometry_hash": "089de21fb31784be3a773611dce88a706623bc7b969559d8728ba0cbc5530744"
+  },
+  "Rear folded stowage tray 1": {
+    "triangles": 10,
+    "geometry_hash": "e242a2eaeddca62b1dfac7c270f84af82cd9b3710cb09a910273251d08908da9"
+  },
+  "Rear loader major spring barrel": {
+    "triangles": 10,
+    "geometry_hash": "443d07008300e635f3c94982fd5972bba25e46848251d0b51d5f423fa2d3d8b5"
+  },
+  "Rear mud flap": {
+    "triangles": 2,
+    "geometry_hash": "78d1a2c7c5b6700a04874ccecaa702f763d955dfaa3ac0d1be1838b0787d6124"
+  },
+  "Rear mud flap.001": {
+    "triangles": 2,
+    "geometry_hash": "47971374c9d0b01336830376dc61241e49e05b658c29dfa728f3537e86299ca4"
+  },
+  "Rear ramp recessed gasket": {
+    "triangles": 10,
+    "geometry_hash": "99d82f9a7a73c3dab956593a4d0449a6c0bc10a6683c98630a4cd69ce6ab9d5b"
+  },
+  "Rear ramp upper grab -1": {
+    "triangles": 16,
+    "geometry_hash": "e6d1c918d38776befb971493f87702ff102e3d23d63ae2105662031382556753"
+  },
+  "Rear red lens": {
+    "triangles": 6,
+    "geometry_hash": "b94a37d51cd7cc3fe97e64dc99c0b7048faeff8693422ff48443ec5d75cf16de"
+  },
+  "Rear red lens.001": {
+    "triangles": 6,
+    "geometry_hash": "386e5381665596b18a3c095727d6bfafd9fac63ae06684027a82efdca71011d2"
+  },
+  "Rear tail lamp housing": {
+    "triangles": 6,
+    "geometry_hash": "c5ac159f00f1210c89a266724d29795fe0fff8fedc1d68345e1b42dd5e762ee2"
+  },
+  "Rear tail lamp housing.001": {
+    "triangles": 6,
+    "geometry_hash": "e443fc1990a57d41cd74efe4193f9b6fa505e59389bae096216c96283e867bd2"
+  },
+  "Rear towing eye -1": {
+    "triangles": 16,
+    "geometry_hash": "7f7621349024558bc171016bb9ebe810265f65c6669dbb0fd8c6416e26fe329e"
+  },
+  "Rear towing eye 1": {
+    "triangles": 16,
+    "geometry_hash": "da5c5f1490df8b934e4e88a6e4bf06865f5a16aaefcdbafb1d2fc621d2eb4381"
+  },
+  "Rear tube collar": {
+    "triangles": 20,
+    "geometry_hash": "536399a418b07159c9a62c2c602c632ab43dd9468c98a845d94ae9eac729a750"
+  },
+  "Rear tube collar.001": {
+    "triangles": 20,
+    "geometry_hash": "8fb2553174a70393b4d367c9d9c0f86a20144431dbe9b5d21695bf0fc5ad8d07"
+  },
+  "Receiver supported cradle": {
+    "triangles": 24,
+    "geometry_hash": "655b478c027d8d493b909439c12ea7025df4fb22bdb25b429753a67a4916dd22"
+  },
+  "Receiver supported cradle.001": {
+    "triangles": 23,
+    "geometry_hash": "606db02e2fc140cc7de6ad51bd867e208e543a1a3d13f56730212aeee026fc13"
+  },
+  "Recessed external vision prism 0": {
+    "triangles": 2,
+    "geometry_hash": "c141955ed30f3b35c81de8aad09df705435513dd9318c2d688611ee4e72e1f11"
+  },
+  "Recessed external vision prism 1": {
+    "triangles": 2,
+    "geometry_hash": "de596ccf4ed5e20d60aac84c9e1fa64223a43dfb55445ea72cb04c4a444851e7"
+  },
+  "Recessed external vision prism 2": {
+    "triangles": 2,
+    "geometry_hash": "0bfbb03f374650432be6f2894d24fa7df4e935043a324cd89427ea753aaaf1b4"
+  },
+  "Recessed external vision prism 3": {
+    "triangles": 2,
+    "geometry_hash": "ad96769e0205de9d787af774bb63f8755b74a2b0e94279dd3b4bc9d0bd4d3107"
+  },
+  "Recessed external vision prism 4": {
+    "triangles": 2,
+    "geometry_hash": "b42de63a48a365801238588468ec340d82d419d07fe7c1b6e9ce4fd9b54a723d"
+  },
+  "Recessed external vision prism 5": {
+    "triangles": 2,
+    "geometry_hash": "facd448b93c516e1b15ce5e6fe22752aef25e1f94ed2ad2e6939cb926e7c14f7"
+  },
+  "Recessed external vision prism 6": {
+    "triangles": 2,
+    "geometry_hash": "dfe69a3f294662dcb21e9fbefb103e4951823ec26880aa7a2ca564e56e2fe567"
+  },
+  "Recessed external vision prism 7": {
+    "triangles": 2,
+    "geometry_hash": "c3217e380d48130e24881e332c218721744a8ab53698ae56362e97e3ba5f45f3"
+  },
+  "Recessed fixed hatch hinge seat": {
+    "triangles": 1,
+    "geometry_hash": "07a201d573b635de97354db691c7360dd825ea7253d831a4e6a9af68493a0a46"
+  },
+  "Restored gunner roof hatch": {
+    "triangles": 22,
+    "geometry_hash": "5c63e660779159161082433390f4aec65359c457a9002bb63e655874c0ea69bd"
+  },
+  "Restored rear loader hexagonal hatch": {
+    "triangles": 16,
+    "geometry_hash": "f7d5b571ac9ac5fc91b95b5c8777b34e3ed2cff60784d40abedc68645a7e2504"
+  },
+  "Rotating substantial cupola upper rim": {
+    "triangles": 90,
+    "geometry_hash": "93dbf0f14f319bafa77103c224850f2c90ffa979436a37ab373f1932f71eb9c8"
+  },
+  "Rounded lower mount cheek": {
+    "triangles": 20,
+    "geometry_hash": "61cdd733c753691feb3e400e92e77655ce27b9e13a50d55c03decdd7ddfbab60"
+  },
+  "Rounded lower mount cheek.001": {
+    "triangles": 22,
+    "geometry_hash": "b13ec968599c657da814265f1ed972250fd4dc5f13086f35abdb76f5025774c4"
+  },
+  "Shackle transverse pin": {
+    "triangles": 20,
+    "geometry_hash": "a31f96041d48a79f15e78700ed39c1b02c63eeed7c0f75f3d93035e28a0c1d01"
+  },
+  "Shackle transverse pin.001": {
+    "triangles": 20,
+    "geometry_hash": "f62a1d687a129fe8c3b46ce4f6ccd98f1d580e0c06cd23d9498673caddd8ca2a"
+  },
+  "Short stepped pintle": {
+    "triangles": 48,
+    "geometry_hash": "985096681dc6e86dad0023b4d58755ee6ca16709dcdbbc5a5a62935a8073844a"
+  },
+  "Sight protective top lip": {
+    "triangles": 12,
+    "geometry_hash": "5f184add135883bcbb6dce67c8ca6583f0bf17183f6c19308bf7d9f7a0378b70"
+  },
+  "TOW dark inner sleeve": {
+    "triangles": 20,
+    "geometry_hash": "badfe0840376b85fae3fe277a20be96d3123ce503a5ca3bc24448097faf10f7a"
+  },
+  "TOW dark inner sleeve.001": {
+    "triangles": 20,
+    "geometry_hash": "0191fe0c62e4ca9943a194ae7e7986e0a6f9f7faa99a1003f369c0c33c889fe7"
+  },
+  "TOW tube mouth": {
+    "triangles": 32,
+    "geometry_hash": "3044fa2297a466ea7f5c7735876d2a39592a47d1310e60d2010b6ebe62a97509"
+  },
+  "TOW tube mouth.001": {
+    "triangles": 32,
+    "geometry_hash": "9b56190422aa6d5f5a90da5a2ecc50bdbecca83b06273fa8b2e07c5f5cec4ecf"
+  },
+  "Towing lug cast attachment web": {
+    "triangles": 17,
+    "geometry_hash": "0b01730d323a95fd0d97bb59aa5ca82af716d373c893b2a27ea723e794bf1398"
+  },
+  "Towing lug cast attachment web.001": {
+    "triangles": 17,
+    "geometry_hash": "8c774b4587ee61d37638584999f754485373bb1d38eea83e4ebb8733ae94fa60"
+  },
+  "Upper glacis access plate": {
+    "triangles": 10,
+    "geometry_hash": "1b6f17f884f6b1458eeb2537fee16547dd0d973293291288b1a10d345d2ecbff"
+  },
+  "Upper shoulder armor": {
+    "triangles": 12,
+    "geometry_hash": "e8c854edf4a7be1f233da54a1e0f85aa7e548ab14dfae5de1ad804768e77e0a7"
+  },
+  "Upper shoulder armor.001": {
+    "triangles": 6,
+    "geometry_hash": "5fd3498e4fc6f28a635db4aef995bd6d3169f287c561fc608e666d9c10a57f8d"
+  },
+  "Upper shoulder armor.002": {
+    "triangles": 6,
+    "geometry_hash": "21c8b57a887fa7cab09d5cd86ff2c53e9ce510dc163ca0be54252ab2ec7df9da"
+  },
+  "Upper shoulder armor.003": {
+    "triangles": 12,
+    "geometry_hash": "73a06119a48172bd9af675d44f0be42cf9cf9a749b3460846f63f1414dc49fce"
+  },
+  "Upper shoulder armor.004": {
+    "triangles": 12,
+    "geometry_hash": "3e87fca69d5c0dc17dd8f213dcba2ec2a3cb62b78ef3dcf6b8037abcc51b6b9f"
+  },
+  "Upper shoulder armor.005": {
+    "triangles": 6,
+    "geometry_hash": "70b79aaeb922910db092dba98f2cf152581a90427b8c0df32467a3cb673ec569"
+  },
+  "Upper shoulder armor.006": {
+    "triangles": 6,
+    "geometry_hash": "1eab2d4d92c6f60d2e4078f46ef84aa4c1c22d906cc4565df78fcdf09ec7caaf"
+  },
+  "Upper shoulder armor.007": {
+    "triangles": 12,
+    "geometry_hash": "a1cdfdfc766080566aaeef656162e9a474135db88a7381058487a65082187435"
+  },
+  "Visible suspension strut": {
+    "triangles": 2,
+    "geometry_hash": "8af840f836ca1921e1b74508f20416e845079298c0a6ca111b6594ad4da40687"
+  },
+  "Visible suspension strut.001": {
+    "triangles": 2,
+    "geometry_hash": "e034c28dc3698f40e30e9f0e0f8bcb625b8e47b76962ac836e3a07decf3923ab"
+  },
+  "Visible suspension strut.002": {
+    "triangles": 1,
+    "geometry_hash": "111e9f38e4a54a4fd16cd40fb47eacb995d1d411e9d3621f90beb8ae7832ab66"
+  },
+  "Visible suspension strut.003": {
+    "triangles": 2,
+    "geometry_hash": "31fa2be8df5402aec80d0dda9bd08f84bfb5586fb3b3c988c9f7dcfdd68aa975"
+  },
+  "Visible suspension strut.004": {
+    "triangles": 1,
+    "geometry_hash": "b4f0cca230875c0c70f06440ee20fcc014f554e73050e11879a217d211545943"
+  },
+  "Visible suspension strut.005": {
+    "triangles": 1,
+    "geometry_hash": "1c5f7919a81287e83175dd780262abe7bdf81b2c9deb82547e6e57139b50d77e"
+  },
+  "Visible suspension strut.006": {
+    "triangles": 1,
+    "geometry_hash": "fe850964b2a804eb1eecedb7369d6823c167834f877d0b9628a2f5ea36897f0d"
+  },
+  "Visible suspension strut.007": {
+    "triangles": 1,
+    "geometry_hash": "05775931fe000f43fce02fab5fdcbf245ed697d0b6b611d448e6ac1b915c7ad4"
+  },
+  "Wheel clearance side plate": {
+    "triangles": 33,
+    "geometry_hash": "c26db70e652e9463ae02412d15b27d18880d52d78405309e44ae3986a3c3cba7"
+  },
+  "Wheel clearance side plate.001": {
+    "triangles": 33,
+    "geometry_hash": "e0356d4b2b34ef69a4f46ea6decac424786531172f0bc3ad82dca10e5fec6c5f"
+  },
+  "Wheel opening folded lip": {
+    "triangles": 14,
+    "geometry_hash": "0745261d05b55484099dc3b0027e8dc8cf2a61c69c8660b6f19fb3580e3dbbd0"
+  },
+  "Wheel opening folded lip.001": {
+    "triangles": 14,
+    "geometry_hash": "4668f620b8a08f704cbf4e43312affa6ee32e478c476950c7227c291c30b4f05"
+  },
+  "Wheel opening folded lip.002": {
+    "triangles": 14,
+    "geometry_hash": "5f5cd336a6971d36022f611f270ced8fa7d9ff8de2103f781cbcf57f1a848d59"
+  },
+  "Wheel opening folded lip.003": {
+    "triangles": 14,
+    "geometry_hash": "b19b5da077694cba1afe681bc15e1b3dd25357573bc98a7e0ab8033f73f62095"
+  },
+  "Wheel opening folded lip.004": {
+    "triangles": 14,
+    "geometry_hash": "dd4485c70f36a8a295c49a304806fa3175f0a1f129c4b87e7ac7fd626f0cd27c"
+  },
+  "Wheel opening folded lip.005": {
+    "triangles": 14,
+    "geometry_hash": "c7d4b0725e82e86fa82b0d92a3f042e910eef26dd768b30f5718a44931a720b3"
+  },
+  "Wheel opening folded lip.006": {
+    "triangles": 14,
+    "geometry_hash": "bcdd71de121f99af6d7144d1e0b8216190c0e77e79e119bd8ca663b3c6dadde2"
+  },
+  "Wheel opening folded lip.007": {
+    "triangles": 14,
+    "geometry_hash": "a91c2e4ad2432b69a353caf06f5bad40612fbc2bc66cc90a2d322490206e2c38"
+  },
+  "Wheel_L1_Rim": {
+    "triangles": 150,
+    "geometry_hash": "0f10759f7b296a9c726291c1fe8302a3c018594c92887b6ab78a9f2eb5162360"
+  },
+  "Wheel_L1_Tire": {
+    "triangles": 124,
+    "geometry_hash": "10653124148067b5dc00b7550e22450e9d5de8169c40599b8abe1288779a5f11"
+  },
+  "Wheel_L2_Rim": {
+    "triangles": 150,
+    "geometry_hash": "b2a767e36b00b510a2bedecafe1cd747cbee8f06c14e14609c270ee644cdabad"
+  },
+  "Wheel_L2_Tire": {
+    "triangles": 124,
+    "geometry_hash": "ca1ea0534c2345e9303eb262940da4ec40113a8e65e4c008e22a688c0f1b503c"
+  },
+  "Wheel_L3_Rim": {
+    "triangles": 150,
+    "geometry_hash": "35e5719fcfe56382cb730c90f86bb67c86355333f8ed57382039a52280fdfa3e"
+  },
+  "Wheel_L3_Tire": {
+    "triangles": 124,
+    "geometry_hash": "7d4067632f76a7c8d6b0acc1d528b46f928ea0632d6e8c151b5b51cbe7fdd23c"
+  },
+  "Wheel_L4_Rim": {
+    "triangles": 150,
+    "geometry_hash": "5116d9b2b38e8c07eca99e03eb434aced3ae97c39d39afc30e7d82ab642f05e9"
+  },
+  "Wheel_L4_Tire": {
+    "triangles": 124,
+    "geometry_hash": "e1853a9c69fb9f671ec7989cf89d3fa1545158d0045b1febdfeaebe89de07a9a"
+  },
+  "Wheel_R1_Rim": {
+    "triangles": 150,
+    "geometry_hash": "37db658a81814861a7d6b6aafa9f5c0ca274562b82b7161a017410d07702db4a"
+  },
+  "Wheel_R1_Tire": {
+    "triangles": 124,
+    "geometry_hash": "d4faa595459e34f390080401e976ef424168ef3e3284d42b502950080dd8adc3"
+  },
+  "Wheel_R2_Rim": {
+    "triangles": 150,
+    "geometry_hash": "89b75569319f159e952c96a24206b27f8040514086a57927a8a8c05992426220"
+  },
+  "Wheel_R2_Tire": {
+    "triangles": 124,
+    "geometry_hash": "a4cc20645556035fda38e4825d0cdfc3c8507eb62d3f9e86724e8dbb11ffe382"
+  },
+  "Wheel_R3_Rim": {
+    "triangles": 150,
+    "geometry_hash": "bad197dba787ee161d37f54c552bf67201cc1f5f879c02edd80e073a88343f99"
+  },
+  "Wheel_R3_Tire": {
+    "triangles": 124,
+    "geometry_hash": "d8411978becc30669340c60f8fae882e56255594429c02ab5efc8bfce761cd8a"
+  },
+  "Wheel_R4_Rim": {
+    "triangles": 150,
+    "geometry_hash": "d3db8015a7896e0db93cb76bb6fd2dfe420c0cf5df634da2de9b7593e769df1f"
+  },
+  "Wheel_R4_Tire": {
+    "triangles": 124,
+    "geometry_hash": "a00908c5dddb21ba838a2e66d0e269fe4e4cd274a1743ed6225bd9622447dcc9"
+  },
+  "Winch drum exterior silhouette": {
+    "triangles": 46,
+    "geometry_hash": "501540c7ef5fa6d92731f41aafa800049289bd02ba660cebc4527a4a216d2808"
+  },
+  "Winch shoulder protective hood": {
+    "triangles": 7,
+    "geometry_hash": "d73801db0e45410ab6b82ff5466d9620eca018143cb0c643b1db2dc640c2f2ce"
+  },
+  "R27 smoke bank 0 tube 0": {
+    "triangles": 28,
+    "geometry_hash": "61c9e290a55f878aa5ee8dec6164e629d3042774bff68eaaf738e07b1fea730c"
+  },
+  "R27 smoke bank 0 tube 1": {
+    "triangles": 28,
+    "geometry_hash": "0a413a1bc8f188b6fc33a06b250bc6d8d4a050fb645d7a8dbe2b14b1a53cbe38"
+  },
+  "R27 smoke bank 0 tube 2": {
+    "triangles": 28,
+    "geometry_hash": "8ac66a6eadd63e3303c1e6ffd334776bfa81facd39be22f71e4b4654bd2aa304"
+  },
+  "R27 smoke bank 0 tube 3": {
+    "triangles": 28,
+    "geometry_hash": "6fd8b222f78dc8a5e470c86ddbc35fc6760c6c39889541696ea43848fdfcbccd"
+  },
+  "R27 smoke folded support 0": {
+    "triangles": 8,
+    "geometry_hash": "d438bf28a441aa986ffdf1d1113aa03f51b253559b1c6add3370e77b8186b352"
+  },
+  "R27 smoke bank 1 tube 0": {
+    "triangles": 28,
+    "geometry_hash": "0ce9f0a6040f879313c56060c9df762f04b76fd6adf33e78d7a33628ce4affc9"
+  },
+  "R27 smoke bank 1 tube 1": {
+    "triangles": 28,
+    "geometry_hash": "cc3dedb798b3833da360e0c435e02a1555cf8c1691a7445e2680e1ba9e247618"
+  },
+  "R27 smoke bank 1 tube 2": {
+    "triangles": 28,
+    "geometry_hash": "ca085dbc7d625c72e24452f3a56fe8505e59249afed6c35b1c3ce60d4dcd2d70"
+  },
+  "R27 smoke bank 1 tube 3": {
+    "triangles": 28,
+    "geometry_hash": "80c4986b95fef4c253e1269793f6434ecfaa5544952ebd5a40d14749019fb258"
+  },
+  "R27 smoke folded support 1": {
+    "triangles": 10,
+    "geometry_hash": "1c4bad0c67d237b9f13c25462e602bf9d288fbe6969870798bbd295984860a49"
+  },
+  "R27 smoke bank 2 tube 0": {
+    "triangles": 28,
+    "geometry_hash": "22d83926b08ef72954abe3e5ff49f0f43722384e3f992e6020af97f4f21883d2"
+  },
+  "R27 smoke bank 2 tube 1": {
+    "triangles": 28,
+    "geometry_hash": "0f826b709fe0745c0ca74af37042db67cd7d5ef95124563cbe1b78c8ae19e6ea"
+  },
+  "R27 smoke bank 2 tube 2": {
+    "triangles": 28,
+    "geometry_hash": "f9c0ec29ab77f83cc7b505954a6a625317b0a76dc60855986d16318acc6d0a50"
+  },
+  "R27 smoke bank 2 tube 3": {
+    "triangles": 28,
+    "geometry_hash": "9a46fd1e5cc5209caf3edd2cd66a26c715f9321074228308ac46bec6f78d7568"
+  },
+  "R27 smoke folded support 2": {
+    "triangles": 10,
+    "geometry_hash": "03def32f43febe340145b75591603497fb10bf9437582c3ba581e8d38fd5ec52"
+  },
+  "R27 smoke bank 3 tube 0": {
+    "triangles": 28,
+    "geometry_hash": "477ca52132dbd0715e6f1340af88d15af6dfc8d5e97d834e0c98a16ac38c20f7"
+  },
+  "R27 smoke bank 3 tube 1": {
+    "triangles": 28,
+    "geometry_hash": "f75d5d5bb1c88d85239ef2ecfa1a206c45d21a63c087cc63acb6dd50164edca6"
+  },
+  "R27 smoke bank 3 tube 2": {
+    "triangles": 28,
+    "geometry_hash": "ad4baeac17c464289ff4a6a3fbd64a5c648544789aa49dd77972dcd695f74c71"
+  },
+  "R27 smoke bank 3 tube 3": {
+    "triangles": 28,
+    "geometry_hash": "b1477aaac0a83b364d4775fa8c4391648bdfdd162d4e6d2bfec92c9a7a30e1f3"
+  },
+  "R27 smoke folded support 3": {
+    "triangles": 16,
+    "geometry_hash": "dc84b70af0fd4043b23fed6e87131eb8c47f869cde176c0243dd047c4319e142"
+  },
+  "R27 rack -1 row 0 continuous perforated web": {
+    "triangles": 142,
+    "geometry_hash": "4f1cabe69ffc373ecc277f233c67b5be99b6aa2f32b68e92dc8013065664c767"
+  },
+  "R27 rack -1 row 1 continuous perforated web": {
+    "triangles": 202,
+    "geometry_hash": "d9d63d110e7b395591919b55d9fc42b9b3e34748560b976b44bbd4da4a896100"
+  },
+  "R27 rack -1 retaining rod": {
+    "triangles": 8,
+    "geometry_hash": "1f0f8d8183c5cad577cde2baa56d95d64b2a18cdfe1eb9437d8165ef3352f3dc"
+  },
+  "R27 rack 1 row 0 continuous perforated web": {
+    "triangles": 142,
+    "geometry_hash": "ad1adb59052528678ffc5c7ba23d7d3cc753426eb2be13db2cc12daa54785f78"
+  },
+  "R27 rack 1 row 1 continuous perforated web": {
+    "triangles": 202,
+    "geometry_hash": "7e09d371624486e4ea2ad2ffe0b078c35e99e286bbf667ca850ceb4d8480a532"
+  },
+  "R27 rack 1 retaining rod": {
+    "triangles": 8,
+    "geometry_hash": "3c5da06353c57fe794694a47c5e969af07750dc7e337fa6e48fca53e9ce00e16"
+  },
+  "R27 bent rack strap -1 -2.72": {
+    "triangles": 6,
+    "geometry_hash": "270feb520bf220f4b588650810b89dbd7bcbb02ccba3c1590b398745582812a8"
+  },
+  "R27 rack foot washer -1 -2.72": {
+    "triangles": 10,
+    "geometry_hash": "36d4350f40a5358ec3b1037b46524941e4217ba007b26ac46234afb370ac6513"
+  },
+  "R27 bent rack strap -1 -1.75": {
+    "triangles": 6,
+    "geometry_hash": "83ebfd9fd0a986cda6d7623bd186fe47cfc4757b1049f529f2e169ac0f3aa020"
+  },
+  "R27 rack foot washer -1 -1.75": {
+    "triangles": 10,
+    "geometry_hash": "5333971fabbc98eb10caf310b04f2c8eea8bf19df0ac34c28d8c784d8adabd86"
+  },
+  "R27 bent rack strap -1 -0.9": {
+    "triangles": 6,
+    "geometry_hash": "0b12d5a09c5968a32ab0121649b83097d302ec6f6104ad19eef1075f699ea7c8"
+  },
+  "R27 rack foot washer -1 -0.9": {
+    "triangles": 10,
+    "geometry_hash": "4da8fb9e3a10623cb034806c510f1ba2d26e8a1b8496d734b90f42558e510012"
+  },
+  "R27 bent rack strap 1 -2.72": {
+    "triangles": 6,
+    "geometry_hash": "13810541622f1deafe0d6208dc7919625fcd2be367455184810f4070cfcdbe1f"
+  },
+  "R27 rack foot washer 1 -2.72": {
+    "triangles": 10,
+    "geometry_hash": "747041d2b7209156576c4eaa62615151032ff6c79266ee929e1c8cc5aabe3341"
+  },
+  "R27 bent rack strap 1 -1.75": {
+    "triangles": 6,
+    "geometry_hash": "dfc02463b40c71e66c513c48c571ac2a296bab9d7e34c4c82d083aa3c56198e2"
+  },
+  "R27 rack foot washer 1 -1.75": {
+    "triangles": 10,
+    "geometry_hash": "f9dc1f72162e3efad496fcc4f21493d175b4452d9863b48519409ba07e6da6dc"
+  },
+  "R27 port pioneer tool carrier": {
+    "triangles": 55,
+    "geometry_hash": "50dd31d898bd022d322c99472a1ab2570ab0060bad6a164fe06a0d316914f81f"
+  },
+  "R27 tool carrier circular retainer": {
+    "triangles": 16,
+    "geometry_hash": "56cc0ab6197b3e80a16b028af7f3b29c32f175b9b225d04d42be9c33937bf2d4"
+  },
+  "R27 tool carrier retaining lead": {
+    "triangles": 12,
+    "geometry_hash": "8d624954710a38bbbe42570c24c189d6b9512f29154546edc10c82747941594b"
+  },
+  "R27 upper column annular flange": {
+    "triangles": 48,
+    "geometry_hash": "28ecd728d9a67cc6449ffc8ab5e708ff85e27986bc680d221eeea7c100962e52"
+  },
+  "R27 upper rear lamp carrier -1": {
+    "triangles": 6,
+    "geometry_hash": "d0b143a924a83582460f3c5c7381f8626699eddf62ac06898265de8e9d456c3b"
+  },
+  "R27 upper rear lamp carrier 1": {
+    "triangles": 6,
+    "geometry_hash": "3ba6f7693185af3f92a03f01b8a68f6d9e2e57030166f8ff9c3057acfab84f19"
+  },
+  "R27 documented wire cutter 0": {
+    "triangles": 8,
+    "geometry_hash": "6d97518b5a64d581f89e6ed26b65f41c81d55b7c08996d67f64b03a5009c5c4b"
+  },
+  "R27 documented wire cutter 1": {
+    "triangles": 8,
+    "geometry_hash": "bd456c3b70d62be29017716d701da20633e4455eb87024d77b8259be222ba8c8"
+  },
+  "R27 tool carrier seated tab": {
+    "triangles": 2,
+    "geometry_hash": "e74e16856277ad2b6423ecfc5ae7b7c5d4bc5ddadafa3c3ceecdd17f815e1f2b"
+  },
+  "R27 tool carrier seated tab.001": {
+    "triangles": 2,
+    "geometry_hash": "0e2b5bbed6be0986ee06bb81799ad543386fc2c6ebb5f30911a93882e7550f26"
+  },
+  "R28 tether seated end clip": {
+    "triangles": 2,
+    "geometry_hash": "ae0110b6aaa9f8d4dcf1e6aac07470508be75041bccd014808ded63e3bafe61a"
+  }
+}

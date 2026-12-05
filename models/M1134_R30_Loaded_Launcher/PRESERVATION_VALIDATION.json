@@ -1,0 +1,1542 @@
+{
+  "Antenna foot": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Antenna foot.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Antenna whip": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Antenna whip.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Axle beam": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Axle beam.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Axle beam.002": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Axle beam.003": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Cable guide broad flared mounting base": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Cable guide diagonal cast rib": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Cable guide diagonal cast rib.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Closed driver armored hatch": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Continuous angular welded hull": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Cupola curved rim gun flange": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Cupola hinge spring envelope": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Cupola visible inner shadow backing": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Deck lifting grab0": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Deck lifting grab0.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Deck lifting grab1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Deck lifting grab1.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Deck lifting grab2": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Deck lifting grab2.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Documented open hatch lid": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Driver angled vision housing": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Driver angled vision housing.002": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Driver hatch hinge block": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Driver hatch hinge block.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Driver hatch raised grab handle": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Driver viewer compact body": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Driver viewer protective hoop": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Driver viewer recessed face": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Driver vision glass": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Driver vision glass.002": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "ETS closed protective sensor door": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "ETS cradle cheek": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "ETS cradle cheek.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "ETS door hinge": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "ETS door hinge.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "ETS elevation bearing": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "ETS load spreading saddle": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "ETS pitched twin enclosure": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "ETS round rotating column": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Early ETS offset sight housing": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Engine deck vent": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Exhaust lower dark outlet": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Fixed cupola lower bearing seat": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Fixed vision housing 0": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Fixed vision housing 1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Fixed vision housing 2": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Fixed vision housing 3": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Fixed vision housing 4": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Fixed vision housing 5": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Fixed vision housing 6": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Fixed vision housing 7": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Flat hull belly": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Forged front towing shackle": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Forged front towing shackle.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Front shoulder grab0": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Front shoulder grab0.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Front shoulder grab1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Front shoulder grab1.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Front shoulder grab2": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Front shoulder grab2.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Gunner hatch grab handle": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Gunner hatch rear hinge": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Gunner hatch rear hinge.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Hatch fixed hinge ear": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Hatch fixed hinge ear.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Hatch hinge pin": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Hatch hinge pin.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Hatch inner operating handle": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Hatch visible inner retaining strap": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Interior vision cover 0": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Interior vision cover 1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Interior vision cover 2": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Interior vision cover 3": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Interior vision cover 4": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Interior vision cover 5": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Interior vision cover 7": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "L D profile amber optic": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "L D shaped indicator frame": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "L blackout lower apertures": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "L blackout recessed upper slit": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "L continuous formed lamp guard": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "L guard welded foot 0": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "L guard welded foot 1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "L indicator folded back carrier": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "L pressed yoke side": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "L pressed yoke side.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "L retained R19 reflector lens": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "L rounded blackout upper housing": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "L rounded headlamp bowl": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "L side marker mounting housing": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "L visible headlamp side pivot": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "L yoke joined foot": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Loader hatch handle": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Loader hinge cast support": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Loader hinge cast support.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Loader hinge exposed end": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Loader hinge exposed end.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "M240B barrel": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "M240B carrying handle": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "M240B contoured fixed stock": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "M240B exterior trigger guard": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "M240B flash suppressor": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "M240B front sight support": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "M240B lower gas assembly": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "M240B rounded heat shield": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "M240B separate top feed cover": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "M240B shaped lower receiver": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "M240B shaped pistol grip": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "M240B visible side handle": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Mirror bracket": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Mirror bracket.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Mirror bracket.002": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Mirror bracket.003": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Mirror housing": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Mirror housing.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Mount pivot recessed cap": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Mount pivot recessed cap.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Mount transverse pivot": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Pintle lock handle": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Port exhaust downturned armored deflector": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R D profile amber optic": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R D shaped indicator frame": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R blackout lower apertures": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R blackout recessed upper slit": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R continuous formed lamp guard": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R guard welded foot 0": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R guard welded foot 1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R indicator folded back carrier": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R pressed yoke side": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R pressed yoke side.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R retained R19 reflector lens": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R rounded blackout upper housing": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R rounded headlamp bowl": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R side marker mounting housing": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R visible headlamp side pivot": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R yoke joined foot": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R24 cast guide side bank -1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R24 cast guide side bank 1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R24 compact rounded guide insert": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R24 guide rear recess": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R25 continuous winch rope eye": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack deep folded channel return": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack deep folded channel return.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack deep folded channel return.002": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack deep folded channel return.003": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack deep folded channel return.004": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack deep folded channel return.005": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack deep folded channel return.006": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack deep folded channel return.007": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack folded end support": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack folded end support.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack folded end support.002": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack folded end support.003": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack lower attachment bracket": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack lower attachment bracket.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack lower attachment bracket.002": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack lower attachment bracket.003": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack lower attachment bracket.004": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rack lower attachment bracket.005": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Ramp hinge": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Ramp hinge.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Ramp horizontal locking rod": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Ramp pedestrian access": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Ramp principal latch shaft": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Ramp shaped latch operating lever": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear armored ramp": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear clear lens": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear clear lens.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear door hinge barrel": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear door hinge barrel.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear door hinge shaped leaf": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear door hinge shaped leaf.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear folded stowage tray -1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear folded stowage tray 1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear loader major spring barrel": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear mud flap": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear mud flap.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear ramp recessed gasket": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear ramp upper grab -1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear red lens": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear red lens.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear tail lamp housing": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear tail lamp housing.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear towing eye -1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear towing eye 1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rear tube collar": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": false,
+    "equivalent": "TOW loaded round exterior assemblies"
+  },
+  "Rear tube collar.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": false,
+    "equivalent": "TOW loaded round exterior assemblies"
+  },
+  "Receiver supported cradle": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Receiver supported cradle.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Recessed external vision prism 0": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Recessed external vision prism 1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Recessed external vision prism 2": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Recessed external vision prism 3": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Recessed external vision prism 4": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Recessed external vision prism 5": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Recessed external vision prism 6": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Recessed external vision prism 7": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Recessed fixed hatch hinge seat": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Restored gunner roof hatch": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Restored rear loader hexagonal hatch": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rotating substantial cupola upper rim": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rounded lower mount cheek": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Rounded lower mount cheek.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Shackle transverse pin": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Shackle transverse pin.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Short stepped pintle": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Sight protective top lip": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "TOW dark inner sleeve": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": false,
+    "equivalent": "TOW loaded round exterior assemblies"
+  },
+  "TOW dark inner sleeve.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": false,
+    "equivalent": "TOW loaded round exterior assemblies"
+  },
+  "TOW tube mouth": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": false,
+    "equivalent": "TOW loaded round exterior assemblies"
+  },
+  "TOW tube mouth.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": false,
+    "equivalent": "TOW loaded round exterior assemblies"
+  },
+  "Towing lug cast attachment web": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Towing lug cast attachment web.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Upper glacis access plate": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Upper shoulder armor": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Upper shoulder armor.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Upper shoulder armor.002": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Upper shoulder armor.003": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Upper shoulder armor.004": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Upper shoulder armor.005": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Upper shoulder armor.006": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Upper shoulder armor.007": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Visible suspension strut": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Visible suspension strut.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Visible suspension strut.002": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Visible suspension strut.003": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Visible suspension strut.004": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Visible suspension strut.005": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Visible suspension strut.006": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Visible suspension strut.007": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel clearance side plate": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel clearance side plate.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel opening folded lip": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel opening folded lip.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel opening folded lip.002": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel opening folded lip.003": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel opening folded lip.004": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel opening folded lip.005": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel opening folded lip.006": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel opening folded lip.007": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel_L1_Rim": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel_L1_Tire": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel_L2_Rim": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel_L2_Tire": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel_L3_Rim": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel_L3_Tire": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel_L4_Rim": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel_L4_Tire": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel_R1_Rim": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel_R1_Tire": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel_R2_Rim": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel_R2_Tire": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel_R3_Rim": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel_R3_Tire": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel_R4_Rim": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Wheel_R4_Tire": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Winch drum exterior silhouette": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "Winch shoulder protective hood": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke bank 0 tube 0": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke bank 0 tube 1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke bank 0 tube 2": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke bank 0 tube 3": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke folded support 0": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke bank 1 tube 0": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke bank 1 tube 1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke bank 1 tube 2": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke bank 1 tube 3": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke folded support 1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke bank 2 tube 0": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke bank 2 tube 1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke bank 2 tube 2": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke bank 2 tube 3": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke folded support 2": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke bank 3 tube 0": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke bank 3 tube 1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke bank 3 tube 2": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke bank 3 tube 3": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 smoke folded support 3": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 rack -1 row 0 continuous perforated web": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 rack -1 row 1 continuous perforated web": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 rack -1 retaining rod": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 rack 1 row 0 continuous perforated web": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 rack 1 row 1 continuous perforated web": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 rack 1 retaining rod": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 bent rack strap -1 -2.72": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 rack foot washer -1 -2.72": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 bent rack strap -1 -1.75": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 rack foot washer -1 -1.75": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 bent rack strap -1 -0.9": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 rack foot washer -1 -0.9": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 bent rack strap 1 -2.72": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 rack foot washer 1 -2.72": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 bent rack strap 1 -1.75": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 rack foot washer 1 -1.75": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 port pioneer tool carrier": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 tool carrier circular retainer": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 tool carrier retaining lead": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 upper column annular flange": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 upper rear lamp carrier -1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 upper rear lamp carrier 1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 documented wire cutter 0": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 documented wire cutter 1": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 tool carrier seated tab": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R27 tool carrier seated tab.001": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  },
+  "R28 tether seated end clip": {
+    "geometry_and_transform_unchanged": true,
+    "runtime": true,
+    "equivalent": null
+  }
+}

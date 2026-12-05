@@ -1,0 +1,8 @@
+EXPORTED, GAME IMPORT UNVERIFIED
+Use CS2_Import/M1134_R30_LOD0.fbx with LOD1/LOD2 and their adjacent atlas maps.
+Set opaque paint/container materials. Normal and data maps:Non-Color. BaseColor:sRGB.
+Prepared opaque MaskMap profile:R metallic,G coat,B0,A smoothness. Vehicle-specific native shader verification is still required; do not assume a filename certifies compatibility.
+ControlMask0,Emissiveblack. No daytime emission or transparency. AO separate.
+In the actual editor:verify scale/orientation and origins, bind the native vehicle shader, confirm its channel semantics, set thin-sheet sidedness, configure LOD distances, and test light/launch/reload state changes and performance.
+The static model includes loaded sealed container ends. It contains no functional ammunition, deployment, firing or resupply implementation.
+The original empty launcher remains in R29. Its six intact former tube/rim objects also remain in the editable reference collection, excluded from this loaded export.

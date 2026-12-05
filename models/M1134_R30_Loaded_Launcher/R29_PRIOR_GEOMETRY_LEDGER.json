@@ -1,0 +1,342 @@
+[
+  {
+    "stage": "P0 restoration",
+    "changes": [
+      {
+        "name": "Driver vision glass",
+        "restored_triangles": 2,
+        "representation": "restored runtime surface; explicit two-sided sheet where needed",
+        "evidence": "independent matched views and source-stage recovery"
+      },
+      {
+        "name": "Driver vision glass.002",
+        "restored_triangles": 2,
+        "representation": "restored runtime surface; explicit two-sided sheet where needed",
+        "evidence": "independent matched views and source-stage recovery"
+      },
+      {
+        "name": "ETS elevation bearing",
+        "restored_triangles": 1,
+        "representation": "restored runtime surface; explicit two-sided sheet where needed",
+        "evidence": "independent matched views and source-stage recovery"
+      },
+      {
+        "name": "Exhaust lower dark outlet",
+        "restored_triangles": 2,
+        "representation": "restored runtime surface; explicit two-sided sheet where needed",
+        "evidence": "independent matched views and source-stage recovery"
+      },
+      {
+        "name": "Fixed vision housing 4",
+        "restored_triangles": 16,
+        "representation": "restored runtime surface; explicit two-sided sheet where needed",
+        "evidence": "independent matched views and source-stage recovery"
+      },
+      {
+        "name": "Fixed vision housing 5",
+        "restored_triangles": 16,
+        "representation": "restored runtime surface; explicit two-sided sheet where needed",
+        "evidence": "independent matched views and source-stage recovery"
+      },
+      {
+        "name": "Interior vision cover 1",
+        "restored_triangles": 2,
+        "representation": "restored runtime surface; explicit two-sided sheet where needed",
+        "evidence": "independent matched views and source-stage recovery"
+      },
+      {
+        "name": "Interior vision cover 5",
+        "restored_triangles": 2,
+        "representation": "restored runtime surface; explicit two-sided sheet where needed",
+        "evidence": "independent matched views and source-stage recovery"
+      },
+      {
+        "name": "Recessed external vision prism 1",
+        "restored_triangles": 2,
+        "representation": "restored runtime surface; explicit two-sided sheet where needed",
+        "evidence": "independent matched views and source-stage recovery"
+      },
+      {
+        "name": "Recessed external vision prism 4",
+        "restored_triangles": 2,
+        "representation": "restored runtime surface; explicit two-sided sheet where needed",
+        "evidence": "independent matched views and source-stage recovery"
+      },
+      {
+        "name": "Visible suspension strut",
+        "restored_triangles": 2,
+        "representation": "restored runtime surface; explicit two-sided sheet where needed",
+        "evidence": "independent matched views and source-stage recovery"
+      },
+      {
+        "name": "Visible suspension strut.001",
+        "restored_triangles": 2,
+        "representation": "restored runtime surface; explicit two-sided sheet where needed",
+        "evidence": "independent matched views and source-stage recovery"
+      },
+      {
+        "name": "Visible suspension strut.003",
+        "restored_triangles": 2,
+        "representation": "restored runtime surface; explicit two-sided sheet where needed",
+        "evidence": "independent matched views and source-stage recovery"
+      },
+      {
+        "name": "Winch drum exterior silhouette",
+        "restored_triangles": 22,
+        "representation": "restored runtime surface; explicit two-sided sheet where needed",
+        "evidence": "independent matched views and source-stage recovery"
+      },
+      {
+        "name": "R27 upper column annular flange",
+        "restored_triangles": 24,
+        "representation": "restored runtime surface; explicit two-sided sheet where needed",
+        "evidence": "independent matched views and source-stage recovery"
+      }
+    ],
+    "casing": "reconstructed vertical tapered drum from PP033/AFV reference",
+    "flange": "old hidden ring replaced by seated external annular junction",
+    "triangles": 7134
+  },
+  {
+    "stage": "Exact-shape budget recovery",
+    "changes": [
+      {
+        "name": "R27 rack -1 row 0 continuous perforated web",
+        "before": 168,
+        "after": 142,
+        "reason": "remove redundant collinear outer-cell boundaries, same8-sector hole coordinates and counts",
+        "surface_area_before": 0.20365609508007765,
+        "surface_area_after": 0.20365609333384782
+      },
+      {
+        "name": "R27 rack -1 row 1 continuous perforated web",
+        "before": 240,
+        "after": 202,
+        "reason": "remove redundant collinear outer-cell boundaries, same8-sector hole coordinates and counts",
+        "surface_area_before": 0.25121302966726944,
+        "surface_area_after": 0.25121302623301744
+      },
+      {
+        "name": "R27 rack 1 row 0 continuous perforated web",
+        "before": 168,
+        "after": 142,
+        "reason": "remove redundant collinear outer-cell boundaries, same8-sector hole coordinates and counts",
+        "surface_area_before": 0.20365609508007765,
+        "surface_area_after": 0.2036560936830938
+      },
+      {
+        "name": "R27 rack 1 row 1 continuous perforated web",
+        "before": 240,
+        "after": 202,
+        "reason": "remove redundant collinear outer-cell boundaries, same8-sector hole coordinates and counts",
+        "surface_area_before": 0.25121302978368476,
+        "surface_area_after": 0.2512130263785366
+      },
+      {
+        "name": "R27 rack foot washer -1 -2.72",
+        "before": 14,
+        "after": 10,
+        "reason": "small circular foot16 to12 contour vertices; no component deletion",
+        "maximum_radial_change_m": 0.0008618483386214029
+      },
+      {
+        "name": "R27 rack foot washer -1 -1.75",
+        "before": 14,
+        "after": 10,
+        "reason": "small circular foot16 to12 contour vertices; no component deletion",
+        "maximum_radial_change_m": 0.0008618483386214029
+      },
+      {
+        "name": "R27 rack foot washer -1 -0.9",
+        "before": 14,
+        "after": 10,
+        "reason": "small circular foot16 to12 contour vertices; no component deletion",
+        "maximum_radial_change_m": 0.0008618483386214029
+      },
+      {
+        "name": "R27 rack foot washer 1 -2.72",
+        "before": 14,
+        "after": 10,
+        "reason": "small circular foot16 to12 contour vertices; no component deletion",
+        "maximum_radial_change_m": 0.0008618483386214029
+      },
+      {
+        "name": "R27 rack foot washer 1 -1.75",
+        "before": 14,
+        "after": 10,
+        "reason": "small circular foot16 to12 contour vertices; no component deletion",
+        "maximum_radial_change_m": 0.0008618483386214029
+      },
+      {
+        "name": "Winch drum exterior silhouette",
+        "before": 34,
+        "after": 46,
+        "reason": "rounder restored casing profile16 sectors"
+      }
+    ],
+    "triangles": 6998,
+    "whole_components_deleted": [],
+    "outward_ray_culling": "disabled; diagnostics only"
+  },
+  {
+    "stage": "P1 propagation and P2 source refinement",
+    "changes": [
+      {
+        "name": "Wheel_L2_Tire",
+        "before": 156,
+        "after": 124,
+        "reason": "propagate approved handed wheel profile; same origin/diameter/track",
+        "origin": [
+          -1.2000000476837158,
+          0.6549999713897705,
+          0.550000011920929
+        ]
+      },
+      {
+        "name": "Wheel_L3_Tire",
+        "before": 156,
+        "after": 124,
+        "reason": "propagate approved handed wheel profile; same origin/diameter/track",
+        "origin": [
+          -1.2000000476837158,
+          -0.8700000047683716,
+          0.550000011920929
+        ]
+      },
+      {
+        "name": "Wheel_L4_Tire",
+        "before": 156,
+        "after": 124,
+        "reason": "propagate approved handed wheel profile; same origin/diameter/track",
+        "origin": [
+          -1.2000000476837158,
+          -2.265000104904175,
+          0.550000011920929
+        ]
+      },
+      {
+        "name": "Wheel_L2_Rim",
+        "before": 118,
+        "after": 150,
+        "reason": "propagate approved handed wheel profile; same origin/diameter/track",
+        "origin": [
+          -1.2000000476837158,
+          0.6549999713897705,
+          0.550000011920929
+        ]
+      },
+      {
+        "name": "Wheel_L3_Rim",
+        "before": 118,
+        "after": 150,
+        "reason": "propagate approved handed wheel profile; same origin/diameter/track",
+        "origin": [
+          -1.2000000476837158,
+          -0.8700000047683716,
+          0.550000011920929
+        ]
+      },
+      {
+        "name": "Wheel_L4_Rim",
+        "before": 118,
+        "after": 150,
+        "reason": "propagate approved handed wheel profile; same origin/diameter/track",
+        "origin": [
+          -1.2000000476837158,
+          -2.265000104904175,
+          0.550000011920929
+        ]
+      },
+      {
+        "name": "Wheel_R2_Tire",
+        "before": 156,
+        "after": 124,
+        "reason": "propagate approved handed wheel profile; same origin/diameter/track",
+        "origin": [
+          1.2000000476837158,
+          0.6549999713897705,
+          0.550000011920929
+        ]
+      },
+      {
+        "name": "Wheel_R3_Tire",
+        "before": 156,
+        "after": 124,
+        "reason": "propagate approved handed wheel profile; same origin/diameter/track",
+        "origin": [
+          1.2000000476837158,
+          -0.8700000047683716,
+          0.550000011920929
+        ]
+      },
+      {
+        "name": "Wheel_R4_Tire",
+        "before": 156,
+        "after": 124,
+        "reason": "propagate approved handed wheel profile; same origin/diameter/track",
+        "origin": [
+          1.2000000476837158,
+          -2.265000104904175,
+          0.550000011920929
+        ]
+      },
+      {
+        "name": "Wheel_R2_Rim",
+        "before": 118,
+        "after": 150,
+        "reason": "propagate approved handed wheel profile; same origin/diameter/track",
+        "origin": [
+          1.2000000476837158,
+          0.6549999713897705,
+          0.550000011920929
+        ]
+      },
+      {
+        "name": "Wheel_R3_Rim",
+        "before": 118,
+        "after": 150,
+        "reason": "propagate approved handed wheel profile; same origin/diameter/track",
+        "origin": [
+          1.2000000476837158,
+          -0.8700000047683716,
+          0.550000011920929
+        ]
+      },
+      {
+        "name": "Wheel_R4_Rim",
+        "before": 118,
+        "after": 150,
+        "reason": "propagate approved handed wheel profile; same origin/diameter/track",
+        "origin": [
+          1.2000000476837158,
+          -2.265000104904175,
+          0.550000011920929
+        ]
+      },
+      {
+        "name": "R27 upper column annular flange",
+        "reason": "inner annulus seated into shaft; no floating seam",
+        "triangles": 48
+      },
+      {
+        "name": "R27 rack -1 retaining rod",
+        "rod_center_z_before": 1.9500000476837158,
+        "rod_center_z_after": 1.95,
+        "reference": "PP041/042, placement photograph-estimated"
+      },
+      {
+        "name": "R27 rack 1 retaining rod",
+        "rod_center_z_before": 1.9500000476837158,
+        "rod_center_z_after": 1.95,
+        "reference": "PP041/042, placement photograph-estimated"
+      }
+    ],
+    "guard_recesses": 35,
+    "triangles": 6998,
+    "whole_components_deleted": []
+  },
+  {
+    "stage": "Final FBX cleanup",
+    "changes": []
+  }
+]

@@ -1,0 +1,18 @@
+﻿  cut   L0 gun_0                            605 ->   225 (share 225)
+  cut   L0 hull_0                          1947 ->   723 (share 723)
+  cut   L0 LoadedRound_0_hull_0              21 ->    12 (share 12)
+  cut   L0 LoadedRound_1_hull_0              21 ->    12 (share 12)
+  cut   L0 hull_1                          2132 ->   792 (share 792)
+  cut   L0 hull_4                          2192 ->   814 (share 814)
+  cut   L0 turret_0                          80 ->    30 (share 30)
+  cut   L1 gun_2                            531 ->   147 (share 115)  STOPPED EARLY: no further valid collapse
+  cut   L1 LoadedRound_0_gun_2               12 ->     8 (share 8)
+  cut   L1 LoadedRound_1_gun_2               12 ->     8 (share 8)
+  cut   L1 hull_2                          3559 ->   827 (share 770)  STOPPED EARLY: no further valid collapse
+  cut   L1 turret_2                          48 ->    26 (share 10)  STOPPED EARLY: no further valid collapse
+  cut   L2 gun_3                             18 ->    16 (share 4)  STOPPED EARLY: no further valid collapse
+  cut   L2 LoadedRound_0_gun_3                8 ->     4 (share 4)
+  cut   L2 LoadedRound_1_gun_3                8 ->     4 (share 4)
+  cut   L2 hull_3                          1037 ->   248 (share 248)
+  cut   L2 turret_3                          18 ->    18 (share 4)  STOPPED EARLY: no further valid collapse
+RESULT M1134ATGM: LOD0 6998->2608 | LOD1 4162->1016 | LOD2 1089->290

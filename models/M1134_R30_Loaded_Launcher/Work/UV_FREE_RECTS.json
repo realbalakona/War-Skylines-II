@@ -1,0 +1,33 @@
+{
+  "M1134_R29_Fittings": {
+    "free_rect_1024_top_left": [
+      60,
+      680,
+      48,
+      96
+    ],
+    "occupied_fraction": 0.5591068267822266
+  },
+  "M1134_R29_Body": {
+    "free_rect_1024_top_left": [
+      215,
+      476,
+      48,
+      96
+    ],
+    "occupied_fraction": 0.7053756713867188
+  },
+  "LOD1": {
+    "free_rect_1024_top_left": [
+      239,
+      399,
+      64,
+      128
+    ],
+    "occupied_fraction": 0.5489597320556641
+  },
+  "LOD2": {
+    "free_rect_1024_top_left": null,
+    "occupied_fraction": 0.7157430648803711
+  }
+}

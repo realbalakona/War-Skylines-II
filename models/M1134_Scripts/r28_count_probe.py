@@ -1,0 +1,4 @@
+import bpy,json
+from pathlib import Path
+O=Path('Asset_Work/M1134/M1134_R28_Visual_Correction');bpy.ops.wm.open_mainfile(filepath=str(O/'M1134_R28_EDITABLE.blend'));a={o.name:len(o.data.polygons)for o in bpy.context.scene.objects if o.type=='MESH'and o.get('R28_EXPORT')and o.get('LOD')==2 and not o.get('high_detail_source')and len(o.data.polygons)}
+bpy.ops.wm.read_factory_settings(use_empty=True);bpy.ops.import_scene.fbx(filepath=str(O/'CS2_Import/M1134_R28_LOD2.fbx'),use_image_search=False);b={o.name:len(o.data.polygons)for o in bpy.context.scene.objects if o.type=='MESH'};print('SOURCE',sum(a.values()),'IMPORT',sum(b.values()));print('DIFF',[(k,a.get(k),b.get(k))for k in a.keys()|b.keys()if a.get(k)!=b.get(k)]);print('IMPORTMATS',list({m.name for o in bpy.context.scene.objects if o.type=='MESH'for m in o.data.materials if m}))

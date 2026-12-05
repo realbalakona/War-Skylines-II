@@ -1,0 +1,42 @@
+{
+  "allMatched": true,
+  "counts": {
+    "Previous 3K": 78,
+    "R4.2": 51,
+    "Installed": 6
+  },
+  "authoringMapSizes": {
+    "Models/M1A2Abrams/M1A2Abrams_BaseColor.png": [
+      4096,
+      4096
+    ],
+    "Models/M1A2Abrams/M1A2Abrams_ControlMask.png": [
+      4096,
+      4096
+    ],
+    "Models/M1A2Abrams/M1A2Abrams_Emissive.png": [
+      4096,
+      4096
+    ],
+    "Models/M1A2Abrams/M1A2Abrams_MaskMap.png": [
+      4096,
+      4096
+    ],
+    "Models/M1A2Abrams/M1A2Abrams_Normal.png": [
+      4096,
+      4096
+    ],
+    "Models/M1A2Abrams/PBR/M1A2Abrams_AO.png": [
+      4096,
+      4096
+    ],
+    "Models/M1A2Abrams/PBR/M1A2Abrams_Metallic.png": [
+      4096,
+      4096
+    ],
+    "Models/M1A2Abrams/PBR/M1A2Abrams_Roughness.png": [
+      4096,
+      4096
+    ]
+  }
+}

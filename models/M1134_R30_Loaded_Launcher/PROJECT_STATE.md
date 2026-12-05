@@ -1,0 +1,3 @@
+# R30 saved state
+
+Final source: M1134_R30_EDITABLE.blend. Loaded/sealed TOW-round exterior variant based on final R29. R29 untouched. Final fresh-FBX counts:6998/4162/1089, materials3/1/1. No other original runtime mesh geometry changed; six old empty bore/rim meshes remain nonempty but explicitly excluded, replaced by144triangles of loaded exterior ends. No paid generation, game launch or install. Exact configuration-specific scale and CS2 import remain unverified. Read VALIDATION_REPORT.md and the replacement/preservation ledgers for the visible-only round representation and photographic estimates.

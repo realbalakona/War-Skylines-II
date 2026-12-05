@@ -1,0 +1,542 @@
+[
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Abrams_3K_Delivery.zip",
+    "Hash": "387D4F52EB9912B268B711F3DBFCA2FB4DC7B6A9B57B107E14B919A70618BE1F"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\atlas.py",
+    "Hash": "D2BA50772B52CACE59D06B50BF3618B0DDCFDDB311A7684CBC5357D1BF5561C2"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\budget.csv",
+    "Hash": "9043463F6E9841DEB6B00A50B78AC9D6965B7E429C990DC5BB2D8F7CF71DD85C"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\comparisons.py",
+    "Hash": "6FAD1120F9BD2CD08B8F6C79F238440A5B5B9A2DA1365828671066819429FBAD"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\DELIVERY_CHECKS.json",
+    "Hash": "2D89E8933A7C7E4B35B8421DE777FE9AB7A66956845A2F787F35AA9E16A1391C"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\export_APS.log",
+    "Hash": "8971FBC76A4080C8A4580D099E5E018B2B57675F4C1289A2DDA905FD732B8CC8"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\export_models.py",
+    "Hash": "9FEFBFC3E8DB92D9835B77D91F2114732EDEC1C4E4A9C1EA017F1D8E7C67FEC4"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\export_NoAPS.log",
+    "Hash": "2A5782A78374D3FEC3C4B7CA5D7A1F6ECAD9EA61974EDDE85470AA8C93CB807F"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\FBX_REIMPORT.json",
+    "Hash": "7B9E600E22AA6EC2CE8AB35314AA535D4DA2DD454228A2978C85915268AFE79A"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\M1A2Abrams_APS_Import.zip",
+    "Hash": "3F73DF5BDA6C54DDAD29FDD2EE4926380AD21FCFFCE0890B96BFEE9F1727CA2D"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\M1A2Abrams_APS_Runtime.zip",
+    "Hash": "94331AA44D32BEA683FC4F1C8CBF054ED0B1359BD801E0EBE543B0EC9BF5EFD7"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\M1A2Abrams_NoAPS_Import.zip",
+    "Hash": "90A34AB6F758D06D758DC23B9ACC31E1222B954175CE5B1EF26AA9B967D3DFAB"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\M1A2Abrams_NoAPS_Runtime.zip",
+    "Hash": "0130E5A3E6DBC020FDDD2F7ABF8CAF5CA317F599172BC2F48E18561A39913541"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\optimize.py",
+    "Hash": "51EF8E6381762E52A2EE0B29507A324ED9CF64B4476B2B7BC6A8F0CE2CA29C6D"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\package_assets.py",
+    "Hash": "20330CB310B74E9B07FADEBFEACD9C956C33F9B1B4B30B1A3E4C812C723DA3E1"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\RUNTIME_CHECKS.json",
+    "Hash": "F91A9F0F84BF31467C71F423070B6AE91C643829B80271ABCB22A96041D24FD3"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\runtime_converter.py",
+    "Hash": "082C0AD68646FAD33847C44FD3E1FD26A2DDC809AF3CBFCE491C5B0EE77BB638"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\SCENE_VERIFICATION.json",
+    "Hash": "E867782B46FA0474FCA27287F738BE7BE4A57E57CF38DC1771E2149494807BBE"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\validate_runtime.py",
+    "Hash": "ECFC79EFAEE9751EC71007897C43C9F2572DA60820818FC4C8CDA14910AC483A"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\VALIDATION_REPORT.md",
+    "Hash": "B4CF4076474791E50468255A912A9009A0AC369FB8F85F1DC94A451BC3C14221"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\verify_delivery.py",
+    "Hash": "AC706D79D61D72EE10AB472EE71A6331E4829B81EAA9B8C988956BD21AE1CA6B"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\verify_fbx.py",
+    "Hash": "84541F152A18CB42B145F30E4AA7395D5D96E079B5EFDECE811626D2FD51F438"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\verify_scene.py",
+    "Hash": "C444E59F02E5E0004322595C2F2917123A21AE777F390851B5CE83C546A555EF"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\wheel_uv.json",
+    "Hash": "1E55CBB7BD1DBBC71BA8BE9D543BE55B425F3E3A2E430A53F77D4A91DF7CA184"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\APS_distance.png",
+    "Hash": "BA908F25038873953A0C365729D521AC8F48AA3C735DFB9F5FD4FD02F874B546"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\APS_front-quarter.jpg",
+    "Hash": "21221ACD95CE2F1389C4FD295F920E3956A3016CCDC106E3ECFBC251435A458F"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\APS_front.jpg",
+    "Hash": "F0317028B10B6D38A50FBBB84CA188018DA56500307E2E748E5629C66EE62FAF"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\APS_left.jpg",
+    "Hash": "F0F55F0A0D1C5BC827C7887496D0371651B0E1285EB8A4E3635C7116D361077D"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\APS_LODs.jpg",
+    "Hash": "6B712E07749C25E4FEA286DDEA5B097E1FE9897270EBC7AA72AD6596EC15C589"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\APS_optics.jpg",
+    "Hash": "1B7C2C4BEFB9670BDA1E35FD90029BC36C43CB8C0EB315813BC638A229F1ABD3"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\APS_rear-quarter.jpg",
+    "Hash": "C958F5819B0DC5BE9D28E1EAACDFF7A6626F3CBE60051786AFBDCC08D48ECCA5"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\APS_rear.jpg",
+    "Hash": "675DA50978A36C4B8049F36C8656B9B3679802722AAC48DCDF861F0484F91DBE"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\APS_right.jpg",
+    "Hash": "CD44B3EA17F331D81A7399FC0EA9C417BBA1D6831B65BA003ED0FF21A51737B4"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\APS_sprocket.jpg",
+    "Hash": "8A4AECEDA906275CEFDC06BC4DE92A38EC5440D51A4C98B8940B57EDB59935F2"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\APS_top.jpg",
+    "Hash": "1B991F2B71434FE6B5F9F108F33E2233C2C6E254505AC82F8EA55F9461C26D89"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\APS_turret.jpg",
+    "Hash": "50A78401834C9C66246F52229291BBBC57674F25968BB2FFC7283D31C17698A4"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\APS_wheel-track.jpg",
+    "Hash": "8918A50C4E47A99B6D68AAB537063D5584D462169040DC276059F840D3AF62A9"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\NoAPS_distance.png",
+    "Hash": "C00E967141B53A0DA613C2D9A53B4B3F1ABFBD16E59395D0B9CF2B4E1DCA78D6"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\NoAPS_front-quarter.jpg",
+    "Hash": "CB60883D8009416894EC94428244AF20E78066077BC9F5DA13D7134D09D11769"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\NoAPS_front.jpg",
+    "Hash": "5DFF8ABB776F59C1A4DC6E7EA774D60348B471B88B91C3BE1EB542D5CD61981A"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\NoAPS_left.jpg",
+    "Hash": "838702BA714036C06CD51ACAAE3FE073DD336F805556DDD5ECEB96FB1F3B7A3A"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\NoAPS_LODs.jpg",
+    "Hash": "078A727CA70C239EE0E72EB3262F125711E4F373E905558B16D240B071068544"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\NoAPS_optics.jpg",
+    "Hash": "1B7C2C4BEFB9670BDA1E35FD90029BC36C43CB8C0EB315813BC638A229F1ABD3"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\NoAPS_rear-quarter.jpg",
+    "Hash": "9DBB0D761E510BCE306EB6134ED04D496006E0222447AFBF4A93F115D07A7598"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\NoAPS_rear.jpg",
+    "Hash": "DE13981FD9728485B413E0FBD3152115D7FB35AC7C6B2C2E6DE015ED4E2C31B7"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\NoAPS_right.jpg",
+    "Hash": "0111C96DF771A8FF7ED418CFD7F4362B11A50A4F7C2028683970DDE84E087851"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\NoAPS_sprocket.jpg",
+    "Hash": "8A4AECEDA906275CEFDC06BC4DE92A38EC5440D51A4C98B8940B57EDB59935F2"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\NoAPS_top.jpg",
+    "Hash": "A8B65B438E9D4892962050D02A7D153BDAFAD50FC3E5F1573C6139C5D4957733"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\NoAPS_turret.jpg",
+    "Hash": "D274128ED199E90A6C08893D0BFD435538173699E05C7BF8C32144277A6A449B"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\NoAPS_wheel-track.jpg",
+    "Hash": "8918A50C4E47A99B6D68AAB537063D5584D462169040DC276059F840D3AF62A9"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Comparisons\\Trophy_overview.jpg",
+    "Hash": "530C033AA216C6412368C3A753788120845A2E8C5BAAABD4DE3E038CF678256E"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\FBX\\APS\\M1A2Abrams_APS_LOD0.fbx",
+    "Hash": "3ECBF92C2A09EB2EDA65CEAA2F071F64909DE2EE2B1491376793B68C6EC7C0E7"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\FBX\\APS\\M1A2Abrams_APS_LOD1.fbx",
+    "Hash": "AC9F10C18E6EE23F52B60CA34624905DA4010DC184EC2E54793846572AC5F817"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\FBX\\APS\\M1A2Abrams_APS_LOD2.fbx",
+    "Hash": "49AA5CF858379EDCC196CACAC6FBA055EE1B885B95F2F74270DEBD27B918F9A4"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD0.fbx",
+    "Hash": "6513199035E5710E0619A63A6F2C900B2E73053751C206625DFA613467CFD90F"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD1.fbx",
+    "Hash": "A863145935868EC3D3943029D1EE41E2C8A9EED9E6A94476705A71DC0E97618D"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD2.fbx",
+    "Hash": "8A50F95070DF9C5BC5089396441AB1962E1A7ED92A475C3A8395DAC400388C51"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Models\\M1A2Abrams\\M1A2Abrams_BaseColor.png",
+    "Hash": "02A8505EB7E4BFC05C61EDCAF50C325E0ECA354B67E877BDE7568D45A57E7F79"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Models\\M1A2Abrams\\M1A2Abrams_ControlMask.png",
+    "Hash": "086283E7260BA82E2629D41294DFAE49F2A5E50926CE588E66EB8D3E736E78C4"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Models\\M1A2Abrams\\M1A2Abrams_Emissive.png",
+    "Hash": "DC1C34EBBB733F7D4001835ECC37B162C34FE30FDD7BF8212808C5AE185D6F7C"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Models\\M1A2Abrams\\M1A2Abrams_MaskMap.png",
+    "Hash": "43F1847EDEE8111AC0D7E785BD8E55086E8B98E6C5F360D8E4163B619E9256F2"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Models\\M1A2Abrams\\M1A2Abrams_Normal.png",
+    "Hash": "1CDC62AE5106B59E3C3E87FEC4092396A2873657A2853B42F72A79F201C98CE0"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Models\\M1A2Abrams\\M1A2Abrams.blend",
+    "Hash": "80F21A5FC3D83E77372303C194A8A269EF8F33D8D8FFDB8E6CA6DAF3DA75040C"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Models\\M1A2Abrams\\PBR\\M1A2Abrams_AO.png",
+    "Hash": "C75FC367E19FD0FDF0CC331C5E3642C1B824C450E7922DB9208C42921FE47C65"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Models\\M1A2Abrams\\PBR\\M1A2Abrams_Metallic.png",
+    "Hash": "F794AB64A2FB46AD26BD0655EEBD08466BAD5AAA148EED34450EEF7B9472D7D1"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Models\\M1A2Abrams\\PBR\\M1A2Abrams_Roughness.png",
+    "Hash": "B6135A7418D76CFD7DCF193F445F1E1FA7B214706041FCE9DC8F1FDB3385B780"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Runtime\\APS\\M1A2Abrams\\BaseColor.png",
+    "Hash": "4316646151A40B8C6EDCAB90BC8FAB2D580FDD584D54A3BE3C3A20577D217330"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Runtime\\APS\\M1A2Abrams\\EXPORT_VALIDATION.json",
+    "Hash": "3BFBEF5A56C51584D2AB345E90BBEEF933A434931DE978E4787B2E77E944A4F6"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Runtime\\APS\\M1A2Abrams\\MaskMap.png",
+    "Hash": "803DFA535C2240B80215DF68D4B00447F685817B46C22F0D7CFDB95541DF579E"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Runtime\\APS\\M1A2Abrams\\meshes.bin",
+    "Hash": "581A2191331E38F72F454F639A8519C6AEA297E11769F9FA0821D5D926EF5AB4"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Runtime\\APS\\M1A2Abrams\\model.json",
+    "Hash": "DBD3F7D3F2939D7FF4BE5FAE84EA57B9648D104EA03B6D671C13E7A7AC10A600"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Runtime\\APS\\M1A2Abrams\\Normal.png",
+    "Hash": "9627D65D26CE9B840E6EA5BE64553132C279D46F05A2EBBE6E5F0B2D183BC748"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Runtime\\NoAPS\\M1A2Abrams\\BaseColor.png",
+    "Hash": "4316646151A40B8C6EDCAB90BC8FAB2D580FDD584D54A3BE3C3A20577D217330"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Runtime\\NoAPS\\M1A2Abrams\\EXPORT_VALIDATION.json",
+    "Hash": "020D533457CAEA126179D4F323CC23B2E6B82601B80DFAC8CC846C11A41CAAFF"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Runtime\\NoAPS\\M1A2Abrams\\MaskMap.png",
+    "Hash": "803DFA535C2240B80215DF68D4B00447F685817B46C22F0D7CFDB95541DF579E"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Runtime\\NoAPS\\M1A2Abrams\\meshes.bin",
+    "Hash": "9A654C46C5DFB6E7649129679BD49958B6C2379ACE116823E8DD6189CBD4F958"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Runtime\\NoAPS\\M1A2Abrams\\model.json",
+    "Hash": "A8A58656D9FFE7675ADEB16F7FDD7835B791E1162B303A7141685E546291E24C"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_Optimized_3K\\Runtime\\NoAPS\\M1A2Abrams\\Normal.png",
+    "Hash": "9627D65D26CE9B840E6EA5BE64553132C279D46F05A2EBBE6E5F0B2D183BC748"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\baseline-hashes.json",
+    "Hash": "D1A0734C9045DAAAB8B5EE23AFEEE4ADAEEF27DB68FE3A58E208656AB63F56C4"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\compare.py",
+    "Hash": "A96180A7C88BECD492AC0B372AE8EAAA017A7DFD0F590DC3CE54452D6AB5DCAC"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\export_models.py",
+    "Hash": "5C3E5EA9E1925F70AF5EDDA12615379451ECB75D24E73AF8EF909C89A72852A9"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\FBX_REIMPORT.json",
+    "Hash": "BE2DDA040E6926C3FC7ED4A3744AC856BE4F66E6E09B7E8D4FF966E5EEDBA017"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\FBX_SOURCE_MATCH.json",
+    "Hash": "4BDA034C763231BBD11787E16DA005E919A9ECF276035CE5AEA53B13BB7D5AC9"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\lower_arc_error_mm.json",
+    "Hash": "BE28424E51174C49D3A3EC6BC035215E75642AE1B72DB8A489AD4F88DFEB2D31"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\M1A2Abrams_APS_Import.zip",
+    "Hash": "FCCC5245F3AE569AD2017789AEBB58D04914E43B4914F0779FE0F99918B605BA"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\M1A2Abrams_APS_Runtime.zip",
+    "Hash": "3A7F92FCEED94F085591E63CF324F1E20C87F9CB0946E1E0CBCA9A83CA768845"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\M1A2Abrams_NoAPS_Import.zip",
+    "Hash": "D2FC8C3A700F4F4EECD2D15863943951975138C4E8EA10D03DBE55407DDEC8E9"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\M1A2Abrams_NoAPS_Runtime.zip",
+    "Hash": "BDC3C7D97362B5159FE7B65671C98AF7AC48E4E4F040E187F18B260748110347"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\repair_lod1.py",
+    "Hash": "61CBA8B4FAB08278E24B90A2FC6520E7C49A153B90FEA11E4B51B365C4A72C39"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\RUNTIME_CHECKS.json",
+    "Hash": "B231445547F64A026C3C61D617C2AE6115C7BEA9311E8C4001A12B4C267F09F0"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\runtime_converter.py",
+    "Hash": "FACC63EE018CA2632897A542002466342E60FC994742524CA6943B4D0A924076"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\validate_runtime.py",
+    "Hash": "A97C44D1CB357D4F8EFE5687618F3BA249DF71E6F6CB341D30AAF1FB2CA7BF3E"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\VALIDATION_REPORT.md",
+    "Hash": "8CB8960B3727057408C85352669F4020FAAEF7430D46E58FA4B3A657E0A939DD"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\verify_fbx.py",
+    "Hash": "84541F152A18CB42B145F30E4AA7395D5D96E079B5EFDECE811626D2FD51F438"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\verify_package.py",
+    "Hash": "626512C32C7CD6E3F10302A05FACF144B1252D9D4815EE9BA6F52A9771CD6CCA"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\verify_source_match.py",
+    "Hash": "2AC4BC38E3387A539C48C56F673173856F6BB0369CC8EFDB57EBDB8EEFE182ED"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Comparisons\\APS_distance.jpg",
+    "Hash": "A5C37F78D6B38926F8DCA8A2B6FC87461208FED973C7C744621F32413EC0A5E6"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Comparisons\\APS_outline.png",
+    "Hash": "4E71D1D70CD510BFCCD6B8DF4182869EBF3CCCDA999A3DF63B2DA96061450ABF"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Comparisons\\APS.jpg",
+    "Hash": "6E336B59EC0BB93D366686685CE504AB75F6C7F7517246B363A956DB636DDA6F"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Comparisons\\NoAPS_distance.jpg",
+    "Hash": "8E8E092F0DBB1A486745694ACD5DF50B987D409B4BD57701C6B82C47FC02A6F7"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Comparisons\\NoAPS_outline.png",
+    "Hash": "4E71D1D70CD510BFCCD6B8DF4182869EBF3CCCDA999A3DF63B2DA96061450ABF"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Comparisons\\NoAPS.jpg",
+    "Hash": "0B853931584B118C3405E12679D68621B104E2175A40C3BACD9FA350306B2D28"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\FBX\\APS\\M1A2Abrams_APS_LOD0.fbx",
+    "Hash": "D440B9A85D6487C429750DE1FDC6F471D1855436A413904C5D0297EF284FBFFC"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\FBX\\APS\\M1A2Abrams_APS_LOD1.fbx",
+    "Hash": "CCF644EEB56ACDF52AACE5F039C6179E428227FC52CA95B389F87E1E246316DB"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\FBX\\APS\\M1A2Abrams_APS_LOD2.fbx",
+    "Hash": "E81F08B19AAEE28D9C222098A17624835CAC94F3FDE6A6DA01BDBB57FCEBE703"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD0.fbx",
+    "Hash": "36F494D59DD4056388950C02630012ACEB253368C245B4E52A49721431A34BDF"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD1.fbx",
+    "Hash": "09ED47DB1D1C0A39247B8E85D1A72E5F35AA2FFCD073A2506CA791D12E3FAE77"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD2.fbx",
+    "Hash": "F848041AE09E1582A1FAE9390E21911FA0F41B7241E5E5CEB0DD2252768EA8E7"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Models\\M1A2Abrams\\M1A2Abrams_BaseColor.png",
+    "Hash": "33A7A56CBCADFF09359D383BC54EFDF5BFF3F6806438437D02BE4DB4FA0C8756"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Models\\M1A2Abrams\\M1A2Abrams_ControlMask.png",
+    "Hash": "086283E7260BA82E2629D41294DFAE49F2A5E50926CE588E66EB8D3E736E78C4"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Models\\M1A2Abrams\\M1A2Abrams_Emissive.png",
+    "Hash": "DC1C34EBBB733F7D4001835ECC37B162C34FE30FDD7BF8212808C5AE185D6F7C"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Models\\M1A2Abrams\\M1A2Abrams_MaskMap.png",
+    "Hash": "B180BC7360F35655420F8CE623C3E1E02D07529A20AC51000DA9D4EC250A6C06"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Models\\M1A2Abrams\\M1A2Abrams_Normal.png",
+    "Hash": "6A8F55E28731B1ABE0D3986B427792113A577CD0482335B86B704C409CF12FB4"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Models\\M1A2Abrams\\M1A2Abrams.blend",
+    "Hash": "4E594F927B47C16A23088D37350B7F7B7FDCEC8BC8AE4D7A8C181D307FF041BE"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Models\\M1A2Abrams\\PBR\\M1A2Abrams_AO.png",
+    "Hash": "6092FAE9F8E2A114B019A376046D78F1B5F2C44C8C48F7B6061AB6C6037FFED2"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Models\\M1A2Abrams\\PBR\\M1A2Abrams_Metallic.png",
+    "Hash": "EB15B9C57F9564D2B11D705F7AA04A6A6EF79C3314D47864616846DCF822BA1B"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Models\\M1A2Abrams\\PBR\\M1A2Abrams_Roughness.png",
+    "Hash": "058176FA703705758B8C739CC4DF19EE4B7C45176F61A7A9CADC99DC981342C0"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Runtime\\APS\\M1A2Abrams\\BaseColor.png",
+    "Hash": "8F2BD059F941EDF43B56348690C83E648BBDBDA885215E93FB81DE3382C5E39E"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Runtime\\APS\\M1A2Abrams\\EXPORT_VALIDATION.json",
+    "Hash": "B5840ACB65B200C6E892CE2FC1D43D61A399C807DB1F2A6D397D28EF8DE1BFA5"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Runtime\\APS\\M1A2Abrams\\MaskMap.png",
+    "Hash": "94ABC6BC1C45421BCA34095B58D96A33A24B294579381AFBB24DC407C7845046"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Runtime\\APS\\M1A2Abrams\\meshes.bin",
+    "Hash": "DFE96AB778262638C4A15225753CDF8C63DB22ED7951147D831885D64B0FEF7A"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Runtime\\APS\\M1A2Abrams\\model.json",
+    "Hash": "55645D6ACE02EFECA094985C2FFED1003BD2B6D8FB7A17D82750527F44E3AE51"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Runtime\\APS\\M1A2Abrams\\Normal.png",
+    "Hash": "F958C098A707E5680FEA2428A17CD04FCAFFA2429FC91D49B0E86160A538E3AB"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Runtime\\NoAPS\\M1A2Abrams\\BaseColor.png",
+    "Hash": "8F2BD059F941EDF43B56348690C83E648BBDBDA885215E93FB81DE3382C5E39E"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Runtime\\NoAPS\\M1A2Abrams\\EXPORT_VALIDATION.json",
+    "Hash": "5AE14564E1E803C53ECB0D0B92154563BFE2631757650346ED858FE9D6C1E2BE"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Runtime\\NoAPS\\M1A2Abrams\\MaskMap.png",
+    "Hash": "94ABC6BC1C45421BCA34095B58D96A33A24B294579381AFBB24DC407C7845046"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Runtime\\NoAPS\\M1A2Abrams\\meshes.bin",
+    "Hash": "5813BF3AE38C094D29264732AEFB07D61CEA69ABFE271B16AA83241FEC92CAEB"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Runtime\\NoAPS\\M1A2Abrams\\model.json",
+    "Hash": "FDDEB3992D974F0276449CA94110607F72452FDB74D7F920D511DE7AB1865A82"
+  },
+  {
+    "Path": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_R4_2_LOD1_Candidate\\Runtime\\NoAPS\\M1A2Abrams\\Normal.png",
+    "Hash": "F958C098A707E5680FEA2428A17CD04FCAFFA2429FC91D49B0E86160A538E3AB"
+  },
+  {
+    "Path": "%USERPROFILE%\\AppData\\LocalLow\\Colossal Order\\Cities Skylines II\\Mods\\WarSkylinesII\\GroundModels\\M1A2Abrams\\BaseColor.png",
+    "Hash": "94BF294092243D3871C10C00E52AB5211B95112A7D410D8EFDE98D67EB93469A"
+  },
+  {
+    "Path": "%USERPROFILE%\\AppData\\LocalLow\\Colossal Order\\Cities Skylines II\\Mods\\WarSkylinesII\\GroundModels\\M1A2Abrams\\EXPORT_VALIDATION.json",
+    "Hash": "F66057E887196F8E7A18AD7BCEC09A2FB8192EBB73CC9D2F0F4606568666D02D"
+  },
+  {
+    "Path": "%USERPROFILE%\\AppData\\LocalLow\\Colossal Order\\Cities Skylines II\\Mods\\WarSkylinesII\\GroundModels\\M1A2Abrams\\MaskMap.png",
+    "Hash": "BB6979B694471F5B5E22376F61BF270802535AD0144D97CD4FC9E2EC6712C9CB"
+  },
+  {
+    "Path": "%USERPROFILE%\\AppData\\LocalLow\\Colossal Order\\Cities Skylines II\\Mods\\WarSkylinesII\\GroundModels\\M1A2Abrams\\meshes.bin",
+    "Hash": "11AA800CC3D2166C19308A026AE979DC90C10385F8C72782E25BB218DEFAE2FF"
+  },
+  {
+    "Path": "%USERPROFILE%\\AppData\\LocalLow\\Colossal Order\\Cities Skylines II\\Mods\\WarSkylinesII\\GroundModels\\M1A2Abrams\\model.json",
+    "Hash": "C9BE1AE90F2DD5866FB616D665816F6B6251B8F8E598D9C6E28E90D52F4FDF4C"
+  },
+  {
+    "Path": "%USERPROFILE%\\AppData\\LocalLow\\Colossal Order\\Cities Skylines II\\Mods\\WarSkylinesII\\GroundModels\\M1A2Abrams\\Normal.png",
+    "Hash": "4020AE611948E204E0BD54628F9F2A352CF1AC6F10118AB72B2CDF191C5E4C39"
+  }
+]

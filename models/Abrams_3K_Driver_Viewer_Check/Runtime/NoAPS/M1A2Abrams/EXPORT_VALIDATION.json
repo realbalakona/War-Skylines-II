@@ -1,0 +1,74 @@
+{
+  "model": "M1A2Abrams",
+  "passed": true,
+  "sourceUnchanged": true,
+  "triangles": {
+    "0": 2804,
+    "1": 1773,
+    "2": 561
+  },
+  "wheelPivots": 18,
+  "meshCount": 75,
+  "lodAssignment": [
+    {
+      "lod": 2,
+      "triangles": 20,
+      "role": "hull",
+      "meanSurfaceDistance": 0.0
+    },
+    {
+      "lod": 2,
+      "triangles": 6,
+      "role": "hull",
+      "meanSurfaceDistance": 0.0
+    },
+    {
+      "lod": 2,
+      "triangles": 6,
+      "role": "hull",
+      "meanSurfaceDistance": 0.0
+    },
+    {
+      "lod": 2,
+      "triangles": 16,
+      "role": "turret",
+      "meanSurfaceDistance": 0.04292570504670342
+    },
+    {
+      "lod": 2,
+      "triangles": 22,
+      "role": "turret",
+      "meanSurfaceDistance": 0.018911102165778477
+    },
+    {
+      "lod": 2,
+      "triangles": 6,
+      "role": "hull",
+      "meanSurfaceDistance": 0.015298534650355577
+    },
+    {
+      "lod": 2,
+      "triangles": 6,
+      "role": "hull",
+      "meanSurfaceDistance": 0.015243489993736148
+    },
+    {
+      "lod": 2,
+      "triangles": 22,
+      "role": "turret",
+      "meanSurfaceDistance": 0.00837576990791907
+    },
+    {
+      "lod": 2,
+      "triangles": 10,
+      "role": "turret",
+      "meanSurfaceDistance": 0.005793339991214452
+    }
+  ],
+  "neutralMuzzle": {
+    "x": 2.3283064365386963e-10,
+    "y": 2.0950000286102295,
+    "z": 5.864799976348877
+  },
+  "binarySha256": "6b2a9ab4ea1a08712d2dd89f53cedf467cca27c0d0793dd3a54223bd11bb4d2a"
+}

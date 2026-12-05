@@ -1,0 +1,446 @@
+{
+  "evaluatedSource": {
+    "APS": [
+      2996,
+      1845,
+      593
+    ],
+    "NoAPS": [
+      2804,
+      1773,
+      561
+    ]
+  },
+  "FBX": {
+    "M1A2Abrams_APS_LOD0": {
+      "triangles": 2996,
+      "frontalGlass": 25,
+      "obliqueGlass": 9,
+      "surfaceIntersections": 0,
+      "opposedNormals": 0,
+      "duplicateWorldTris": 0,
+      "zeroUVArea": 0,
+      "images": {
+        "M1A2Abrams_BaseColor.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD0.fbm\\M1A2Abrams_BaseColor.png",
+          "packed": true,
+          "sha256": "9fc47451ef59b46dfc81c2443d65690013ce3369f704e0c87d8705d2f9ad3216",
+          "colorSpace": "sRGB"
+        },
+        "M1A2Abrams_BaseColor.png.001": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD0.fbm\\M1A2Abrams_BaseColor.png",
+          "packed": true,
+          "sha256": "9fc47451ef59b46dfc81c2443d65690013ce3369f704e0c87d8705d2f9ad3216",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Emissive.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD0.fbm\\M1A2Abrams_Emissive.png",
+          "packed": true,
+          "sha256": "feb15773015c055dec1c422e65c64cb2884f6688b6ca0a831cc974adbe310771",
+          "colorSpace": "sRGB"
+        },
+        "M1A2Abrams_Metallic.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD0.fbm\\M1A2Abrams_Metallic.png",
+          "packed": true,
+          "sha256": "5be0e36994a32cf963900299db66dc412091d8e61a53200043af7b3ba2d0e835",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Normal.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD0.fbm\\M1A2Abrams_Normal.png",
+          "packed": true,
+          "sha256": "4cef4a86309e7706200d3fc2291ca9a8d777be6c78c8b6dfab9586ced26211f4",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Roughness.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD0.fbm\\M1A2Abrams_Roughness.png",
+          "packed": true,
+          "sha256": "679c7fe67e5d10f81c416931693c33c1f217c35e9cd47c3aeb6cda24f76ff254",
+          "colorSpace": "Non-Color"
+        }
+      }
+    },
+    "M1A2Abrams_APS_LOD1": {
+      "triangles": 1845,
+      "frontalGlass": 25,
+      "obliqueGlass": 9,
+      "surfaceIntersections": 0,
+      "opposedNormals": 0,
+      "duplicateWorldTris": 0,
+      "zeroUVArea": 0,
+      "images": {
+        "M1A2Abrams_BaseColor.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD1.fbm\\M1A2Abrams_BaseColor.png",
+          "packed": true,
+          "sha256": "9fc47451ef59b46dfc81c2443d65690013ce3369f704e0c87d8705d2f9ad3216",
+          "colorSpace": "sRGB"
+        },
+        "M1A2Abrams_BaseColor.png.001": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD1.fbm\\M1A2Abrams_BaseColor.png",
+          "packed": true,
+          "sha256": "9fc47451ef59b46dfc81c2443d65690013ce3369f704e0c87d8705d2f9ad3216",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Emissive.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD1.fbm\\M1A2Abrams_Emissive.png",
+          "packed": true,
+          "sha256": "feb15773015c055dec1c422e65c64cb2884f6688b6ca0a831cc974adbe310771",
+          "colorSpace": "sRGB"
+        },
+        "M1A2Abrams_Metallic.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD1.fbm\\M1A2Abrams_Metallic.png",
+          "packed": true,
+          "sha256": "5be0e36994a32cf963900299db66dc412091d8e61a53200043af7b3ba2d0e835",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Normal.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD1.fbm\\M1A2Abrams_Normal.png",
+          "packed": true,
+          "sha256": "4cef4a86309e7706200d3fc2291ca9a8d777be6c78c8b6dfab9586ced26211f4",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Roughness.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD1.fbm\\M1A2Abrams_Roughness.png",
+          "packed": true,
+          "sha256": "679c7fe67e5d10f81c416931693c33c1f217c35e9cd47c3aeb6cda24f76ff254",
+          "colorSpace": "Non-Color"
+        }
+      }
+    },
+    "M1A2Abrams_APS_LOD2": {
+      "triangles": 593,
+      "frontalGlass": 25,
+      "obliqueGlass": 9,
+      "surfaceIntersections": 0,
+      "opposedNormals": 0,
+      "duplicateWorldTris": 0,
+      "zeroUVArea": 0,
+      "images": {
+        "M1A2Abrams_BaseColor.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD2.fbm\\M1A2Abrams_BaseColor.png",
+          "packed": true,
+          "sha256": "9fc47451ef59b46dfc81c2443d65690013ce3369f704e0c87d8705d2f9ad3216",
+          "colorSpace": "sRGB"
+        },
+        "M1A2Abrams_BaseColor.png.001": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD2.fbm\\M1A2Abrams_BaseColor.png",
+          "packed": true,
+          "sha256": "9fc47451ef59b46dfc81c2443d65690013ce3369f704e0c87d8705d2f9ad3216",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Emissive.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD2.fbm\\M1A2Abrams_Emissive.png",
+          "packed": true,
+          "sha256": "feb15773015c055dec1c422e65c64cb2884f6688b6ca0a831cc974adbe310771",
+          "colorSpace": "sRGB"
+        },
+        "M1A2Abrams_Metallic.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD2.fbm\\M1A2Abrams_Metallic.png",
+          "packed": true,
+          "sha256": "5be0e36994a32cf963900299db66dc412091d8e61a53200043af7b3ba2d0e835",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Normal.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD2.fbm\\M1A2Abrams_Normal.png",
+          "packed": true,
+          "sha256": "4cef4a86309e7706200d3fc2291ca9a8d777be6c78c8b6dfab9586ced26211f4",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Roughness.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\APS\\M1A2Abrams_APS_LOD2.fbm\\M1A2Abrams_Roughness.png",
+          "packed": true,
+          "sha256": "679c7fe67e5d10f81c416931693c33c1f217c35e9cd47c3aeb6cda24f76ff254",
+          "colorSpace": "Non-Color"
+        }
+      }
+    },
+    "M1A2Abrams_NoAPS_LOD0": {
+      "triangles": 2804,
+      "frontalGlass": 25,
+      "obliqueGlass": 9,
+      "surfaceIntersections": 0,
+      "opposedNormals": 0,
+      "duplicateWorldTris": 0,
+      "zeroUVArea": 0,
+      "images": {
+        "M1A2Abrams_BaseColor.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD0.fbm\\M1A2Abrams_BaseColor.png",
+          "packed": true,
+          "sha256": "9fc47451ef59b46dfc81c2443d65690013ce3369f704e0c87d8705d2f9ad3216",
+          "colorSpace": "sRGB"
+        },
+        "M1A2Abrams_BaseColor.png.001": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD0.fbm\\M1A2Abrams_BaseColor.png",
+          "packed": true,
+          "sha256": "9fc47451ef59b46dfc81c2443d65690013ce3369f704e0c87d8705d2f9ad3216",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Emissive.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD0.fbm\\M1A2Abrams_Emissive.png",
+          "packed": true,
+          "sha256": "feb15773015c055dec1c422e65c64cb2884f6688b6ca0a831cc974adbe310771",
+          "colorSpace": "sRGB"
+        },
+        "M1A2Abrams_Metallic.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD0.fbm\\M1A2Abrams_Metallic.png",
+          "packed": true,
+          "sha256": "5be0e36994a32cf963900299db66dc412091d8e61a53200043af7b3ba2d0e835",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Normal.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD0.fbm\\M1A2Abrams_Normal.png",
+          "packed": true,
+          "sha256": "4cef4a86309e7706200d3fc2291ca9a8d777be6c78c8b6dfab9586ced26211f4",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Roughness.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD0.fbm\\M1A2Abrams_Roughness.png",
+          "packed": true,
+          "sha256": "679c7fe67e5d10f81c416931693c33c1f217c35e9cd47c3aeb6cda24f76ff254",
+          "colorSpace": "Non-Color"
+        }
+      }
+    },
+    "M1A2Abrams_NoAPS_LOD1": {
+      "triangles": 1773,
+      "frontalGlass": 25,
+      "obliqueGlass": 9,
+      "surfaceIntersections": 0,
+      "opposedNormals": 0,
+      "duplicateWorldTris": 0,
+      "zeroUVArea": 0,
+      "images": {
+        "M1A2Abrams_BaseColor.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD1.fbm\\M1A2Abrams_BaseColor.png",
+          "packed": true,
+          "sha256": "9fc47451ef59b46dfc81c2443d65690013ce3369f704e0c87d8705d2f9ad3216",
+          "colorSpace": "sRGB"
+        },
+        "M1A2Abrams_BaseColor.png.001": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD1.fbm\\M1A2Abrams_BaseColor.png",
+          "packed": true,
+          "sha256": "9fc47451ef59b46dfc81c2443d65690013ce3369f704e0c87d8705d2f9ad3216",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Emissive.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD1.fbm\\M1A2Abrams_Emissive.png",
+          "packed": true,
+          "sha256": "feb15773015c055dec1c422e65c64cb2884f6688b6ca0a831cc974adbe310771",
+          "colorSpace": "sRGB"
+        },
+        "M1A2Abrams_Metallic.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD1.fbm\\M1A2Abrams_Metallic.png",
+          "packed": true,
+          "sha256": "5be0e36994a32cf963900299db66dc412091d8e61a53200043af7b3ba2d0e835",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Normal.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD1.fbm\\M1A2Abrams_Normal.png",
+          "packed": true,
+          "sha256": "4cef4a86309e7706200d3fc2291ca9a8d777be6c78c8b6dfab9586ced26211f4",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Roughness.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD1.fbm\\M1A2Abrams_Roughness.png",
+          "packed": true,
+          "sha256": "679c7fe67e5d10f81c416931693c33c1f217c35e9cd47c3aeb6cda24f76ff254",
+          "colorSpace": "Non-Color"
+        }
+      }
+    },
+    "M1A2Abrams_NoAPS_LOD2": {
+      "triangles": 561,
+      "frontalGlass": 25,
+      "obliqueGlass": 9,
+      "surfaceIntersections": 0,
+      "opposedNormals": 0,
+      "duplicateWorldTris": 0,
+      "zeroUVArea": 0,
+      "images": {
+        "M1A2Abrams_BaseColor.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD2.fbm\\M1A2Abrams_BaseColor.png",
+          "packed": true,
+          "sha256": "9fc47451ef59b46dfc81c2443d65690013ce3369f704e0c87d8705d2f9ad3216",
+          "colorSpace": "sRGB"
+        },
+        "M1A2Abrams_BaseColor.png.001": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD2.fbm\\M1A2Abrams_BaseColor.png",
+          "packed": true,
+          "sha256": "9fc47451ef59b46dfc81c2443d65690013ce3369f704e0c87d8705d2f9ad3216",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Emissive.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD2.fbm\\M1A2Abrams_Emissive.png",
+          "packed": true,
+          "sha256": "feb15773015c055dec1c422e65c64cb2884f6688b6ca0a831cc974adbe310771",
+          "colorSpace": "sRGB"
+        },
+        "M1A2Abrams_Metallic.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD2.fbm\\M1A2Abrams_Metallic.png",
+          "packed": true,
+          "sha256": "5be0e36994a32cf963900299db66dc412091d8e61a53200043af7b3ba2d0e835",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Normal.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD2.fbm\\M1A2Abrams_Normal.png",
+          "packed": true,
+          "sha256": "4cef4a86309e7706200d3fc2291ca9a8d777be6c78c8b6dfab9586ced26211f4",
+          "colorSpace": "Non-Color"
+        },
+        "M1A2Abrams_Roughness.png": {
+          "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\FBX\\NoAPS\\M1A2Abrams_NoAPS_LOD2.fbm\\M1A2Abrams_Roughness.png",
+          "packed": true,
+          "sha256": "679c7fe67e5d10f81c416931693c33c1f217c35e9cd47c3aeb6cda24f76ff254",
+          "colorSpace": "Non-Color"
+        }
+      }
+    }
+  },
+  "sourceImages": {
+    "M1A2Abrams_BaseColor.png": {
+      "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\Models\\M1A2Abrams\\M1A2Abrams_BaseColor.png",
+      "packed": true,
+      "sha256": "9fc47451ef59b46dfc81c2443d65690013ce3369f704e0c87d8705d2f9ad3216",
+      "colorSpace": "sRGB"
+    },
+    "M1A2Abrams_Emissive.png": {
+      "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\Models\\M1A2Abrams\\M1A2Abrams_Emissive.png",
+      "packed": true,
+      "sha256": "feb15773015c055dec1c422e65c64cb2884f6688b6ca0a831cc974adbe310771",
+      "colorSpace": "sRGB"
+    },
+    "M1A2Abrams_MaskMap.png": {
+      "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\Models\\M1A2Abrams\\M1A2Abrams_MaskMap.png",
+      "packed": true,
+      "sha256": "f7087a0e6de34688a4b01e776017e559ef5e9e5807665aa3e2b34f554116fd1c",
+      "colorSpace": "Non-Color"
+    },
+    "M1A2Abrams_Normal.png": {
+      "file": "%USERPROFILE%\\Downloads\\War_Skylines_II_GROUND_UPDATE_1_5\\Asset_Work\\Abrams_Inspection\\Abrams_3K_Driver_Viewer_Check\\Models\\M1A2Abrams\\M1A2Abrams_Normal.png",
+      "packed": true,
+      "sha256": "4cef4a86309e7706200d3fc2291ca9a8d777be6c78c8b6dfab9586ced26211f4",
+      "colorSpace": "Non-Color"
+    }
+  },
+  "materials": {
+    "M1A2Abrams_LOD2_Mtl": [
+      [
+        "Principled BSDF",
+        "BSDF",
+        "Material Output",
+        "Surface"
+      ],
+      [
+        "Image Texture",
+        "Color",
+        "Principled BSDF",
+        "Base Color"
+      ],
+      [
+        "Image Texture.001",
+        "Color",
+        "Separate Color",
+        "Color"
+      ],
+      [
+        "Separate Color",
+        "Red",
+        "Principled BSDF",
+        "Metallic"
+      ],
+      [
+        "Image Texture.001",
+        "Alpha",
+        "Math",
+        "Value"
+      ],
+      [
+        "Math",
+        "Value",
+        "Principled BSDF",
+        "Roughness"
+      ],
+      [
+        "Image Texture.002",
+        "Color",
+        "Normal Map",
+        "Color"
+      ],
+      [
+        "Normal Map",
+        "Normal",
+        "Principled BSDF",
+        "Normal"
+      ],
+      [
+        "Image Texture.003",
+        "Color",
+        "Principled BSDF",
+        "Emission Color"
+      ]
+    ],
+    "M1A2Abrams_Mtl": [
+      [
+        "Principled BSDF",
+        "BSDF",
+        "Material Output",
+        "Surface"
+      ],
+      [
+        "Image Texture",
+        "Color",
+        "Principled BSDF",
+        "Base Color"
+      ],
+      [
+        "Image Texture.001",
+        "Color",
+        "Separate Color",
+        "Color"
+      ],
+      [
+        "Separate Color",
+        "Red",
+        "Principled BSDF",
+        "Metallic"
+      ],
+      [
+        "Image Texture.001",
+        "Alpha",
+        "Math",
+        "Value"
+      ],
+      [
+        "Math",
+        "Value",
+        "Principled BSDF",
+        "Roughness"
+      ],
+      [
+        "Image Texture.002",
+        "Color",
+        "Normal Map",
+        "Color"
+      ],
+      [
+        "Normal Map",
+        "Normal",
+        "Principled BSDF",
+        "Normal"
+      ],
+      [
+        "Image Texture.003",
+        "Color",
+        "Principled BSDF",
+        "Emission Color"
+      ]
+    ],
+    "Studio_ground_material": [
+      [
+        "Principled BSDF",
+        "BSDF",
+        "Material Output",
+        "Surface"
+      ]
+    ]
+  }
+}

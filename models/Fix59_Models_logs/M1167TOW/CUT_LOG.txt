@@ -1,0 +1,13 @@
+﻿  cut   L0 gun_0                            546 ->   283 (share 284)
+  cut   L0 hull_0                          4124 ->  2144 (share 2145)
+  cut   L0 hull_1                            36 ->    18 (share 19)
+  cut   L0 turret_0                         292 ->   151 (share 152)
+  cut   L1 gun_0                            271 ->    99 (share 99)
+  cut   L1 hull_0                          2028 ->   738 (share 739)
+  cut   L1 hull_1                            24 ->     9 (share 9)
+  cut   L1 turret_0                         146 ->    52 (share 53)
+  cut   L2 gun_0                             82 ->    27 (share 28)
+  cut   L2 hull_0                           614 ->   211 (share 211)
+  cut   L2 hull_1                            16 ->     5 (share 5)
+  cut   L2 turret_0                          46 ->    16 (share 16)
+RESULT M1167TOW: LOD0 4998->2596 | LOD1 2469->898 | LOD2 758->259

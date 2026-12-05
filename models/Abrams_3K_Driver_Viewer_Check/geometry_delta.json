@@ -1,0 +1,56 @@
+{
+  "FBX/APS/M1A2Abrams_APS_LOD0.fbx": {
+    "changedObjects": [
+      "Driver_periscope_glass",
+      "Driver_periscope_glass.001",
+      "Driver_periscope_glass.002"
+    ],
+    "beforeHatchContact": {
+      "Driver_periscope_glass": false,
+      "Driver_periscope_glass.001": false,
+      "Driver_periscope_glass.002": false
+    },
+    "afterHatchContact": {
+      "Driver_periscope_glass": true,
+      "Driver_periscope_glass.001": true,
+      "Driver_periscope_glass.002": true
+    }
+  },
+  "FBX/APS/M1A2Abrams_APS_LOD1.fbx": {
+    "changedObjects": [],
+    "beforeHatchContact": {},
+    "afterHatchContact": {}
+  },
+  "FBX/APS/M1A2Abrams_APS_LOD2.fbx": {
+    "changedObjects": [],
+    "beforeHatchContact": {},
+    "afterHatchContact": {}
+  },
+  "FBX/NoAPS/M1A2Abrams_NoAPS_LOD0.fbx": {
+    "changedObjects": [
+      "Driver_periscope_glass",
+      "Driver_periscope_glass.001",
+      "Driver_periscope_glass.002"
+    ],
+    "beforeHatchContact": {
+      "Driver_periscope_glass": false,
+      "Driver_periscope_glass.001": false,
+      "Driver_periscope_glass.002": false
+    },
+    "afterHatchContact": {
+      "Driver_periscope_glass": true,
+      "Driver_periscope_glass.001": true,
+      "Driver_periscope_glass.002": true
+    }
+  },
+  "FBX/NoAPS/M1A2Abrams_NoAPS_LOD1.fbx": {
+    "changedObjects": [],
+    "beforeHatchContact": {},
+    "afterHatchContact": {}
+  },
+  "FBX/NoAPS/M1A2Abrams_NoAPS_LOD2.fbx": {
+    "changedObjects": [],
+    "beforeHatchContact": {},
+    "afterHatchContact": {}
+  }
+}

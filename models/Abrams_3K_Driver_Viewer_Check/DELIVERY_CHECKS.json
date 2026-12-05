@@ -1,0 +1,131 @@
+{
+  "acceptedFilesMatchingPriorHashes": 51,
+  "APS": {
+    "equalRoleMetadataAcrossAllLods": 75,
+    "maxAxisDifferenceMetres": {
+      "turretPivot": 0.0,
+      "gunPivot": 0.0,
+      "muzzleOffset": 0.0,
+      "exhaustPosition": 0.0,
+      "boundsMin": 0.0,
+      "boundsMax": 3.337860107421875e-05
+    },
+    "worstProjectedWheelRadiusChangeMm": {
+      "0/wheel_0": 18.664,
+      "0/wheel_1": 10.563,
+      "0/wheel_10": 12.096,
+      "0/wheel_11": 12.096,
+      "0/wheel_12": 12.096,
+      "0/wheel_13": 12.096,
+      "0/wheel_14": 12.096,
+      "0/wheel_15": 12.096,
+      "0/wheel_16": 18.664,
+      "0/wheel_17": 10.563,
+      "0/wheel_2": 12.096,
+      "0/wheel_3": 12.096,
+      "0/wheel_4": 12.096,
+      "0/wheel_5": 12.096,
+      "0/wheel_6": 12.096,
+      "0/wheel_7": 12.096,
+      "0/wheel_8": 12.096,
+      "0/wheel_9": 12.096,
+      "1/wheel_0": 18.664,
+      "1/wheel_1": 15.172,
+      "1/wheel_10": 17.375,
+      "1/wheel_11": 17.375,
+      "1/wheel_12": 17.375,
+      "1/wheel_13": 17.375,
+      "1/wheel_14": 17.375,
+      "1/wheel_15": 17.375,
+      "1/wheel_16": 18.664,
+      "1/wheel_17": 15.172,
+      "1/wheel_2": 17.375,
+      "1/wheel_3": 17.375,
+      "1/wheel_4": 17.375,
+      "1/wheel_5": 17.375,
+      "1/wheel_6": 17.375,
+      "1/wheel_7": 17.375,
+      "1/wheel_8": 17.375,
+      "1/wheel_9": 17.375
+    },
+    "runtimeOpposedNormals": 0,
+    "drivePhase": [
+      {
+        "wheel": "wheel_0",
+        "shoes": "trackshoe_left",
+        "toothCount": 11,
+        "shoeCount": 78
+      },
+      {
+        "wheel": "wheel_16",
+        "shoes": "trackshoe_right",
+        "toothCount": 11,
+        "shoeCount": 78
+      }
+    ]
+  },
+  "NoAPS": {
+    "equalRoleMetadataAcrossAllLods": 75,
+    "maxAxisDifferenceMetres": {
+      "turretPivot": 0.0,
+      "gunPivot": 0.0,
+      "muzzleOffset": 0.0,
+      "exhaustPosition": 0.0,
+      "boundsMin": 0.0,
+      "boundsMax": 3.337860107421875e-05
+    },
+    "worstProjectedWheelRadiusChangeMm": {
+      "0/wheel_0": 18.664,
+      "0/wheel_1": 10.563,
+      "0/wheel_10": 12.096,
+      "0/wheel_11": 12.096,
+      "0/wheel_12": 12.096,
+      "0/wheel_13": 12.096,
+      "0/wheel_14": 12.096,
+      "0/wheel_15": 12.096,
+      "0/wheel_16": 18.664,
+      "0/wheel_17": 10.563,
+      "0/wheel_2": 12.096,
+      "0/wheel_3": 12.096,
+      "0/wheel_4": 12.096,
+      "0/wheel_5": 12.096,
+      "0/wheel_6": 12.096,
+      "0/wheel_7": 12.096,
+      "0/wheel_8": 12.096,
+      "0/wheel_9": 12.096,
+      "1/wheel_0": 18.664,
+      "1/wheel_1": 15.172,
+      "1/wheel_10": 17.375,
+      "1/wheel_11": 17.375,
+      "1/wheel_12": 17.375,
+      "1/wheel_13": 17.375,
+      "1/wheel_14": 17.375,
+      "1/wheel_15": 17.375,
+      "1/wheel_16": 18.664,
+      "1/wheel_17": 15.172,
+      "1/wheel_2": 17.375,
+      "1/wheel_3": 17.375,
+      "1/wheel_4": 17.375,
+      "1/wheel_5": 17.375,
+      "1/wheel_6": 17.375,
+      "1/wheel_7": 17.375,
+      "1/wheel_8": 17.375,
+      "1/wheel_9": 17.375
+    },
+    "runtimeOpposedNormals": 0,
+    "drivePhase": [
+      {
+        "wheel": "wheel_0",
+        "shoes": "trackshoe_left",
+        "toothCount": 11,
+        "shoeCount": 78
+      },
+      {
+        "wheel": "wheel_16",
+        "shoes": "trackshoe_right",
+        "toothCount": 11,
+        "shoeCount": 78
+      }
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "PBR_Source/Body/BaseColor": {
+    "size": 4096,
+    "unrelated_pixels_unchanged": true
+  },
+  "PBR_Source/Body/Normal": {
+    "size": 4096,
+    "unrelated_pixels_unchanged": true
+  },
+  "PBR_Source/Body/Roughness": {
+    "size": 4096,
+    "unrelated_pixels_unchanged": true
+  },
+  "PBR_Source/Body/Metallic": {
+    "size": 4096,
+    "unrelated_pixels_unchanged": true
+  },
+  "PBR_Source/Body/Coat": {
+    "size": 4096,
+    "unrelated_pixels_unchanged": true
+  },
+  "PBR_Source/Body/AO": {
+    "size": 4096,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/Body/BaseColor": {
+    "size": 4096,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/Body/Normal": {
+    "size": 4096,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/Body/Roughness": {
+    "size": 4096,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/Body/Metallic": {
+    "size": 4096,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/Body/Coat": {
+    "size": 4096,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/Body/AO": {
+    "size": 4096,
+    "unrelated_pixels_unchanged": true
+  },
+  "PBR_Source/LOD1/BaseColor": {
+    "size": 2048,
+    "unrelated_pixels_unchanged": true
+  },
+  "PBR_Source/LOD1/Normal": {
+    "size": 2048,
+    "unrelated_pixels_unchanged": true
+  },
+  "PBR_Source/LOD1/Roughness": {
+    "size": 2048,
+    "unrelated_pixels_unchanged": true
+  },
+  "PBR_Source/LOD1/Metallic": {
+    "size": 2048,
+    "unrelated_pixels_unchanged": true
+  },
+  "PBR_Source/LOD1/Coat": {
+    "size": 2048,
+    "unrelated_pixels_unchanged": true
+  },
+  "PBR_Source/LOD1/AO": {
+    "size": 2048,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/LOD1/BaseColor": {
+    "size": 2048,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/LOD1/Normal": {
+    "size": 2048,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/LOD1/Roughness": {
+    "size": 2048,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/LOD1/Metallic": {
+    "size": 2048,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/LOD1/Coat": {
+    "size": 2048,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/LOD1/AO": {
+    "size": 2048,
+    "unrelated_pixels_unchanged": true
+  },
+  "PBR_Source/LOD2/BaseColor": {
+    "size": 1024,
+    "unrelated_pixels_unchanged": true
+  },
+  "PBR_Source/LOD2/Normal": {
+    "size": 1024,
+    "unrelated_pixels_unchanged": true
+  },
+  "PBR_Source/LOD2/Roughness": {
+    "size": 1024,
+    "unrelated_pixels_unchanged": true
+  },
+  "PBR_Source/LOD2/Metallic": {
+    "size": 1024,
+    "unrelated_pixels_unchanged": true
+  },
+  "PBR_Source/LOD2/Coat": {
+    "size": 1024,
+    "unrelated_pixels_unchanged": true
+  },
+  "PBR_Source/LOD2/AO": {
+    "size": 1024,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/LOD2/BaseColor": {
+    "size": 512,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/LOD2/Normal": {
+    "size": 512,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/LOD2/Roughness": {
+    "size": 512,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/LOD2/Metallic": {
+    "size": 512,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/LOD2/Coat": {
+    "size": 512,
+    "unrelated_pixels_unchanged": true
+  },
+  "CS2_Import/LOD2/AO": {
+    "size": 512,
+    "unrelated_pixels_unchanged": true
+  }
+}
